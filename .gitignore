@@ -1,0 +1,86 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Packaging
+build/
+dist/
+wheels/
+.eggs/
+*.egg-info/
+*.egg
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Virtual environments (the test venv lives outside the repo: ~/.venvs/fincode-py3.13.15)
+.venv/
+venv/
+env/
+ENV/
+
+# Test, coverage, lint and type-check caches
+.pytest_cache/
+.hypothesis/
+.tox/
+.nox/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+.pytype/
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+*.log
+
+# ---------------------------------------------------------------------------
+# Local settings (.env_example is the versioned template of .env)
+# ---------------------------------------------------------------------------
+.env
+.env.*
+!.env_example
+.claude/settings.local.json
+
+# ---------------------------------------------------------------------------
+# This project
+# ---------------------------------------------------------------------------
+# A turnN.py run by hand from the project root writes output/turnN/ here. Benchmark runs
+# keep their results in scripts/<model>/runs/, which stay versioned as evidence.
+/output/
+
+# SQLite side files (data/multinational_balance.sqlite3 itself stays versioned)
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Submission package (uakiti_nascimento_fincode.zip), rebuilt from the versioned files
+*.zip
+
+# ---------------------------------------------------------------------------
+# Editors, operating systems and Dropbox
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+~$*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.dropbox
+.dropbox.attr
+.dropbox.cache/
+*conflicted copy*
