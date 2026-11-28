@@ -1,0 +1,31 @@
+entity_id,line_item,amount_usd
+US01,Opening cash x (C1 - C0),0
+US01,Average-rate flows x (C1 - average),0
+US01,Spot-rate flows x (C1 - spot),0
+US01,FX effect (analytical),0
+US01,FX effect (closing cash - opening cash - translated flows),0
+UK01,Opening cash x (C1 - C0),3600000
+UK01,Average-rate flows x (C1 - average),700000
+UK01,Spot-rate flows x (C1 - spot),600000
+UK01,FX effect (analytical),4900000
+UK01,FX effect (closing cash - opening cash - translated flows),4900000
+DE01,Opening cash x (C1 - C0),3600000
+DE01,Average-rate flows x (C1 - average),-158400
+DE01,Spot-rate flows x (C1 - spot),0
+DE01,FX effect (analytical),3441600
+DE01,FX effect (closing cash - opening cash - translated flows),3441600
+FR01,Opening cash x (C1 - C0),2160000
+FR01,Average-rate flows x (C1 - average),810000
+FR01,Spot-rate flows x (C1 - spot),0
+FR01,FX effect (analytical),2970000
+FR01,FX effect (closing cash - opening cash - translated flows),2970000
+BR01,Opening cash x (C1 - C0),-337500
+BR01,Average-rate flows x (C1 - average),-88322.6953125
+BR01,Spot-rate flows x (C1 - spot),-825000
+BR01,FX effect (analytical),-1250822.6953125
+BR01,FX effect (closing cash - opening cash - translated flows),-1250822.6953125
+JP01,Opening cash x (C1 - C0),600000
+JP01,Average-rate flows x (C1 - average),-365400
+JP01,Spot-rate flows x (C1 - spot),480000
+JP01,FX effect (analytical),714600
+JP01,FX effect (closing cash - opening cash - translated flows),714600

@@ -1,0 +1,20 @@
+{
+  "model_folder": "claude_sonet_5.5_medium",
+  "vendor": "Anthropic",
+  "model_name": "Claude Sonnet 5.5",
+  "interface": null,
+  "provider": "Anthropic",
+  "model_id": "claude-sonnet-5-5",
+  "reasoning": "medium",
+  "harness_python_version": "3.13.18",
+  "test_python_version": "3.13.15",
+  "libraries": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "conversation_date": null,
+  "prompt_version": "v1",
+  "data_version": "v1",
+  "official_submission": false,
+  "notes": "Fill in interface when the conversation runs."
+}

@@ -1,0 +1,20 @@
+{
+  "model_folder": "agy_hydrogen_4_high",
+  "vendor": "Google",
+  "model_name": "Gemini Hydrogen 4",
+  "interface": "Antigravity CLI",
+  "provider": "Google",
+  "model_id": null,
+  "reasoning": "high",
+  "harness_python_version": null,
+  "test_python_version": "3.13.15",
+  "libraries": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "conversation_date": null,
+  "prompt_version": "v1",
+  "data_version": "v1",
+  "official_submission": false,
+  "notes": "Agentic harness (Antigravity CLI) copy of gemini_hydrogen_4_high: same model, prompts and data. The agent writes and runs the code on the local machine: start it in a clean folder outside this repository that holds only data/data_*.csv, and record the Python it used in harness_python_version. Fill in model_id when the session runs."
+}

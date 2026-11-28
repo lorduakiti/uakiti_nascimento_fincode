@@ -1,0 +1,13 @@
+{
+  "description": "Interpreters used by benchmark/run_model.py. Paths may start with ~ (user home); FINCODE_PYTHON_<version, dots as underscores> in .env overrides a path on one machine (see .env_example). LLM scripts run on test_python_version from each scripts/<model>/meta.json; tooling (benchmark/*.py) runs on 3.15.0.",
+  "default_test_python": "3.13.15",
+  "interpreters": {
+    "3.13.15": "~/.venvs/fincode-py3.13.15/Scripts/python.exe",
+    "3.13.5": "C:/Python313/python.exe",
+    "3.15.0": "C:/Python315/python.exe"
+  },
+  "packages_in_test_venv": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  }
+}

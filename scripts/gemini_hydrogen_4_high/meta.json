@@ -1,0 +1,20 @@
+{
+  "model_folder": "gemini_hydrogen_4_high",
+  "vendor": "Google",
+  "model_name": "Gemini Hydrogen 4",
+  "interface": null,
+  "provider": "Google",
+  "model_id": null,
+  "reasoning": "high",
+  "harness_python_version": null,
+  "test_python_version": "3.13.15",
+  "libraries": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "conversation_date": null,
+  "prompt_version": "v1",
+  "data_version": "v1",
+  "official_submission": false,
+  "notes": "No Python in the harness: the scripts only run here, on the test interpreter. Fill in interface and model_id."
+}

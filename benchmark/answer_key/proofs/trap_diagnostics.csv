@@ -1,0 +1,5 @@
+trap,affected_line,correct_usd,naive_usd,difference_usd,difference_share_of_correct,material
+FX effect on cash derived from changes in the translated balance sheet (equals the OCI of the year),Effect of exchange rate changes on cash and cash equivalents,10775377.3046875,56980567.3046875,46205190,4.288035,Y
+Capital expenditures taken as the change in translated gross PP&E,Capital expenditures,-176995600,-243087500,-66091900,0.37341,Y
+Intercompany dividends paid by subsidiaries translated at the average rate instead of spot,Effect of exchange rate changes on cash and cash equivalents,10775377.3046875,9215377.3046875,-1560000,0.144775,Y
+Non-cash remeasurement loss on the intercompany loan not added back in operating activities,Other non-cash items,1228800,0,-1228800,1,Y

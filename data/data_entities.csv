@@ -1,0 +1,7 @@
+entity_id,entity_name,country_code,functional_currency,parent_entity_id,ownership_pct,formation_date
+US01,Meridian Table Foods Inc.,US,USD,,1.0,1998-03-02
+UK01,Meridian Table Foods UK Ltd,GB,GBP,US01,1.0,2007-05-14
+DE01,Meridian Lebensmittel GmbH,DE,EUR,US01,1.0,2009-09-01
+FR01,Meridian Alimentaire SAS,FR,EUR,US01,1.0,2012-02-20
+BR01,Meridian Alimentos Ltda,BR,BRL,US01,1.0,2014-07-07
+JP01,Meridian Foods Japan KK,JP,JPY,US01,1.0,2016-11-01

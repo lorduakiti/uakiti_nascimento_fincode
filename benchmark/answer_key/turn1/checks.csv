@@ -1,0 +1,67 @@
+check,entity_id,expected,actual,difference,status
+Opening CTA from balance sheet equals data_opening_translated_equity,US01,0,0,0,PASS
+Balance sheet balances at 2024-12-31,US01,1546000000,1546000000,0,PASS
+Balance sheet balances at 2025-12-31,US01,1607640000,1607640000,0,PASS
+Opening CTA from balance sheet equals data_opening_translated_equity,UK01,-25000000,-25000000,0,PASS
+Balance sheet balances at 2024-12-31,UK01,278750000,278750000,0,PASS
+Balance sheet balances at 2025-12-31,UK01,308870000,308870000,0,PASS
+Opening CTA from balance sheet equals data_opening_translated_equity,DE01,-22160000,-22160000,0,PASS
+Balance sheet balances at 2024-12-31,DE01,306800000,306800000,0,PASS
+Balance sheet balances at 2025-12-31,DE01,358857600,358857600,0,PASS
+Opening CTA from balance sheet equals data_opening_translated_equity,FR01,-14480000,-14480000,0,PASS
+Balance sheet balances at 2024-12-31,FR01,169520000,169520000,0,PASS
+Balance sheet balances at 2025-12-31,FR01,209380000,209380000,0,PASS
+Opening CTA from balance sheet equals data_opening_translated_equity,BR01,-41000000,-41000000,0,PASS
+Balance sheet balances at 2024-12-31,BR01,145600000,145600000,0,PASS
+Balance sheet balances at 2025-12-31,BR01,163536987.3046875,163536987.3046875,0,PASS
+Opening CTA from balance sheet equals data_opening_translated_equity,JP01,-42240000,-42240000,0,PASS
+Balance sheet balances at 2024-12-31,JP01,188800000,188800000,0,PASS
+Balance sheet balances at 2025-12-31,JP01,201025500,201025500,0,PASS
+CTA bridge equals balancing CTA,US01,0,0,0,PASS
+CTA bridge equals balancing CTA,UK01,-6430000,-6430000,0,PASS
+CTA bridge equals balancing CTA,DE01,-388400,-388400,0,PASS
+CTA bridge equals balancing CTA,FR01,3205000,3205000,0,PASS
+CTA bridge equals balancing CTA,BR01,-44000632.6953125,-44000632.6953125,0,PASS
+CTA bridge equals balancing CTA,JP01,-40285400,-40285400,0,PASS
+Intercompany revenue equals intercompany sales,GROUP,110000000,110000000,0,PASS
+Intercompany interest income equals intercompany interest,GROUP,4000000,4000000,0,PASS
+Intercompany interest expense equals intercompany interest,GROUP,4000000,4000000,0,PASS
+Dividend income equals intercompany dividends at spot,GROUP,38280000,38280000,0,PASS
+No intercompany income left after eliminations,GROUP,0,0,0,PASS
+Consolidated net income equals sum of entity net income less eliminations,GROUP,244822020,244822020,0,PASS
+Investment equals subsidiaries' historical share capital at 2024-12-31,GROUP,496000000,496000000,0,PASS
+Intercompany loan receivable equals payable at 2024-12-31,GROUP,50000000,50000000,0,PASS
+Consolidated balance sheet balances at 2024-12-31,GROUP,2089470000,2089470000,0,PASS
+Investment equals subsidiaries' historical share capital at 2025-12-31,GROUP,506200000,506200000,0,PASS
+Intercompany loan receivable equals payable at 2025-12-31,GROUP,50000000,50000000,0,PASS
+Consolidated balance sheet balances at 2025-12-31,GROUP,2293110087.3046875,2293110087.3046875,0,PASS
+Equity roll-forward ties: Share capital,GROUP,400000000,400000000,0,PASS
+Equity roll-forward ties: Retained earnings,GROUP,977822020,977822020,0,PASS
+Equity roll-forward ties: Accumulated other comprehensive income,GROUP,-87899432.6953125,-87899432.6953125,0,PASS
+Equity roll-forward ties: Total equity,GROUP,1289922587.3046875,1289922587.3046875,0,PASS
+Local cash flow explains the change in cash,US01,21440000,21440000,0,PASS
+FX effect on cash equals analytical formula,US01,0,0,0,PASS
+Local cash flow explains the change in cash,UK01,-2500000,-2500000,0,PASS
+FX effect on cash equals analytical formula,UK01,4900000,4900000,0,PASS
+Local cash flow explains the change in cash,DE01,-2640000,-2640000,0,PASS
+FX effect on cash equals analytical formula,DE01,3441600,3441600,0,PASS
+Local cash flow explains the change in cash,FR01,13500000,13500000,0,PASS
+FX effect on cash equals analytical formula,FR01,2970000,2970000,0,PASS
+Local cash flow explains the change in cash,BR01,71636718.75,71636718.75,0,PASS
+FX effect on cash equals analytical formula,BR01,-1250822.6953125,-1250822.6953125,0,PASS
+Local cash flow explains the change in cash,JP01,227000000,227000000,0,PASS
+FX effect on cash equals analytical formula,JP01,714600,714600,0,PASS
+Cash flow statement reconciles opening to closing cash,GROUP,385698837.3046875,385698837.3046875,0,PASS
+Consolidated flows equal entity flows (intercompany flows net to zero),GROUP,42203460,42203460,0,PASS
+PP&E roll-forward ties to balance sheet at 2024-12-31,US01,550000000,550000000,0,PASS
+PP&E roll-forward ties to balance sheet at 2025-12-31,US01,560000000,560000000,0,PASS
+PP&E roll-forward ties to balance sheet at 2024-12-31,UK01,150000000,150000000,0,PASS
+PP&E roll-forward ties to balance sheet at 2025-12-31,UK01,167500000,167500000,0,PASS
+PP&E roll-forward ties to balance sheet at 2024-12-31,DE01,176800000,176800000,0,PASS
+PP&E roll-forward ties to balance sheet at 2025-12-31,DE01,206480000,206480000,0,PASS
+PP&E roll-forward ties to balance sheet at 2024-12-31,FR01,93600000,93600000,0,PASS
+PP&E roll-forward ties to balance sheet at 2025-12-31,FR01,107880000,107880000,0,PASS
+PP&E roll-forward ties to balance sheet at 2024-12-31,BR01,83200000,83200000,0,PASS
+PP&E roll-forward ties to balance sheet at 2025-12-31,BR01,85937500,85937500,0,PASS
+PP&E roll-forward ties to balance sheet at 2024-12-31,JP01,89600000,89600000,0,PASS
+PP&E roll-forward ties to balance sheet at 2025-12-31,JP01,95550000,95550000,0,PASS

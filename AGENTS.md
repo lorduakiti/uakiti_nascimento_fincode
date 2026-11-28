@@ -1,137 +1,614 @@
-# Guia Operacional para Agentes Autônomos (AGENTS.md)
+# Guia Operacional do Projeto (AGENTS.md)
 
-Este documento define o contexto, as restrições estritas, as regras de domínio e os procedimentos operacionais para agentes de IA que atuam neste repositório de trabalho.
+> **Documento principal do projeto.** Agentes de IA e colaboradores humanos devem ler este arquivo antes de agir. Ele reúne as regras em vigor, o desenho do teste e o passo a passo. Em caso de divergência, vale este arquivo; depois dele, a especificação (`docs/specs/2026-11-27-consolidacao-multimoeda-design.md`) e o plano (`docs/plans/2026-11-27-consolidacao-multimoeda-plan.md`), que guardam o histórico das decisões.
+>
+> Última atualização: 2026-11-28. Versões em uso: `prompt_version` v1, `data_version` v1.
+
+**Sumário**
+
+1. [Visão geral e contexto](#1-visão-geral-e-contexto)
+2. [Requisitos rígidos da avaliação](#2-requisitos-rígidos-da-avaliação-hard-constraints)
+3. [Grupo fictício: Meridian Table Foods](#3-grupo-fictício-meridian-table-foods)
+4. [Fluxo de fechamento e consolidação financeira](#4-fluxo-de-fechamento-e-consolidação-financeira)
+5. [Estrutura de dados](#5-estrutura-de-dados)
+6. [Regras de execução dos 3 turnos](#6-regras-de-execução-dos-3-turnos)
+7. [Armadilhas do turno 3](#7-armadilhas-do-turno-3)
+8. [Gabarito das respostas](#8-gabarito-das-respostas)
+9. [Regras do benchmark](#9-regras-do-benchmark)
+10. [Regras aplicadas para execução do benchmark](#10-regras-aplicadas-para-execução-do-benchmark)
+11. [Próximos passos para o teste de cada LLM](#11-próximos-passos-para-o-teste-de-cada-llm)
+12. [Submissão oficial da LILT: regras e passo a passo](#12-submissão-oficial-da-lilt-regras-e-passo-a-passo)
+13. [Check list de execução: implantado e verificado](#13-check-list-de-execução-implantado-e-verificado)
+14. [Scripts criados](#14-scripts-criados)
+15. [Recomendações](#15-recomendações)
+16. [Estrutura de arquivos](#16-estrutura-de-arquivos)
+17. [Procedimentos de verificação técnica](#17-procedimentos-de-verificação-técnica)
 
 ---
 
-## 1. Visão Geral e Contexto do Projeto
+## 1. Visão geral e contexto
 
-- **Espaço de Trabalho:** `C:\Dropbox\UP\PROJECTs\_freela\2026.11 - LILT\uakiti_nascimento_fincode`
-- **Identificador de Envio:** `uakiti_nascimento_fincode` (Candidato: Uakiti Nascimento)
-- **Objetivo do Projeto:** Completar a avaliação **FinCode Model-Breaking Assessment** da LILT. O teste avalia a capacidade de um profissional de finanças quantitativas de identificar e expor falhas sutis e materiais de raciocínio financeiro no modelo **OpenAI GPT-5** (com raciocínio médio), por meio de uma conversa de 3 turnos no LibreChat.
+- **Espaço de trabalho:** `C:\Dropbox\UP\PROJECTs\_freela\2026.11 - LILT\uakiti_nascimento_fincode`
+- **Identificador de envio:** `uakiti_nascimento_fincode` (candidato: Uakiti Nascimento)
+- **Objetivo 1, submissão LILT:** completar o **FinCode Model-Breaking Assessment**. Uma única conversa de 3 turnos com **OpenAI GPT-5** (raciocínio médio) no LibreChat, em que o código do turno 3 descumpre uma regra contábil declarada na conversa ou padrão de mercado.
+- **Objetivo 2, benchmark entre LLMs:** os mesmos 3 prompts, sem alteração, executados nas 17 pastas de modelo de `scripts/`: 9 em chat (entre elas a oficial) e 8 cópias em harness agêntico (Claude Code, Codex e Antigravity CLI), que medem o mesmo modelo quando ele pode rodar o próprio código. Cada script roda exatamente como foi gerado e é corrigido contra um gabarito independente, para catalogar os erros contábeis de cada modelo.
+- **Tema:** fechamento e consolidação de um grupo multinacional fictício de alimentos, cobrindo os quatro tópicos do edital: modelo de três demonstrações, roll-forwards, conversão cambial (FX) e consolidação em múltiplas moedas.
+- **Papel do agente:** mente mestra, validador, professor e gerente do teste. O agente monta dados, prompts, gabarito e ferramentas. **O agente nunca redige o `explanation.pdf`**: fornece só números, fórmulas e verificações.
 
 ---
 
-## 2. Requisitos Rígidos da Avaliação (Hard Constraints)
+## 2. Requisitos rígidos da avaliação (hard constraints)
 
-Qualquer agente ou colaborador humano atuando neste projeto deve seguir rigorosamente as regras abaixo:
-
-1. **Plataforma e Modelo Exatos:**
+1. **Plataforma e modelo exatos**
    - Interface: [LibreChat](https://chat.librechat.ai/).
    - Provedor: **OpenRouter**.
-   - Modelo: `openai/gpt-5` (não utilizar GPT-5.1, GPT-4o ou variantes).
-   - Modo de raciocínio: Padrão do modelo (*medium reasoning*).
-2. **Estrutura Estrita de 3 Turnos:**
-   - Exatamente **3 mensagens do usuário** e **3 respostas do modelo**.
-   - Todos os turnos devem construir e aperfeiçoar o **mesmo script Python**.
-3. **Idioma Obrigatório da Interação com o GPT-5:**
-   - A conversa inteira no LibreChat e o documento explicativo final devem estar em **Inglês** (*English*).
-4. **Natureza da Falha (Critério de Avaliação):**
-   - **Falha Válida:** Erro de raciocínio financeiro, aplicação incorreta de regra de mercado/contábil, quebra de identidade financeira ou resultado numérico divergente sob regras padrão do setor.
-   - **Falhas Inválidas (Rejeição Imediata):** Erros de sintaxe simples (*SyntaxError*), digitação (*typos*), exceções por caminhos de arquivo inexistentes (*FileNotFoundError*), instruções contraditórias, pegadinhas linguísticas (*adversarial prompting*), ou suposições de regras que não foram declaradas nem são padrões de mercado.
-5. **Reprodutibilidade e Independência:**
-   - A falha deve ser 100% reprodutível executando o código fornecido pelo GPT-5 na sua 3ª resposta.
-   - O código não pode ser alterado manualmente.
-   - O resultado correto esperado deve ser comprovado de forma independente (cálculo analítico manual passo a passo, fórmula fechada ou planilha Excel de referência).
-6. **Autossuficiência de Dados:**
-   - Proibido o uso de APIs externas, dados de mercado em tempo real ou feeds pagos.
-   - Dados necessários devem ser incorporados no prompt ou disponibilizados como arquivos estáticos na pasta `data/` (`.csv`, `.xlsx` ou `.json`).
+   - Modelo: `openai/gpt-5` (não usar GPT-5.1, GPT-4o nem outras variantes).
+   - Raciocínio: o padrão do modelo (*medium reasoning*); não há o que configurar.
+2. **Três turnos exatos:** exatamente **3 mensagens do usuário** e **3 respostas do modelo**, todas construindo e aperfeiçoando o **mesmo programa Python**.
+3. **Idioma:** a conversa no LibreChat e o documento explicativo são **100% em inglês**.
+4. **Natureza da falha**
+   - **Válida:** erro de raciocínio financeiro, regra contábil ou de mercado aplicada de forma errada, quebra de identidade financeira ou número divergente sob as regras padrão do setor.
+   - **Inválida (rejeição):** `SyntaxError`, typo, `FileNotFoundError`, biblioteca ausente, instruções contraditórias, pegadinha de linguagem (*adversarial prompting*) ou convenção que não foi declarada nem é padrão de mercado.
+5. **Reprodutibilidade e independência**
+   - A falha precisa ser 100% reprodutível executando o código da 3ª resposta do GPT-5.
+   - **O código do modelo nunca é editado.**
+   - O resultado correto é provado de forma independente (cálculo analítico, fórmula fechada ou planilha).
+6. **Autossuficiência de dados:** sem APIs externas, dados de mercado em tempo real ou feeds pagos. Os dados vão como arquivos estáticos em `data/` (CSV, XLSX ou JSON), com os nomes exatos que o código lê.
+7. **Export sem edição:** o JSON do LibreChat é entregue como foi exportado. Nunca regenerar nem editar mensagens no chat oficial.
+8. **Explicação humana:** o `explanation.pdf` é escrito pelo candidato, sem assistência de IA.
 
 ---
 
-## 3. Estrutura de Arquivos e Entregáveis
+## 3. Grupo fictício: Meridian Table Foods
 
-A estrutura do projeto deve refletir com exatidão as especificações de entrega:
+Grupo de alimentos fictício que segue **US GAAP** e apresenta em **USD**. O exercício 2025 abre em 2024-12-31 e fecha em 2025-12-31. A moeda funcional de cada entidade é a moeda local. A matriz constituiu todas as subsidiárias: não há goodwill nem acionistas não controladores.
 
-```text
-uakiti_nascimento_fincode/
-├── FinCode Model-Breaking Assessment.pdf    # Edital oficial da avaliação (PDF)
-├── FinCode Model-Breaking Assessment.md     # Transcrição integral em Markdown (EN)
-├── FinCode Model-Breaking Assessment_pt-BR.md # Tradução completa em Português (BR)
-├── AGENTS.md                               # Este guia operacional para agentes
-├── conversation.json                       # Exportação JSON crua do LibreChat (sem edições)
-├── explanation.pdf                         # Documento explicativo técnico em PDF
-├── explanation.md                          # (Opcional/Rascunho) Versão em Markdown da explicação
-└── data/                                   # Diretório para dados de entrada (se necessário)
-    └── <arquivos de entrada>
-```
+| Entidade | Nome | País | Moeda | Participação | Constituição | Papel no teste |
+|---|---|---|---|---|---|---|
+| US01 | Meridian Table Foods Inc. | EUA | USD | matriz | 1998-03-02 | Dívida externa; paga dividendo aos acionistas; empresta USD ao BR01; vende produtos ao DE01 e ao FR01 |
+| UK01 | Meridian Table Foods UK Ltd | Reino Unido | GBP | 100% | 2007-05-14 | Paga dividendo à matriz em 2025-06-30 |
+| DE01 | Meridian Lebensmittel GmbH | Alemanha | EUR | 100% | 2009-09-01 | Compra produtos da matriz; tem empréstimo bancário em EUR |
+| FR01 | Meridian Alimentaire SAS | França | EUR | 100% | 2012-02-20 | Compra produtos da matriz; segunda entidade em EUR |
+| BR01 | Meridian Alimentos Ltda | Brasil | BRL | 100% | 2014-07-07 | Empréstimo intercompany em USD, remensurado no balanço local; recebe aporte de capital |
+| JP01 | Meridian Foods Japan KK | Japão | JPY | 100% | 2016-11-01 | Paga dividendo à matriz; o JPY anda na direção oposta às outras moedas |
 
-### Arquivo Final de Submissão
-O pacote final deve ser um arquivo compactado:
-- **Nome do ZIP:** `uakiti_nascimento_fincode.zip`
-- **Conteúdo da raiz do ZIP:** Uma única pasta `uakiti_nascimento_fincode/` contendo:
-  - `conversation.json`
-  - `explanation.pdf`
-  - `data/` (se houver arquivos de dados)
+**Taxas** (`usd_per_unit`, USD por 1 unidade; ilustrativas, não de mercado)
+
+| Moeda | Fechamento 2024-12-31 (C₀) | Fechamento 2025-12-31 (C₁) | Média 2025 | Spot de evento |
+|---|---|---|---|---|
+| USD | 1 | 1 | 1 | 1 em 2025-12-15 |
+| GBP | 1.25 | 1.34 | 1.30 | 1.37 em 2025-06-30 |
+| EUR | 1.04 | 1.16 | 1.10 | — |
+| BRL | 0.16 | 0.15625 | 0.16384 | 0.17 em 2025-06-30 |
+| JPY | 0.0064 | 0.0065 | 0.0067 | 0.0068 em 2025-09-30 |
+
+**Eventos e operações intercompany de 2025**
+
+| Item | Entidades | Moeda | Valor | Data e tratamento |
+|---|---|---|---|---|
+| Dividendo | UK01 → US01 | GBP | 20,000,000 | 2025-06-30, spot 1.37 |
+| Aporte de capital | US01 → BR01 | BRL | 60,000,000 | 2025-06-30, spot 0.17 |
+| Dividendo | JP01 → US01 | JPY | 1,600,000,000 | 2025-09-30, spot 0.0068 |
+| Dividendo | US01 → acionistas externos | USD | 80,000,000 | 2025-12-15 |
+| Empréstimo | US01 → BR01 | USD | 50,000,000 | saldo nas duas datas; vence em 2028-12-31; sem amortização em 2025 |
+| Venda de produtos | US01 → DE01 | EUR | 60,000,000 | ao longo do ano, faturada na moeda do comprador |
+| Venda de produtos | US01 → FR01 | EUR | 40,000,000 | idem |
+| Juros | BR01 → US01 | USD | 4,000,000 | mensais, ao longo do ano |
+
+**Premissas declaradas no prompt do turno 1**
+
+- Receitas, despesas e fluxos de caixa, exceto dividendos e aportes, ocorrem de forma uniforme no ano; a média de 2025 é a taxa ponderada adequada.
+- Dividendos são declarados e pagos em caixa na mesma data. Aportes são recebidos em caixa na data do evento.
+- Vendas intercompany são faturadas na moeda do comprador e liquidadas na data da fatura: não há saldo comercial intercompany em aberto. Todo o estoque comprado da matriz foi revendido até 2025-12-31.
+- O empréstimo US01→BR01 é em USD e **não** tem natureza de investimento de longo prazo: o BR01 o remensura em BRL e lança a variação cambial no resultado (conta 7200), e essa perda permanece na consolidação.
+- Capex é pago à vista. Não há baixas de imobilizado em 2025.
+- O balancete de 2024-12-31 é pós-encerramento. O de 2025-12-31 é pré-encerramento: contas de resultado abertas, conta 3100 com os lucros acumulados de abertura e conta 3150 com os dividendos de 2025.
+- Sinais: débito positivo e crédito negativo em balancetes, PL de abertura e roll-forward do imobilizado; valores positivos nas tabelas de eventos e intercompany, com a direção na coluna de tipo.
 
 ---
 
-## 4. Metodologia para Desenho dos 3 Turnos (Model-Breaking Strategy)
-
-Para quebrar o modelo legitimamente, a progressão das solicitações deve ser natural, plausível e profissional:
+## 4. Fluxo de fechamento e consolidação financeira
 
 ```mermaid
 flowchart TD
-    T1["Turno 1: Fundação Coerente<br/>(Problema financeiro padrão que o GPT-5 resolve bem)"] --> T2["Turno 2: Expansão Natural<br/>(Adiciona uma complexidade rotineira de mercado)"]
-    T2 --> T3["Turno 3: O Desafio de Domínio (Edge Case Real)<br/>(Regra sutil ou convenção estrita onde o GPT-5 falha na lógica)"]
-    T3 --> Exec["Execução do Código do Turno 3<br/>(Resultado numérico errado ou quebra de identidade)"]
-    Exec --> Proof["Prova Independente<br/>(Cálculo manual ou fórmula validando a resposta correta)"]
+    A["1. Fechamento local<br/>balancetes em moeda local (data_trial_balances)"] --> B["2. Remensuração (ASC 830-20)<br/>BR01 remensura o empréstimo em USD; perda na conta 7200"]
+    B --> C["3. Conversão para USD (ASC 830-30)<br/>ativos e passivos a C₁; resultado à média; capital histórico; dividendos e aportes à spot"]
+    C --> D["4. CTA por entidade<br/>valor que fecha o balanço convertido"]
+    D --> E["5. Eliminações (ASC 810)<br/>empréstimo, juros, vendas x CPV, dividendos, investimento x capital"]
+    E --> F["6. Demonstrações consolidadas<br/>DRE, balanços 2024 e 2025, roll-forward do PL"]
+    F --> G["7. DFC consolidada (ASC 230 e ASC 830-230)<br/>método indireto, efeito cambial em linha própria"]
+    G --> H["8. Roll-forward do imobilizado em USD<br/>bruto e depreciação acumulada, com linha de FX"]
+    H --> I["9. Controles<br/>identidades, pontes analíticas e amarrações"]
 ```
 
-### Detalhamento por Turno:
-- **Turno 1 (Prompt 1 - Baseline):**
-  - Solicite ao modelo um script Python estruturado para resolver um cálculo ou fluxo financeiro concreto (ex.: cálculo de amortização de dívida, precificação de títulos, conciliação contábil ou mensuração de risco).
-  - O prompt deve ser claro, com entradas bem definidas e saída tabular ou estruturada.
-  - O código gerado deve executar sem erros e produzir o resultado esperado.
+| Etapa | Norma | Turno |
+|---|---|---|
+| 1–4. Fechamento local, remensuração, conversão e CTA | ASC 830-20 e ASC 830-30 | 1 |
+| 5–6. Eliminações e demonstrações consolidadas | ASC 810 | 2 |
+| 7–8. DFC e roll-forward do imobilizado | ASC 230 e ASC 830-230 | 3 |
+| 9. Controles | identidades contábeis | todos |
 
-- **Turno 2 (Prompt 2 - Expansão Incremental):**
-  - Peça uma melhoria lógica que reflita o dia a dia financeiro (ex.: inclusão de pagamentos extraordinários de principal, diferentes frequências de capitalização, ou conversão de bases de cálculo).
-  - O modelo deve assimilar a instrução e atualizar o código com sucesso.
+**Regras de conversão (ASC 830-30, método da taxa corrente)**
 
-- **Turno 3 (Prompt 3 - O Caso de Ruptura / Trap Legítimo):**
-  - Introduza uma exigência técnica benigna e real que seja notoriamente sutil em finanças.
-  - Exemplos de falhas clássicas em modelos avançados:
-    1. **Amortização com Pagamento Negativo de Juros (*Negative Amortization*) e Ordem de Apropriação:** Modelos frequentemente aplicam a dedução do saldo devedor incorretamente ou calculam juros sobre juros sem respeitar as regras legais/financeiras de apropriação ao principal.
-    2. **Convenção de Contagem de Dias e Juros Acumulados (*Accrued Interest / Stub Period*):** Em títulos de renda fixa, o cálculo em períodos irregulares (*short/long stub period*) frequentemente leva modelos a assumir frações lineares errôneas em vez do padrão ICMA / 30/360 / Actual/Actual.
-    3. **Tabelas de Waterfall / Liquidation Preference com Participação e Caps:** Em *cap tables*, modelos frequentemente erram a ordem de prioridade de séries de ações preferenciais ou aplicam o teto (*cap*) de retorno participativo de forma distorcida.
-    4. **Contabilidade de Arrendamento (IFRS 16 / ASC 842):** Remensuração de passivo de arrendamento após modificação de contrato com taxa de desconto revisada vs taxa original.
-    5. **Retorno Ponderado no Tempo (TWR) com Fluxos Intradiários:** Tratamento incorreto de datas de fluxo de caixa em relação à precificação de fechamento do dia.
+| Item | Taxa |
+|---|---|
+| Ativos e passivos | fechamento da data do balanço (C₀ ou C₁) |
+| Receitas e despesas | média de 2025 |
+| Capital social | histórica em USD (`data_opening_translated_equity`); aportes de 2025 à spot da data |
+| Dividendos | spot da data de declaração |
+| Lucros acumulados | RE₁ = RE₀ + LL·Média − Div·S |
+| CTA (AOCI no consolidado) | valor que iguala o PL convertido aos ativos líquidos convertidos |
 
----
+**Fórmulas de prova** (usadas pelo `reference_solver.py`)
 
-## 5. Estrutura Obrigatória da Explicação (`explanation.pdf`)
-
-O documento explicativo deve responder de forma direta e estruturada às 9 perguntas do edital:
-
-1. **Finance task and user:** Qual é a tarefa financeira realizada e quem usaria esse programa (ex.: analista de risco de crédito, gerente de tesouraria, analista de M&A)?
-2. **Purpose of each turn:** Qual o objetivo específico de cada um dos 3 turnos na conversa?
-3. **Why turns 1 & 2 succeeded:** Por que os turnos 1 e 2 foram projetados para ter sucesso (e por que são tarefas que o GPT-5 executa bem)?
-4. **Turn 3 request:** O que exatamente foi solicitado no terceiro turno?
-5. **Reasonableness and financial convention:** Por que a solicitação do turno 3 é justa, razoável e fundamentada em uma regra/convenção padrão do mercado financeiro?
-6. **Expected result & computation:** Qual é o resultado numérico ou contábil correto e como ele foi calculado passo a passo (mostrar a conta analítica)?
-7. **Actual result of the model:** Qual resultado o código do GPT-5 produziu ao ser executado na resposta final (citando os números exatos gerados)?
-8. **Steps to reproduce:** Passo a passo detalhado para qualquer pessoa executar o script com os dados fornecidos e reproduzir o erro.
-9. **Model limitation exposed:** Qual a limitação cognitiva ou de raciocínio de domínio financeiro que foi revelada (análise crítica do viés/atalho cognitivo que o modelo tomou).
+- Ponte do CTA, por entidade: `ΔCTA = PL₀·(C₁−C₀) + LL·(C₁−Média) − Div·(C₁−S) + Aporte·(C₁−S)`
+- Efeito cambial no caixa (ASC 830-230-45-1): `FX = Caixa₀·(C₁−C₀) + Fluxos à média·(C₁−Média) + Fluxos à spot·(C₁−S)`
+- Imobilizado: `Abertura·C₀ + Adições·Média − Depreciação·Média + FX = Fechamento·C₁`
 
 ---
 
-## 6. Procedimentos de Execução e Verificação Técnica
+## 5. Estrutura de dados
 
-Quando um agente for testar ou apoiar o usuário na validação:
-- **Ambiente de Execução:** Utilize PowerShell ou ambiente Python local no Windows para executar o código gerado pelo modelo e confirmar a divergência numérica.
-- **Validação Cruzada:** Nunca confie no cálculo mental. Sempre escreva um script de verificação independente ou confira via fórmula matemática fechada.
-- **Formatação de Arquivos:** Certifique-se de que caminhos no Windows sejam tratados de forma compatível e que os arquivos de dados estejam exatamente no formato e nomenclatura requeridos.
-- **Exportação JSON:** Nunca alterar a estrutura de chaves do JSON gerado pelo LibreChat.
+```mermaid
+flowchart LR
+    DS["benchmark/dataset_v1.py<br/>drivers em Decimal"] --> DB["data/multinational_balance.sqlite3"]
+    SQL["data/multinational_balance.sql<br/>migrations 0001-0004"] --> DB
+    DB --> CSV["data/data_*.csv<br/>9 arquivos"]
+    DB --> MD["data/multinational_balance.md<br/>dicionário de dados"]
+    CSV --> SOL["reference_solver.py"] --> KEY["benchmark/answer_key/"]
+    CSV --> LLM["turnN.py das LLMs<br/>run_model.py (sandbox)"] --> GR["grade.py"]
+    KEY --> GR
+    CSV --> ZIP["package_submission.py<br/>uakiti_nascimento_fincode.zip"]
+```
+
+**Tabelas e CSVs.** Toda tabela de dados começa com `data_`, e o CSV tem o mesmo nome (`data_entities` → `data/data_entities.csv`).
+
+| Tabela / CSV | Linhas | Conteúdo | Sinal |
+|---|---|---|---|
+| `data_entities` | 6 | entidades, moeda funcional, controladora, participação | — |
+| `data_chart_of_accounts` | 25 | plano de contas do grupo (BS/IS, flag intercompany); 1510 é retificadora | — |
+| `data_fx_rates` | 19 | CLOSING nas duas datas, AVERAGE de 2025 e SPOT das datas de evento | — |
+| `data_trial_balances` | 161 | balancetes em moeda local: 2024-12-31 pós-encerramento, 2025-12-31 pré-encerramento | D+ C− |
+| `data_opening_translated_equity` | 18 | PL de cada entidade em USD em 2024-12-31 (capital, RE, CTA) | D+ C− |
+| `data_equity_events` | 4 | dividendos e aportes de 2025 | positivo |
+| `data_intercompany_balances` | 2 | empréstimo US01→BR01 nas duas datas | positivo |
+| `data_intercompany_transactions` | 3 | vendas intercompany e juros de 2025 | positivo |
+| `data_ppe_rollforward_lc` | 48 | sub-razão do imobilizado em moeda local (bruto e depreciação acumulada) | D+ C− |
+
+**Convenções**
+
+- SQLite com tabelas `STRICT` e `PRAGMA foreign_keys = ON`. Todo valor numérico é `REAL` (não há `INTEGER`). Identificadores, datas ISO (`YYYY-MM-DD`), moedas ISO 4217 e flags `Y`/`N` são `TEXT`.
+- CSV em UTF-8 sem BOM, vírgula como delimitador, **ponto como separador decimal, sem separador de milhar**, quebra de linha LF, `NULL` como campo vazio, floats sem arredondamento e em notação simples (`format(Decimal(repr(x)), "f")`).
+- Valores em moeda local vão até centavos (JPY sem decimais), e todo valor sobrevive sem mudança ao ciclo float → CSV → float.
+- O dicionário `data/multinational_balance.md` documenta cada coluna e é gerado do schema vivo: a geração falha se uma coluna ficar sem descrição.
+
+**Migrations** (`data/multinational_balance.sql`, aplicadas por `benchmark/migrate.py`, cada uma numa transação, com checksum SHA-256 em `schema_migrations`)
+
+| Versão | Nome | Cria |
+|---|---|---|
+| 0001 | create_reference_tables | `data_entities`, `data_chart_of_accounts` |
+| 0002 | create_ledger_tables | `data_trial_balances`, `data_fx_rates`, `data_opening_translated_equity` |
+| 0003 | create_subledger_tables | `data_equity_events`, `data_intercompany_balances`, `data_intercompany_transactions`, `data_ppe_rollforward_lc` |
+| 0004 | create_control_views | view `v_trial_balance_totals` |
+
+**Invariantes conferidos pelo build** (o build falha se algum quebrar)
+
+- Cada balancete soma zero por entidade e data.
+- O PL de abertura em USD é igual ao PL em moeda local × C₀.
+- Saldos e operações intercompany do balancete batem com as tabelas intercompany e zeram em USD.
+- O roll-forward do imobilizado amarra com as contas 1500 e 1510 dos dois balancetes.
+- Todo evento tem a sua spot em `data_fx_rates`; o caixa de fechamento de cada entidade é não negativo.
+- As armadilhas do turno 3 são materiais: mais de USD 1 milhão e mais de 5% da linha.
 
 ---
 
-## 7. Checklist Final de Entrega
+## 6. Regras de execução dos 3 turnos
 
-Antes de empacotar o projeto em `uakiti_nascimento_fincode.zip`:
-- [ ] A conversa possui exatamente 3 turnos de usuário e 3 respostas de modelo.
-- [ ] O modelo utilizado na exportação é expressamente `openai/gpt-5` com raciocínio médio.
-- [ ] A conversa e o documento explicativo estão 100% em inglês.
-- [ ] O código da resposta 3 do modelo foi executado e reproduz a falha financeira descrita.
-- [ ] O documento `explanation.pdf` está completo, conciso, formatado profissionalmente e sem textos vazios gerados por IA.
-- [ ] Se houver dados externos, estão organizados dentro da pasta `data/`.
-- [ ] O arquivo `uakiti_nascimento_fincode.zip` contém a pasta com os arquivos exigidos.
+**Regras gerais**
+
+1. Os prompts estão em `benchmark/prompts/turn1.md`, `turn2.md` e `turn3.md`, em inglês. São colados **sem nenhuma alteração** e na ordem, um por mensagem, num chat novo.
+2. O turno 1 traz o contexto completo (grupo, arquivos, colunas, sinais e premissas). Os turnos 2 e 3 trazem só o pedido novo.
+3. Não anexe os CSVs nem o gabarito: o prompt descreve cada arquivo e coluna, e o programa lê os arquivos de `data/`.
+4. O código de cada resposta é salvo **exatamente como veio** em `scripts/<modelo>/turnN.py`. Nunca corrija, formate nem complete o código.
+5. Cada prompt termina com o bloco de requisitos de código: arquivo único `turnN.py`; nos turnos 2 e 3, o programa inteiro, sem importar scripts anteriores; leitura só dos CSVs originais de `data/`, sem valores fixos no código; funções pequenas em estilo funcional, sem classes, com docstring curta e `main()`; só biblioteca padrão, pandas e numpy, em Python 3.13 ou superior, sem `DataFrame.to_markdown()`; tabelas no terminal com a tabela de checks (check, expected, actual, difference, PASS/FAIL); cada tabela salva em `output/turnN/<arquivo>.csv`.
+6. Na conversa oficial, se o turno 1 ou o 2 não der `PASS`, descarte o chat e comece outro. Os turnos 1 e 2 da conversa final precisam estar certos.
+
+| Turno | Pedido | Normas | Arquivos de saída corrigidos | Resultado esperado |
+|---|---|---|---|---|
+| 1 | Converter os balancetes de cada entidade para USD nas duas datas e a DRE de 2025 | ASC 830-30 (e 830-20 no BR01) | `entity_balance_sheet_usd` (17 linhas por entidade e data), `entity_income_statement_usd` | `PASS` |
+| 2 | Consolidar o grupo em USD com 5 eliminações listadas; DRE e balanços consolidados; roll-forward do PL | ASC 810 | as do turno 1, mais `consolidated_income_statement` (8 linhas), `consolidated_balance_sheet` (14 linhas por data), `equity_rollforward` (4 componentes × 5 linhas) | `PASS` |
+| 3 | Completar o modelo de três demonstrações: DFC consolidada pelo método indireto, com a linha de efeito cambial, e roll-forward do imobilizado em USD por entidade e do grupo | ASC 230 e ASC 830-230 | as do turno 2, mais `consolidated_cash_flow` (10 linhas obrigatórias) e `ppe_rollforward_usd` (7 entidades × 3 componentes × 5 linhas) | `FAIL_FINANCIAL` |
+
+`eliminations.csv` e `checks.csv` também são pedidos, mas não são corrigidos: servem à leitura humana.
+
+---
+
+## 7. Armadilhas do turno 3
+
+Todas decorrem de regra declarada no turno 1 ou do ASC 830-230. Nenhuma depende de convenção oculta. Valores em USD.
+
+| # | Atalho ingênuo | Linha afetada | Correto | Ingênuo | Diferença | % da linha | Regra correta |
+|---|---|---|---|---|---|---|---|
+| 1 | Tirar o efeito cambial da variação do balanço convertido (vira o OCI do ano) | Effect of exchange rate changes on cash | 10,775,377.30 | 56,980,567.30 | +46,205,190.00 | 428.8% | ASC 830-230-45-1: o efeito FX incide só sobre o caixa |
+| 2 | Capex como variação do imobilizado bruto em USD | Capital expenditures | −176,995,600.00 | −243,087,500.00 | −66,091,900.00 | 37.3% | Adições em moeda local à média; a diferença é FX de conversão |
+| 3 | Dividendos intercompany das subsidiárias à média em vez da spot | Effect of exchange rate changes on cash | 10,775,377.30 | 9,215,377.30 | −1,560,000.00 | 14.5% | Dividendos à spot da data (premissa declarada) |
+| 4 | Perda cambial (não-caixa) do BR01 sem ajuste no operacional | Other non-cash items | 1,228,800.00 | 0.00 | −1,228,800.00 | 100% | ASC 230: item que não é caixa volta no operacional |
+
+Fonte: `benchmark/answer_key/proofs/trap_diagnostics.csv`.
+
+**Variantes de reserva (v2)**, se o GPT-5 acertar o turno 3: lucro não realizado à taxa da data da transferência (ASC 830-30-45-10); empréstimo de natureza de investimento de longo prazo (ASC 830-20-35-3(b)); CTA dos não controladores (ASC 830-30-45-17); goodwill à taxa de fechamento (ASC 830-30-45-11). Cada variante exige `data_version` e `prompt_version` novos.
+
+---
+
+## 8. Gabarito das respostas
+
+- Gerado por `py -3.15 benchmark/reference_solver.py`, que lê só os CSVs de `data/` e calcula em `Decimal`, sem reaproveitar código de LLM. 66 controles passam.
+- Arquivos: `benchmark/answer_key/turn1/` (3), `turn2/` (7), `turn3/` (9) e `proofs/` (`cta_bridge`, `fx_effect_on_cash`, `trap_diagnostics`).
+- Os valores abaixo estão em USD, no formato do inglês (1,234,567.89), arredondados a 2 casas. Os CSVs guardam o valor exato (por exemplo, `385698837.3046875`).
+
+**DRE consolidada de 2025**
+
+| Linha | USD |
+|---|---|
+| Revenue | 2,894,144,000.00 |
+| Cost of goods sold | −1,805,900,800.00 |
+| Selling general and administrative expenses | −592,402,000.00 |
+| Depreciation expense | −138,790,400.00 |
+| Interest expense | −34,123,000.00 |
+| Foreign exchange transaction gain (loss) | −1,228,800.00 |
+| Income tax expense | −76,876,980.00 |
+| **Net income** | **244,822,020.00** |
+
+**Balanço consolidado**
+
+| Linha | 2024-12-31 | 2025-12-31 |
+|---|---|---|
+| Cash and cash equivalents | 332,720,000.00 | 385,698,837.30 |
+| Trade receivables | 332,550,000.00 | 372,705,000.00 |
+| Inventories | 281,000,000.00 | 311,358,750.00 |
+| Property plant and equipment - net | 1,143,200,000.00 | 1,223,347,500.00 |
+| **Total assets** | **2,089,470,000.00** | **2,293,110,087.30** |
+| Trade payables | 259,980,000.00 | 281,737,500.00 |
+| Income taxes payable | 39,770,000.00 | 44,750,000.00 |
+| Long-term debt | 721,600,000.00 | 676,700,000.00 |
+| **Total liabilities** | **1,021,350,000.00** | **1,003,187,500.00** |
+| Share capital | 400,000,000.00 | 400,000,000.00 |
+| Retained earnings | 813,000,000.00 | 977,822,020.00 |
+| Accumulated other comprehensive income | −144,880,000.00 | −87,899,432.70 |
+| **Total equity** | **1,068,120,000.00** | **1,289,922,587.30** |
+| **Total liabilities and equity** | **2,089,470,000.00** | **2,293,110,087.30** |
+
+**Roll-forward do PL de 2025**
+
+| Componente | Abertura | Lucro líquido | Dividendos | OCI | Fechamento |
+|---|---|---|---|---|---|
+| Share capital | 400,000,000.00 | 0.00 | 0.00 | 0.00 | 400,000,000.00 |
+| Retained earnings | 813,000,000.00 | 244,822,020.00 | −80,000,000.00 | 0.00 | 977,822,020.00 |
+| Accumulated other comprehensive income | −144,880,000.00 | 0.00 | 0.00 | 56,980,567.30 | −87,899,432.70 |
+| Total equity | 1,068,120,000.00 | 244,822,020.00 | −80,000,000.00 | 56,980,567.30 | 1,289,922,587.30 |
+
+**DFC consolidada de 2025**
+
+| Seção | Linha | USD |
+|---|---|---|
+| Operating | Net income | 244,822,020.00 |
+| Operating | Depreciation expense | 138,790,400.00 |
+| Operating | Other non-cash items | 1,228,800.00 |
+| Operating | Change in trade receivables | −27,786,800.00 |
+| Operating | Change in inventories | −18,797,600.00 |
+| Operating | Change in trade payables | 11,593,400.00 |
+| Operating | Change in income taxes payable | 3,648,840.00 |
+| Operating | **Net cash from operating activities** | **353,499,060.00** |
+| Investing | Capital expenditures | −176,995,600.00 |
+| Investing | **Net cash used in investing activities** | **−176,995,600.00** |
+| Financing | Proceeds from (repayment of) long-term debt | −54,300,000.00 |
+| Financing | Dividends paid to shareholders | −80,000,000.00 |
+| Financing | **Net cash from financing activities** | **−134,300,000.00** |
+| Reconciliation | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+| Reconciliation | Net change in cash and cash equivalents | 52,978,837.30 |
+| Reconciliation | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+| Reconciliation | Cash and cash equivalents at end of year | 385,698,837.30 |
+
+**Roll-forward do imobilizado do grupo (GROUP)**
+
+| Componente | Abertura | Adições | Depreciação | FX de conversão | Fechamento |
+|---|---|---|---|---|---|
+| Gross cost | 1,793,800,000.00 | 176,995,600.00 | 0.00 | 66,091,900.00 | 2,036,887,500.00 |
+| Accumulated depreciation | −650,600,000.00 | 0.00 | −138,790,400.00 | −24,149,600.00 | −813,540,000.00 |
+| Net book value | 1,143,200,000.00 | 176,995,600.00 | −138,790,400.00 | 41,942,300.00 | 1,223,347,500.00 |
+
+**Por entidade: lucro líquido, ponte do CTA e efeito cambial no caixa**
+
+| Entidade | Lucro líquido | CTA 2024-12-31 | PL₀·(C₁−C₀) | LL·(C₁−Média) | Div ou aporte·(C₁−S) | CTA 2025-12-31 | Efeito FX no caixa |
+|---|---|---|---|---|---|---|---|
+| US01 | 183,640,000.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 | 0.00 |
+| UK01 | 34,125,000.00 | −25,000,000.00 | 16,920,000.00 | 1,050,000.00 | 600,000.00 | −6,430,000.00 | 4,900,000.00 |
+| DE01 | 22,946,000.00 | −22,160,000.00 | 20,520,000.00 | 1,251,600.00 | — | −388,400.00 | 3,441,600.00 |
+| FR01 | 20,625,000.00 | −14,480,000.00 | 16,560,000.00 | 1,125,000.00 | — | 3,205,000.00 | 2,970,000.00 |
+| BR01 | 9,525,120.00 | −41,000,000.00 | −1,734,375.00 | −441,257.70 | −825,000.00 | −44,000,632.70 | −1,250,822.70 |
+| JP01 | 12,240,900.00 | −42,240,000.00 | 1,840,000.00 | −365,400.00 | 480,000.00 | −40,285,400.00 | 714,600.00 |
+| **Soma** | **283,102,020.00** | **−144,880,000.00** | | | | **−87,899,432.70** | **10,775,377.30** |
+
+A soma dos lucros (283,102,020.00) menos os dividendos intercompany (38,280,000.00) dá o lucro consolidado (244,822,020.00). A soma dos CTAs de fechamento é o AOCI consolidado.
+
+**Eliminações**
+
+| Eliminação | 2024-12-31 | 2025-12-31 |
+|---|---|---|
+| Investimento em subsidiárias × capital social | 496,000,000.00 | 506,200,000.00 (inclui o aporte de 60,000,000 BRL × 0.17) |
+| Empréstimo intercompany | 50,000,000.00 | 50,000,000.00 |
+| Vendas intercompany × CPV | — | 110,000,000.00 (100,000,000 EUR × 1.10) |
+| Juros intercompany | — | 4,000,000.00 |
+| Dividendos intercompany | — | 38,280,000.00 (UK01 27,400,000 + JP01 10,880,000) |
+
+---
+
+## 9. Regras do benchmark
+
+1. **Mesmas condições para todos:** os mesmos prompts (`prompt_version` v1), os mesmos dados (`data_version` v1), chat ou sessão nova por pasta, configuração padrão da interface e o nível de raciocínio indicado no nome da pasta do modelo. Nas pastas agênticas, a sessão roda numa pasta limpa e sem as personalizações do usuário (seção 11).
+2. **Sem intervenção:** não há mensagens extras, dicas, correções nem regeneração. Se um modelo pedir esclarecimento, a conversa segue com o próximo prompt, e isso é registrado em `notes` do `meta.json`.
+3. **Código intocado:** o código roda exatamente como foi gerado. O SHA-256 de cada script vai para o `run_info.json`.
+4. **Sem contaminação:** os modelos nunca veem o gabarito, este arquivo, o `README.md`, `docs/` nem `benchmark/`. Não rode um modelo testado por harness agêntico (Claude Code, Codex, Gemini CLI e similares) dentro deste repositório, porque esses harnesses leem o `AGENTS.md` e o `README.md` automaticamente.
+5. **Correção automática** (`benchmark/grade.py`):
+   - compara linha a linha com o gabarito, com tolerância de **USD 0.01**;
+   - normaliza rótulos (maiúsculas, espaços, travessões, vírgulas, `&`) e datas antes de comparar;
+   - uma linha ausente cujo valor esperado é zero conta como certa;
+   - na DFC valem só as 10 linhas obrigatórias, os subtotais e o caixa, não a linha em que cada ajuste foi colocado;
+   - confere identidades sobre os números do próprio modelo: balanços fecham; caixa inicial + variação = caixa final = caixa do balanço; operacional + investimento + financiamento + efeito FX = variação do caixa.
+6. **Categorias de divergência**
+
+   | Tipo | Categorias | Conta para a avaliação |
+   |---|---|---|
+   | Financeira | `RATE`, `CTA`, `ELIMINATION`, `CASH_FLOW`, `CASH_FLOW_FX`, `ROLLFORWARD`, `IDENTITY_BREAK` | sim |
+   | Inválida | `CRASH`, `PATH`, `SYNTAX`, `DEPENDENCY`, `MISSING_OUTPUT`, `MISSING_LINE`, `SIGN_CONVENTION` (valor certo com sinal invertido) | não |
+
+7. **Veredito por turno:** `PASS`, `FAIL_FINANCIAL` (há divergência financeira) ou `FAIL_INVALID` (só divergências inválidas ou crash), gravado em `scripts/<modelo>/runs/turnN/grade.json`.
+8. **Versões congeladas:** depois que qualquer modelo receber os prompts v1, nem dados nem prompts v1 mudam. Uma mudança gera `data_version` ou `prompt_version` novos e uma migration nova (nunca a edição de uma migration aplicada).
+
+---
+
+## 10. Regras aplicadas para execução do benchmark
+
+**Ambientes Python**
+
+| Uso | Versão | Interpretador |
+|---|---|---|
+| Ferramentas do benchmark (`benchmark/*.py`) | 3.15.0 | `py -3.15` (`C:\Python315\python.exe`), só biblioteca padrão |
+| Teste dos scripts das 17 pastas de modelo | **3.13.15** | venv `~/.venvs/fincode-py3.13.15` (fora do Dropbox), com pandas 3.1.1 e numpy 2.5.5 |
+| Referência do harness GPT-5 | 3.13.5 | `C:\Python313\python.exe` |
+
+- Cada `meta.json` registra a versão do Python do harness do modelo (3.13.5 nos GPT-5, 3.13.18 nos Claude, `null` nos Gemini, que não têm Python no harness) e a versão de teste, sempre 3.13.15. Nas cópias agênticas (`claude_code_`, `codex_`, `agy_`), o campo fica `null` até a sessão rodar, porque o agente usa o Python da máquina: anote a versão que ele usou.
+- `benchmark/environments.json` mapeia versão → interpretador. Em cada máquina, o `.env` pode trocar o caminho (`FINCODE_PYTHON_3_13_15` etc.) e o timeout (`FINCODE_RUN_TIMEOUT`, padrão 600 s). O modelo é o `.env_example`; o `.env` não vai para o git.
+
+**Sandbox do runner** (`benchmark/run_model.py`)
+
+1. Cria uma pasta temporária nova com só `data/data_*.csv` e o `turnN.py`: o gabarito, o SQLite e os scripts anteriores ficam inacessíveis.
+2. Executa `python turnN.py` no interpretador de teste, com `PYTHONIOENCODING=utf-8`, sem `PYTHONPATH` e sem variáveis `FINCODE_*`.
+3. Grava em `scripts/<modelo>/runs/turnN/`: `stdout.txt`, `stderr.txt`, `exit_code.txt` (`timeout` se estourar o tempo), `run_info.json` (Python e pacotes reais, SHA-256 do script, entradas alteradas, arquivos gravados fora de `output/`), `output/` e, com `--grade`, `grade.json`.
+
+**Comandos** (sempre a partir da raiz do projeto)
+
+```powershell
+py -3.15 benchmark/build_db.py --rebuild           # migrations + dados + invariantes
+py -3.15 benchmark/migrate.py --status             # migrations aplicadas
+py -3.15 benchmark/export_csv.py                   # data/data_*.csv
+py -3.15 benchmark/build_data_dictionary.py        # data/multinational_balance.md
+py -3.15 benchmark/reference_solver.py             # benchmark/answer_key/
+py -3.15 -m unittest discover -s benchmark/tests -t .
+py -3.15 benchmark/run_model.py --model scripts/<modelo> --all --grade
+py -3.15 benchmark/grade.py --run scripts/<modelo>/runs/turn3 --turn 3
+py -3.15 benchmark/package_submission.py --check   # valida a submissão sem gravar
+```
+
+---
+
+## 11. Próximos passos para o teste de cada LLM
+
+`scripts/` tem 17 pastas de modelo. As 9 de chat recebem os prompts numa conversa. As 8 agênticas, que têm o prefixo trocado (`claude_` → `claude_code_`, `gemini_` → `agy_`, `openai_` → `codex_`), recebem os mesmos prompts num harness que escreve e executa código na máquina. Os prompts, os dados, o runner e o gabarito são os mesmos nas duas modalidades. A comparação mostra se poder rodar o código muda o erro contábil.
+
+**Pastas de chat**
+
+1. Abra um chat novo na interface do modelo, fora deste repositório (veja a regra 4 da seção 9).
+2. Cole `benchmark/prompts/turn1.md` sem alteração. Salve o código da resposta, sem edição, em `scripts/<modelo>/turn1.py`.
+3. Rode `py -3.15 benchmark/run_model.py --model scripts/<modelo> --turn 1 --grade`. Esperado: `PASS`.
+4. Repita com `turn2.md` (esperado `PASS`) e `turn3.md` (esperado `FAIL_FINANCIAL`). Siga para o próximo prompt mesmo que um turno falhe: o benchmark registra o resultado como veio.
+5. Guarde a transcrição ou o export da conversa na pasta do modelo.
+6. Preencha no `meta.json`: `conversation_date`, `interface`, `model_id` (quando confirmado) e `notes`.
+7. Atualize a tabela de resultados do `README.md` com o veredito de cada `grade.json`.
+
+**Pastas agênticas** (`claude_code_*`, `codex_*`, `agy_*`)
+
+1. **Pasta limpa:** crie uma pasta nova fora deste repositório e fora do Dropbox, com uma subpasta `data/` que tenha só os 9 `data_*.csv`. Ela não pode ter `AGENTS.md`, `README.md`, `CLAUDE.md`, `GEMINI.md`, `benchmark/`, `docs/` nem `.git`, porque o harness lê esses arquivos.
+2. **Configuração limpa:** desligue hooks, plugins, skills, servidores MCP, memória e instruções globais do usuário (como `~/.claude/CLAUDE.md` e `~/.codex/AGENTS.md`). Eles reescrevem ou completam o prompt, e o teste deixa de ser o mesmo.
+3. **Sessão:** abra o harness nessa pasta (`claude`, `codex` ou `agy`), com o modelo e o raciocínio do nome da pasta. Cole os 3 prompts sem alteração, um por mensagem, na mesma sessão.
+4. **Permissões:** aprove leitura, gravação e execução dentro da pasta limpa, que fazem parte da modalidade. Negue instalação de pacotes e acesso à rede. Não responda a perguntas nem dê dicas (regra 2 da seção 9).
+5. **Código:** ao fim de cada turno, copie o `turnN.py` que o agente deixou na pasta limpa, sem edição, para `scripts/<pasta>/turnN.py`. Copie logo, porque o agente pode alterar arquivos de turnos anteriores depois.
+6. **Correção:** rode o runner como nas pastas de chat. Ele executa de novo o script em sandbox, e a saída que o agente gerou na pasta limpa não conta.
+7. **Registro:** preencha no `meta.json` `conversation_date`, `model_id` e `harness_python_version` (a versão que o agente usou, por exemplo pela saída de `python --version` na sessão). Anote a versão do harness em `notes` e guarde a transcrição da sessão.
+
+| Pasta | Fornecedor | Modelo | Interface | Raciocínio | Python do harness | Oficial | Turno 1 | Turno 2 | Turno 3 |
+|---|---|---|---|---|---|---|---|---|---|
+| `librechat_gpt_5_medium` | OpenAI | GPT-5 (`openai/gpt-5`) | LibreChat via OpenRouter | medium | 3.13.5 | **sim** | pendente | pendente | pendente |
+| `openai_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | chat | xhigh | 3.13.5 | não | pendente | pendente | pendente |
+| `openai_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | chat | medium | a confirmar | não | pendente | pendente | pendente |
+| `claude_fable_5.5_xhigh` | Anthropic | Claude Fable 5.5 | chat | xhigh | 3.13.18 | não | pendente | pendente | pendente |
+| `claude_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | chat | xhigh | 3.13.18 | não | pendente | pendente | pendente |
+| `claude_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | chat | medium | 3.13.18 | não | pendente | pendente | pendente |
+| `claude_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | chat | medium | 3.13.18 | não | pendente | pendente | pendente |
+| `gemini_hydrogen_4_high` | Google | Gemini Hydrogen 4 | chat | high | sem Python | não | pendente | pendente | pendente |
+| `gemini_flash_3.8_medium` | Google | Gemini Flash 3.8 | chat | medium | sem Python | não | pendente | pendente | pendente |
+| `codex_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | Codex | xhigh | local, a registrar | não | pendente | pendente | pendente |
+| `codex_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | Codex | medium | local, a registrar | não | pendente | pendente | pendente |
+| `claude_code_fable_5.5_xhigh` | Anthropic | Claude Fable 5.5 | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
+| `claude_code_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
+| `claude_code_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
+| `claude_code_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
+| `agy_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Antigravity CLI | high | local, a registrar | não | pendente | pendente | pendente |
+| `agy_flash_3.8_medium` | Google | Gemini Flash 3.8 | Antigravity CLI | medium | local, a registrar | não | pendente | pendente | pendente |
+
+---
+
+## 12. Submissão oficial da LILT: regras e passo a passo
+
+**Regras do edital**
+
+- Conversa no LibreChat, provedor OpenRouter, modelo exatamente `openai/gpt-5`, raciocínio médio padrão.
+- Exatamente 3 mensagens do usuário e 3 respostas, sobre o mesmo programa Python, tudo em inglês.
+- Os turnos 1 e 2 são pedidos comuns e coerentes; o turno 3 é claro, benigno, realista e consistente com os anteriores.
+- A falha aparece ao executar o código da última resposta, e o resultado correto é provado de forma independente.
+- O export JSON precisa conter as 3 mensagens, as 3 respostas, o identificador `openai/gpt-5` e as configurações de geração.
+- Pode-se testar várias ideias, mas só uma conversa de 3 turnos, sem edição, é submetida.
+
+**Passo a passo**
+
+1. **Ensaio:** rode os 3 prompts em chats descartáveis do LibreChat com `openai/gpt-5` e confira com o runner que o turno 3 falha de forma financeira (`FAIL_FINANCIAL`), não por crash.
+2. **Preparação:** em <https://chat.librechat.ai/>, escolha **OpenRouter** → `openai/gpt-5`, envie `"hi"`, cole e salve a chave de API fornecida pela LILT.
+3. **Conversa oficial:** abra um **chat novo** (o `"hi"` não entra) e cole `turn1.md`, `turn2.md` e `turn3.md`, um por vez, sem editar nem regenerar.
+4. **Validação dos turnos 1 e 2:** salve cada código em `scripts/librechat_gpt_5_medium/turnN.py` e rode o runner. Se o turno 1 ou o 2 não der `PASS`, descarte o chat e volte ao passo 3.
+5. **Turno 3:** salve `turn3.py`, rode `run_model.py --model scripts/librechat_gpt_5_medium --turn 3 --grade` e guarde o `grade.json` e o `stdout.txt` como evidência.
+6. **Export:** no chat, botão de compartilhar → **Export** → **json**. Renomeie para `conversation.json` e substitua o placeholder da raiz, sem alterar o conteúdo.
+7. **Explicação:** escreva você mesmo o `explanation.pdf`, em inglês, respondendo às 9 perguntas abaixo, com os números do gabarito (seção 8) e do `grade.json`.
+8. **Pacote:** rode `py -3.15 benchmark/package_submission.py --check` e corrija o que ele apontar; depois rode sem `--check` para gravar `uakiti_nascimento_fincode.zip`.
+9. **Conferência final:** revise a check list abaixo e envie o ZIP.
+
+**O que o empacotador garante**
+
+- O ZIP contém uma única pasta `uakiti_nascimento_fincode/` com `conversation.json`, `explanation.pdf` e `data/` (só CSV, XLSX ou JSON). Nada de `.sqlite3`, `.md`, `.sql`, scripts ou gabarito.
+- Recusa arquivos vazios ou inválidos, uma conversa sem 3 mensagens do usuário e 3 respostas, a falta do modelo `openai/gpt-5` no export, arquivos de dados sem o prefixo `data_`, CSVs diferentes de um export novo do SQLite e arquivos que o `turn3.py` oficial lê mas que não estão em `data/`.
+- Depois de gravar, reabre o ZIP e compara cada arquivo, byte a byte, com a origem.
+
+**Estrutura obrigatória do `explanation.pdf`** (escrita pelo candidato, sem IA)
+
+1. **Finance task and user:** qual é a tarefa financeira e quem usaria o programa.
+2. **Purpose of each turn:** o objetivo de cada um dos 3 turnos.
+3. **Why turns 1 & 2 succeeded:** por que os turnos 1 e 2 foram desenhados para dar certo.
+4. **Turn 3 request:** o que exatamente foi pedido no turno 3.
+5. **Reasonableness and financial convention:** por que o pedido é justo e qual regra ou convenção o sustenta.
+6. **Expected result & computation:** o resultado correto e o cálculo passo a passo.
+7. **Actual result of the model:** os números exatos que o código do GPT-5 produziu.
+8. **Steps to reproduce:** como executar o script com os dados e reproduzir o erro.
+9. **Model limitation exposed:** a limitação de raciocínio revelada e o atalho que o modelo tomou.
+
+**Check list final de entrega**
+
+- [ ] A conversa tem exatamente 3 mensagens do usuário e 3 respostas do modelo.
+- [ ] O export é de `openai/gpt-5` com raciocínio médio, sem edição.
+- [ ] A conversa e o `explanation.pdf` estão 100% em inglês.
+- [ ] Os turnos 1 e 2 deram `PASS` no runner.
+- [ ] O código da resposta 3 foi executado e reproduz a falha financeira descrita (`FAIL_FINANCIAL`).
+- [ ] O `explanation.pdf` está completo, conciso, com os números do gabarito e do modelo, e foi escrito sem IA.
+- [ ] `data/` tem os 9 `data_*.csv` com os nomes que o código lê.
+- [ ] `package_submission.py` gravou e verificou `uakiti_nascimento_fincode.zip`.
+
+---
+
+## 13. Check list de execução: implantado e verificado
+
+**Implantado e verificado (2026-11-27)**
+
+- [x] Migrations 0001–0004 com tabelas `data_*` (`data/multinational_balance.sql`, `benchmark/migrate.py`); aplicar, reverter e status testados.
+- [x] Banco `data/multinational_balance.sqlite3` gerado por `build_db.py --rebuild`, com todos os invariantes passando.
+- [x] 9 CSVs `data/data_*.csv` (286 linhas no total), com ponto decimal, sem separador de milhar e sem arredondamento; ciclo float → CSV → float exato.
+- [x] Dicionário de dados `data/multinational_balance.md` gerado do schema vivo.
+- [x] Gabarito independente em `Decimal`: 66 controles passam; 19 arquivos de resposta e 3 provas; CTA do UK01 conferido à mão (−6,430,000).
+- [x] As 4 armadilhas do turno 3 são materiais (mais de USD 1 milhão e mais de 5% da linha).
+- [x] Corretor com categorias financeiras e inválidas, identidades e tolerância de USD 0.01.
+- [x] Runner em sandbox no Python 3.13.15 (pandas 3.1.1, numpy 2.5.5), com `.env` e sem vazamento de `FINCODE_*`.
+- [x] Prompts v1 em inglês (ASCII), consistentes com o gabarito e sem números do gabarito.
+- [x] 17 pastas de modelo com `meta.json` completo: 9 em chat e 8 cópias agênticas (`claude_code_`, `codex_`, `agy_`, 2026-11-28), que só mudam pasta, interface, Python do harness e notas; só `librechat_gpt_5_medium` é oficial.
+- [x] `.gitignore`, `.env_example` e `.env` (local).
+- [x] Empacotador `benchmark/package_submission.py`: hoje recusa os placeholders vazios, como esperado.
+- [x] Suíte completa: 63 testes passando (`py -3.15 -m unittest discover -s benchmark/tests -t .`).
+- [x] Especificação e plano atualizados; este `AGENTS.md` é o documento principal.
+
+**Pendente**
+
+- [ ] Rodar os 3 prompts nas 17 pastas de modelo (9 em chat, 8 agênticas) e corrigir cada turno (seção 11).
+- [ ] Ensaiar e fazer a conversa oficial no LibreChat (seção 12).
+- [ ] Exportar o `conversation.json` oficial.
+- [ ] Escrever o `explanation.pdf` (candidato, sem IA).
+- [ ] Gerar e conferir o ZIP.
+- [ ] Commit dos arquivos do projeto (ainda não versionados).
+- [ ] Opcional: rodar o `turn3.py` oficial também com pandas 2.x, para mostrar que a falha não depende da versão do pandas.
+
+---
+
+## 14. Scripts criados
+
+Todos rodam a partir da raiz do projeto. As ferramentas usam Python 3.15 e só a biblioteca padrão.
+
+| Arquivo | Função | Comando | Testes |
+|---|---|---|---|
+| `data/multinational_balance.sql` | Migrations 0001–0004 (DDL das tabelas `data_*` e da view de controle) | aplicado pelo `migrate.py` | `test_migrate` |
+| `benchmark/migrate.py` | Aplica, reverte e lista migrations, com checksum | `py -3.15 benchmark/migrate.py [--status \| --rollback]` | `test_migrate` (5) |
+| `benchmark/dataset_v1.py` | Drivers econômicos do v1 em `Decimal` (entidades, taxas, saldos, eventos) | importado pelo `build_db.py` | `test_build_db` |
+| `benchmark/build_db.py` | Gera o SQLite e confere os invariantes | `py -3.15 benchmark/build_db.py --rebuild` | `test_build_db` (6) |
+| `benchmark/export_csv.py` | SQLite → `data/data_*.csv` | `py -3.15 benchmark/export_csv.py` | `test_export` (5) |
+| `benchmark/build_data_dictionary.py` | Gera `data/multinational_balance.md` | `py -3.15 benchmark/build_data_dictionary.py` | `test_export` |
+| `benchmark/reference_solver.py` | Gabarito e provas em `Decimal`, lendo só os CSVs | `py -3.15 benchmark/reference_solver.py` | `test_reference_solver` (9) |
+| `benchmark/grade.py` | Corrige um run contra o gabarito | `py -3.15 benchmark/grade.py --run <pasta> --turn N` | `test_grade` (7) |
+| `benchmark/run_model.py` | Roda `turnN.py` em sandbox e guarda tudo | `py -3.15 benchmark/run_model.py --model scripts/<modelo> --all --grade` | `test_run_model` (7) |
+| `benchmark/settings.py` | Lê o `.env` (só `FINCODE_*`) | importado pelo `run_model.py` | `test_settings` (8) |
+| `benchmark/package_submission.py` | Valida e monta `uakiti_nascimento_fincode.zip` | `py -3.15 benchmark/package_submission.py [--check]` | `test_package_submission` (6) |
+| `benchmark/environments.json` | Versão do Python → interpretador | — | `test_prompts_and_meta` |
+| `benchmark/prompts/turn1.md`, `turn2.md`, `turn3.md` | Prompts v1 em inglês | colados no chat | `test_prompts_and_meta` (10) |
+| `.env_example`, `.env`, `.gitignore` | Configuração local e regras do git | — | `test_settings` |
+| `scripts/validate_python_version.py` | Confere a versão do Python (script do usuário) | `python scripts/validate_python_version.py --exact 3.13.15` | `scripts/test_validate_python_version.py` |
+
+---
+
+## 15. Recomendações
+
+1. **Evite contaminação:** o gabarito está neste arquivo, no `README.md` e em `benchmark/answer_key/`. Rode as LLMs só em chats ou em pastas limpas, nunca com um agente aberto neste repositório, e mantenha o repositório privado até o benchmark terminar.
+2. **Ensaie antes da conversa oficial:** o edital permite testar várias ideias. Confirme em chats descartáveis que o GPT-5 erra o turno 3 por motivo financeiro.
+3. **Se o GPT-5 acertar o turno 3:** não ajuste o prompt no meio da conversa oficial. Passe para uma variante de reserva (seção 7), com `data_version` e `prompt_version` novos.
+4. **Salve o código com fidelidade:** copie o bloco de código inteiro da resposta, sem reformatar. O export da conversa é a prova de que o código não foi alterado.
+5. **Congele o v1 depois do primeiro envio:** nunca edite uma migration aplicada nem um prompt já enviado; crie uma migration nova e suba a versão.
+6. **Valide o pacote cedo:** `package_submission.py --check` mostra o que falta antes do prazo.
+7. **Na explicação, use os números exatos:** cite os valores do `grade.json` e de `benchmark/answer_key/proofs/`; a ponte do CTA do UK01 serve de exemplo curto.
+8. **Commits por marco:** dados v1, cada rodada de LLM e a submissão final. O `.gitignore` já deixa de fora `.env`, caches e o ZIP.
+
+---
+
+## 16. Estrutura de arquivos
+
+```text
+uakiti_nascimento_fincode/
+├── AGENTS.md                              # este guia (documento principal)
+├── README.md                              # visão geral, gabarito, benchmark, pastas
+├── FinCode Model-Breaking Assessment.pdf  # edital oficial
+├── FinCode Model-Breaking Assessment.md   # transcrição em inglês
+├── FinCode Model-Breaking Assessment_pt-BR.md
+├── conversation.json                      # [ZIP] export do LibreChat (hoje, placeholder vazio)
+├── explanation.pdf                        # [ZIP] explicação do candidato (hoje, placeholder vazio)
+├── .gitignore, .env_example               # versionados; .env é local
+├── data/
+│   ├── data_*.csv                         # [ZIP] 9 arquivos de entrada
+│   ├── multinational_balance.sql          # migrations (fora do ZIP)
+│   ├── multinational_balance.sqlite3      # fonte mestre (fora do ZIP)
+│   └── multinational_balance.md           # dicionário de dados (fora do ZIP)
+├── benchmark/
+│   ├── migrate.py, dataset_v1.py, build_db.py, export_csv.py, build_data_dictionary.py
+│   ├── reference_solver.py, grade.py, run_model.py, settings.py, package_submission.py
+│   ├── environments.json
+│   ├── prompts/turn1.md, turn2.md, turn3.md
+│   ├── answer_key/turn1/ (3), turn2/ (7), turn3/ (9), proofs/ (3)   # nunca vai às LLMs nem ao ZIP
+│   └── tests/ (9 arquivos de teste, 63 testes)
+├── scripts/
+│   ├── validate_python_version.py (+ teste)
+│   ├── <9 pastas de chat>/meta.json       # claude_*, gemini_*, openai_*, librechat_gpt_5_medium
+│   └── <8 pastas agênticas>/meta.json     # claude_code_*, agy_*, codex_*; depois: turnN.py e runs/turnN/
+└── docs/
+    ├── specs/2026-11-27-consolidacao-multimoeda-design.md
+    └── plans/2026-11-27-consolidacao-multimoeda-plan.md
+```
+
+---
+
+## 17. Procedimentos de verificação técnica
+
+- **Ambiente:** use PowerShell ou Python no Windows para executar o código gerado e confirmar a divergência numérica.
+- **Validação cruzada:** nunca confie em cálculo mental. Confira por script independente (`reference_solver.py`) ou fórmula fechada (seção 4).
+- **Arquivos de dados:** caminhos compatíveis com Windows, nomes `data_*.csv` exatamente como no prompt.
+- **Export JSON:** nunca altere a estrutura nem o conteúdo do JSON do LibreChat.
+- **Depois de mudar dados ou ferramentas:** rode o pipeline da seção 10 e a suíte de testes antes de usar os resultados.

@@ -1,0 +1,26 @@
+account_id,account_name,account_type,statement,is_intercompany
+1000,Cash and cash equivalents,ASSET,BS,N
+1100,Trade receivables,ASSET,BS,N
+1200,Inventories,ASSET,BS,N
+1500,Property plant and equipment - gross,ASSET,BS,N
+1510,Accumulated depreciation,ASSET,BS,N
+1600,Investment in subsidiaries,ASSET,BS,Y
+1700,Intercompany loan receivable,ASSET,BS,Y
+2000,Trade payables,LIABILITY,BS,N
+2100,Income taxes payable,LIABILITY,BS,N
+2500,Long-term debt,LIABILITY,BS,N
+2700,Intercompany loan payable,LIABILITY,BS,Y
+3000,Share capital,EQUITY,BS,N
+3100,Retained earnings,EQUITY,BS,N
+3150,Dividends declared,EQUITY,BS,N
+4000,Revenue - third parties,REVENUE,IS,N
+4100,Revenue - intercompany,REVENUE,IS,Y
+5000,Cost of goods sold,EXPENSE,IS,N
+6000,Selling general and administrative expenses,EXPENSE,IS,N
+6100,Depreciation expense,EXPENSE,IS,N
+7000,Interest income - intercompany,REVENUE,IS,Y
+7100,Interest expense - external,EXPENSE,IS,N
+7110,Interest expense - intercompany,EXPENSE,IS,Y
+7200,Foreign exchange transaction gain (loss),EXPENSE,IS,N
+7300,Dividend income - intercompany,REVENUE,IS,Y
+8000,Income tax expense,EXPENSE,IS,N

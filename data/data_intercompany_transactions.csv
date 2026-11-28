@@ -1,0 +1,4 @@
+transaction_id,period_start,period_end,seller_entity_id,buyer_entity_id,transaction_type,denomination_currency,amount
+IC-2025-001,2025-01-01,2025-12-31,US01,DE01,SALE_OF_GOODS,EUR,60000000.0
+IC-2025-002,2025-01-01,2025-12-31,US01,FR01,SALE_OF_GOODS,EUR,40000000.0
+IC-2025-003,2025-01-01,2025-12-31,US01,BR01,INTEREST,USD,4000000.0
