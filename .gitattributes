@@ -1,0 +1,30 @@
+# Line endings and byte fidelity for uakiti_nascimento_fincode.
+#
+# The data contract is UTF-8 with LF line endings (AGENTS.md, section 5). These rules override
+# core.autocrlf, so a clone or checkout on Windows keeps data/data_*.csv byte-identical to a
+# fresh export_csv.py run (package_submission.py compares SHA-256).
+# Later lines win over earlier ones when several patterns match a file.
+
+# Project text: always LF in the repository and in the working copy.
+* text=auto eol=lf
+*.csv  text eol=lf
+*.py   text eol=lf
+*.md   text eol=lf
+*.sql  text eol=lf
+*.json text eol=lf
+*.txt  text eol=lf
+
+# Binary: never converted or diffed as text.
+*.sqlite3 binary
+*.pdf     binary
+*.xlsx    binary
+*.zip     binary
+
+# Evidence kept exactly as produced: no conversion in either direction.
+# The LibreChat export goes into the ZIP unedited (AGENTS.md, section 2, rule 7).
+/conversation.json -text
+# Model-generated code, transcripts and run outputs stay byte for byte, so the SHA-256 in
+# run_info.json still matches after a checkout (AGENTS.md, section 9, rule 3).
+scripts/*/** -text
+# Exception: meta.json files are written by this project.
+scripts/*/meta.json text eol=lf
