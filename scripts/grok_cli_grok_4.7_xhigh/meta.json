@@ -1,0 +1,20 @@
+{
+  "model_folder": "grok_cli_grok_4.7_xhigh",
+  "vendor": "xAI",
+  "model_name": "Grok-4.7",
+  "interface": "Grok CLI",
+  "provider": "xAI",
+  "model_id": null,
+  "reasoning": "xhigh",
+  "harness_python_version": "3.15.0",
+  "test_python_version": "3.13.15",
+  "libraries": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "conversation_date": null,
+  "prompt_version": "v1",
+  "data_version": "v1",
+  "official_submission": false,
+  "notes": "Agentic harness (Grok CLI); there is no chat folder for this model. The agent writes and runs the code on the local machine: start it in a clean folder outside this repository that holds only data/data_*.csv. harness_python_version said 3.15.15, a version that does not exist; it is now 3.15.0 because on this machine 3.15.0 is the only Python 3.15 and the default python (confirm it in the session log). test_python_version is 3.13.15, as in every folder. Only turn1.py was generated, graded on 2026-11-29; turn2.py and turn3.py were not, because the model hit its token limit (recorded by the user on 2026-11-29). There is no transcript. Fill in model_id and conversation_date."
+}
