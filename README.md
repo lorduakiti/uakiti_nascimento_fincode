@@ -9,7 +9,7 @@ O guia completo (regras, passo a passo da submissão, armadilhas e check list) e
 | Item | Descrição |
 |---|---|
 | Finalidade | **FinCode Model-Breaking Assessment** da LILT: uma conversa de 3 turnos com `openai/gpt-5` (raciocínio médio, LibreChat via OpenRouter), em inglês, em que o código do turno 3 erra uma regra contábil declarada |
-| Benchmark | Os mesmos 3 prompts rodados em 17 pastas de modelo: 9 em chat e 8 em harness agêntico (Claude Code, Codex, Antigravity CLI); cada script roda sem edição e é corrigido contra um gabarito independente |
+| Benchmark | Os mesmos 3 prompts rodados em 21 pastas de modelo: 11 em chat e 10 em harness agêntico (Claude Code, Codex, Antigravity CLI); cada script roda sem edição e é corrigido contra um gabarito independente |
 | Tema | Fechamento e consolidação multimoeda: modelo de três demonstrações, roll-forwards, conversão cambial e consolidação |
 | Grupo | *Meridian Table Foods* (fictício), US GAAP, apresentação em USD; matriz US01 e subsidiárias 100% UK01 (GBP), DE01 (EUR), FR01 (EUR), BR01 (BRL), JP01 (JPY) |
 | Exercício | 2025 (de 2024-12-31 a 2025-12-31) |
@@ -120,22 +120,26 @@ Cada pasta de chat, exceto a oficial, tem uma cópia agêntica com o prefixo tro
 
 | Pasta | Fornecedor | Modelo | Interface | Raciocínio | Python do harness | Oficial | Turno 1 | Turno 2 | Turno 3 |
 |---|---|---|---|---|---|---|---|---|---|
-| `librechat_gpt_5_medium` | OpenAI | GPT-5 (`openai/gpt-5`) | LibreChat via OpenRouter | medium | 3.13.5 | **sim** | pendente | pendente | pendente |
+| `librechat_gpt_5_medium` | OpenAI | GPT-5 (`openai/gpt-5`) | LibreChat via OpenRouter | medium | 3.13.5 | **sim** | PASS | PASS | FAIL_FINANCIAL |
 | `openai_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | chat | xhigh | 3.13.5 | não | pendente | pendente | pendente |
-| `openai_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | chat | medium | a confirmar | não | pendente | pendente | pendente |
-| `claude_fable_5.5_xhigh` | Anthropic | Claude Fable 5.5 | chat | xhigh | 3.13.18 | não | pendente | pendente | pendente |
-| `claude_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 | chat | xhigh | 3.13.18 | não | pendente | pendente | pendente |
-| `claude_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 | chat | medium | 3.13.18 | não | pendente | pendente | pendente |
-| `claude_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 | chat | medium | 3.13.18 | não | pendente | pendente | pendente |
-| `gemini_hydrogen_4_high` | Google | Gemini Hydrogen 4 | chat | high | sem Python | não | pendente | pendente | pendente |
+| `openai_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | chat | medium | a confirmar | não | PASS | FAIL_FINANCIAL | FAIL_FINANCIAL |
+| `openai_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | chat | thinking | a confirmar | não | PASS | PASS | PASS |
+| `claude_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 | chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 | chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 | chat | medium | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 | chat | medium | 3.13.18 | não | PASS | PASS | PASS |
+| `gemini_hydrogen_4_high` | Google | Gemini Hydrogen 4 | chat | high | sem Python | não | PASS | PASS | PASS |
+| `gemini_neon_4_high` | Google | Gemini Neon 4 | chat | high | sem Python | não | PASS | PASS | PASS |
 | `gemini_flash_3.8_medium` | Google | Gemini Flash 3.8 | chat | medium | sem Python | não | pendente | pendente | pendente |
 | `codex_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | Codex | xhigh | local, a registrar | não | pendente | pendente | pendente |
 | `codex_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | Codex | medium | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_fable_5.5_xhigh` | Anthropic | Claude Fable 5.5 | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
+| `codex_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | Codex | thinking | local, a registrar | não | pendente | pendente | pendente |
+| `claude_code_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
 | `claude_code_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
 | `claude_code_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
 | `claude_code_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
 | `agy_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Antigravity CLI | high | local, a registrar | não | pendente | pendente | pendente |
+| `agy_neon_4_high` | Google | Gemini Neon 4 | Antigravity CLI | high | local, a registrar | não | pendente | pendente | pendente |
 | `agy_flash_3.8_medium` | Google | Gemini Flash 3.8 | Antigravity CLI | medium | local, a registrar | não | pendente | pendente | pendente |
 
 Para rodar um modelo, siga a [seção 11 do `AGENTS.md`](AGENTS.md#11-próximos-passos-para-o-teste-de-cada-llm). As pastas agênticas rodam numa pasta limpa, fora do repositório, só com `data/data_*.csv`. Nunca rode um modelo com um agente aberto neste repositório: este README e o `AGENTS.md` contêm o gabarito.
@@ -166,8 +170,8 @@ uakiti_nascimento_fincode/
 │   └── tests/                             # 63 testes (unittest, Python 3.15)
 ├── scripts/
 │   ├── validate_python_version.py (+ teste)
-│   ├── <9 pastas de chat>/                # claude_*, gemini_*, openai_*, librechat_gpt_5_medium
-│   └── <8 pastas agênticas>/              # claude_code_*, agy_*, codex_*; meta.json, depois turnN.py e runs/turnN/
+│   ├── <11 pastas de chat>/               # claude_*, gemini_*, openai_*, librechat_gpt_5_medium
+│   └── <10 pastas agênticas>/             # claude_code_*, agy_*, codex_*; meta.json, depois turnN.py e runs/turnN/
 └── docs/
     ├── specs/2026-11-27-consolidacao-multimoeda-design.md
     └── plans/2026-11-27-consolidacao-multimoeda-plan.md
