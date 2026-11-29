@@ -1,0 +1,25 @@
+period_end,elimination,line_item,amount_usd
+2024-12-31,Intercompany loan,Intercompany loan receivable (US01),-50000000.00
+2024-12-31,Intercompany loan,Intercompany loan payable (BR01),50000000.00
+2025-12-31,Intercompany loan,Intercompany loan receivable (US01),-50000000.00
+2025-12-31,Intercompany loan,Intercompany loan payable (BR01),50000000.00
+2025-12-31,Intercompany interest,Interest income - intercompany (US01),-4000000.00
+2025-12-31,Intercompany interest,Interest expense - intercompany (BR01),4000000.00
+2025-12-31,Intercompany sales,Revenue - intercompany (US01),-110000000.00
+2025-12-31,Intercompany sales,Cost of goods sold (DE01),66000000.00
+2025-12-31,Intercompany sales,Cost of goods sold (FR01),44000000.00
+2025-12-31,Intercompany dividends,Dividend income - intercompany (US01),-38280000.00
+2025-12-31,Intercompany dividends,Dividends declared (UK01),27400000.00
+2025-12-31,Intercompany dividends,Dividends declared (JP01),10880000.00
+2024-12-31,Investment in subsidiaries,Investment in subsidiaries (US01),-496000000.00
+2024-12-31,Investment in subsidiaries,Share capital (UK01),120000000.00
+2024-12-31,Investment in subsidiaries,Share capital (DE01),120000000.00
+2024-12-31,Investment in subsidiaries,Share capital (FR01),66000000.00
+2024-12-31,Investment in subsidiaries,Share capital (BR01),100000000.00
+2024-12-31,Investment in subsidiaries,Share capital (JP01),90000000.00
+2025-12-31,Investment in subsidiaries,Investment in subsidiaries (US01),-506200000.00
+2025-12-31,Investment in subsidiaries,Share capital (UK01),120000000.00
+2025-12-31,Investment in subsidiaries,Share capital (DE01),120000000.00
+2025-12-31,Investment in subsidiaries,Share capital (FR01),66000000.00
+2025-12-31,Investment in subsidiaries,Share capital (BR01),110200000.00
+2025-12-31,Investment in subsidiaries,Share capital (JP01),90000000.00

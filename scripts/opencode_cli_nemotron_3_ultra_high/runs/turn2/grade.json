@@ -1,0 +1,425 @@
+{
+  "run": "scripts\\opencode_cli_nemotron_3_ultra_high\\runs\\turn2",
+  "turn": 2,
+  "verdict": "FAIL_FINANCIAL",
+  "run_failure": null,
+  "categories": {
+    "CTA": 12,
+    "ELIMINATION": 12,
+    "RATE": 6,
+    "SIGN_CONVENTION": 5
+  },
+  "files": [
+    {
+      "file": "entity_balance_sheet_usd",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "us01",
+            "2025-12-31",
+            "retained earnings"
+          ],
+          "expected": "519640000",
+          "actual": "312360000.00",
+          "difference": "-207280000.00",
+          "category": "RATE"
+        },
+        {
+          "key": [
+            "us01",
+            "2025-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "0",
+          "actual": "-207280000.00",
+          "difference": "-207280000.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "uk01",
+            "2024-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-25000000",
+          "actual": "25000000.00",
+          "difference": "50000000.00",
+          "category": "SIGN_CONVENTION"
+        },
+        {
+          "key": [
+            "uk01",
+            "2025-12-31",
+            "retained earnings"
+          ],
+          "expected": "146725000",
+          "actual": "133275000.00",
+          "difference": "-13450000.00",
+          "category": "RATE"
+        },
+        {
+          "key": [
+            "uk01",
+            "2025-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-6430000",
+          "actual": "-7020000.00",
+          "difference": "-590000.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "de01",
+            "2024-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-22160000",
+          "actual": "22160000.00",
+          "difference": "44320000.00",
+          "category": "SIGN_CONVENTION"
+        },
+        {
+          "key": [
+            "de01",
+            "2025-12-31",
+            "retained earnings"
+          ],
+          "expected": "102946000",
+          "actual": "57054000.00",
+          "difference": "-45892000.00",
+          "category": "RATE"
+        },
+        {
+          "key": [
+            "de01",
+            "2025-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-388400",
+          "actual": "-45503600.00",
+          "difference": "-45115200.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "fr01",
+            "2024-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-14480000",
+          "actual": "14480000.00",
+          "difference": "28960000.00",
+          "category": "SIGN_CONVENTION"
+        },
+        {
+          "key": [
+            "fr01",
+            "2025-12-31",
+            "retained earnings"
+          ],
+          "expected": "112625000",
+          "actual": "71375000.00",
+          "difference": "-41250000.00",
+          "category": "RATE"
+        },
+        {
+          "key": [
+            "fr01",
+            "2025-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "3205000",
+          "actual": "-44455000.00",
+          "difference": "-47660000.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "br01",
+            "2024-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-41000000",
+          "actual": "41000000.00",
+          "difference": "82000000.00",
+          "category": "SIGN_CONVENTION"
+        },
+        {
+          "key": [
+            "br01",
+            "2025-12-31",
+            "retained earnings"
+          ],
+          "expected": "24525120",
+          "actual": "5474880.00",
+          "difference": "-19050240.00",
+          "category": "RATE"
+        },
+        {
+          "key": [
+            "br01",
+            "2025-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-44000632.6953125",
+          "actual": "24950392.70",
+          "difference": "68951025.3953125",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "jp01",
+            "2024-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-42240000",
+          "actual": "42240000.00",
+          "difference": "84480000.00",
+          "category": "SIGN_CONVENTION"
+        },
+        {
+          "key": [
+            "jp01",
+            "2025-12-31",
+            "retained earnings"
+          ],
+          "expected": "71360900",
+          "actual": "68639100.00",
+          "difference": "-2721800.00",
+          "category": "RATE"
+        },
+        {
+          "key": [
+            "jp01",
+            "2025-12-31",
+            "cumulative translation adjustment"
+          ],
+          "expected": "-40285400",
+          "actual": "37563600.00",
+          "difference": "77849000.00",
+          "category": "CTA"
+        }
+      ],
+      "compared": 204,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "entity_income_statement_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 72,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_income_statement",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "cost of goods sold"
+          ],
+          "expected": "-1805900800",
+          "actual": "-2025900800.00",
+          "difference": "-220000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "net income"
+          ],
+          "expected": "244822020",
+          "actual": "24822020.00",
+          "difference": "-220000000.00",
+          "category": "ELIMINATION"
+        }
+      ],
+      "compared": 8,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_balance_sheet",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "2024-12-31",
+            "share capital"
+          ],
+          "expected": "400000000",
+          "actual": "298400000.00",
+          "difference": "-101600000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2024-12-31",
+            "retained earnings"
+          ],
+          "expected": "813000000",
+          "actual": "769720000.00",
+          "difference": "-43280000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2024-12-31",
+            "accumulated other comprehensive income"
+          ],
+          "expected": "-144880000",
+          "actual": "0.00",
+          "difference": "144880000.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "2025-12-31",
+            "share capital"
+          ],
+          "expected": "400000000",
+          "actual": "323475000.00",
+          "difference": "-76525000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2025-12-31",
+            "retained earnings"
+          ],
+          "expected": "977822020",
+          "actual": "642445625.00",
+          "difference": "-335376395.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2025-12-31",
+            "accumulated other comprehensive income"
+          ],
+          "expected": "-87899432.6953125",
+          "actual": "-324001962.30",
+          "difference": "-236102529.6046875",
+          "category": "CTA"
+        }
+      ],
+      "compared": 28,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "equity_rollforward",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "share capital",
+            "opening balance"
+          ],
+          "expected": "400000000",
+          "actual": "298400000.00",
+          "difference": "-101600000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "share capital",
+            "closing balance"
+          ],
+          "expected": "400000000",
+          "actual": "323475000.00",
+          "difference": "-76525000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "retained earnings",
+            "opening balance"
+          ],
+          "expected": "813000000",
+          "actual": "769720000.00",
+          "difference": "-43280000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "retained earnings",
+            "net income"
+          ],
+          "expected": "244822020",
+          "actual": "24822020.00",
+          "difference": "-220000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "retained earnings",
+            "closing balance"
+          ],
+          "expected": "977822020",
+          "actual": "642445625.00",
+          "difference": "-335376395.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "accumulated other comprehensive income",
+            "opening balance"
+          ],
+          "expected": "-144880000",
+          "actual": "0.00",
+          "difference": "144880000.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "accumulated other comprehensive income",
+            "other comprehensive income"
+          ],
+          "expected": "56980567.3046875",
+          "actual": "-324001962.30",
+          "difference": "-380982529.6046875",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "accumulated other comprehensive income",
+            "closing balance"
+          ],
+          "expected": "-87899432.6953125",
+          "actual": "-324001962.30",
+          "difference": "-236102529.6046875",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "total equity",
+            "net income"
+          ],
+          "expected": "244822020",
+          "actual": "24822020.00",
+          "difference": "-220000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "total equity",
+            "other comprehensive income"
+          ],
+          "expected": "56980567.3046875",
+          "actual": "-324001962.30",
+          "difference": "-380982529.6046875",
+          "category": "CTA"
+        }
+      ],
+      "compared": 20,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    }
+  ],
+  "identities": [],
+  "tolerance_usd": "0.01"
+}
