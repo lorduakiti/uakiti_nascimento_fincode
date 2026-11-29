@@ -61,9 +61,15 @@ Construir a base de dados contábil fictícia de uma multinacional de alimentos 
 9. O SQL de criação das tabelas fica em `data/multinational_balance.sql`, como migrations versionadas aplicadas pelo Python 3.15 (`benchmark/migrate.py`).
 10. Todo CSV de dados começa com o prefixo `data_`, e a tabela de origem tem o mesmo nome (`data_entities` → `data/data_entities.csv`). As migrations 0001–0003 foram editadas antes de qualquer envio às LLMs, e o banco foi recriado com `build_db.py --rebuild`.
 11. O ZIP da submissão é montado por `benchmark/package_submission.py`, que só inclui `conversation.json`, `explanation.pdf` e os arquivos de `data/` em CSV, XLSX ou JSON, e valida tudo antes de gravar.
-12. (2026-11-28) Cada pasta de modelo em chat, exceto `librechat_gpt_5_medium`, tem uma cópia para harness agêntico, com o prefixo trocado: `claude_` → `claude_code_` (Claude Code), `gemini_` → `agy_` (Antigravity CLI) e `openai_` → `codex_` (Codex). A cópia mantém modelo, raciocínio, prompts e dados. No `meta.json` mudam só `model_folder`, `interface`, `harness_python_version` (`null` até a sessão rodar, porque o agente usa o Python da máquina) e `notes`. No mesmo dia entraram as pastas de chat `gemini_neon_4_high` e `openai_gpt_6_luna_thinking`, com as cópias `agy_neon_4_high` e `codex_gpt_6_luna_thinking`. Ao todo, `scripts/` tem 21 pastas de modelo.
+12. (2026-11-28) Cada pasta de modelo em chat, exceto `librechat_gpt_5_medium`, tem uma cópia para harness agêntico, com o prefixo trocado: `claude_` → `claude_code_` (Claude Code), `gemini_` → `agy_` (Antigravity CLI) e `openai_` → `codex_` (Codex). A cópia mantém modelo, raciocínio, prompts e dados. No `meta.json` mudam só `model_folder`, `interface`, `harness_python_version` (`null` até a sessão rodar, porque o agente usa o Python da máquina) e `notes`. No mesmo dia entraram as pastas de chat `gemini_neon_4_high` e `openai_gpt_6_luna_thinking`, com as cópias `agy_neon_4_high` e `codex_gpt_6_luna_thinking`. Naquele dia, `scripts/` tinha 21 pastas de modelo (26 desde 2026-11-29, regra 15).
 13. (2026-11-28) Correção de nome: o modelo Fable é o Claude Fable 5.2 (`claude-fable-5-2`), não 5.5. As pastas `claude_fable_5.5_xhigh` e `claude_code_fable_5.5_xhigh` passaram a `claude_fable_5.2_xhigh` e `claude_code_fable_5.2_xhigh`, e o `meta.json` das duas recebeu `model_name` e `model_id` corretos. Nenhum modelo tinha rodado nessas pastas.
 14. (2026-11-28) Restauração de cópia truncada: o `turn3.py` de `gemini_neon_4_high` tinha sido salvo pela metade (1,678 de 2,157 linhas) e dava `SyntaxError`, um erro de cópia e não do modelo. O modelo gravou o arquivo com um script na própria sandbox, e o arquivo restaurado é o valor da string `turn3_code` desse script, lido com `ast`. A cópia antiga é um prefixo exato dele, byte a byte, e nenhum caractere do código do modelo mudou. Corrigido de novo, o turno 3 deu `PASS`.
+15. (2026-11-29) Lista de modelos: `scripts/` passou a 26 pastas, 12 em chat e 14 agênticas. Entraram o chat `librechat_gpt_6.2_astra_pro_xhigh`, um ensaio no LibreChat, e 4 pastas agênticas sem pasta de chat: `codex_gpt_6_terra_xhigh`, `grok_cli_grok_4.7_xhigh`, `opencode_cli_deepseek_4.1_flash_high` e `opencode_cli_nemotron_3_ultra_high`. Os prefixos `grok_cli_` (Grok CLI) e `opencode_cli_` (OpenCode CLI) são agênticos, e as interfaces passaram a `Claude Code CLI` e `Codex CLI`. Correções nos `meta.json`:
+    - `official_submission` da pasta 6.2 passou a `false`: as próprias notas a chamam de não oficial, e o edital exige `openai/gpt-5`.
+    - `test_python_version` 3.15.15 voltou a 3.13.15 nas pastas `grok_cli_` e `opencode_cli_`, porque o runner só conhece as versões de `environments.json` e todos os scripts são testados em 3.13.15.
+    - `harness_python_version` 3.15.15, uma versão que não existe, passou a 3.15.0, o único Python 3.15 da máquina e o `python` padrão.
+    - Modelo, `model_id` e provedor das pastas OpenCode vêm do `README.md` que o próprio agente escreveu. O Python do harness de `claude_code_opus_5.5_xhigh`, `claude_code_sonet_5.5_medium` e `agy_hydrogen_4_high` (3.15.0) vem dos relatos dos agentes.
+16. (2026-11-29) Prefixos agênticos padronizados com `_cli_`, como já eram `grok_cli_` e `opencode_cli_`: `agy_` → `agy_cli_`, `claude_code_` → `claude_code_cli_` e `codex_` → `codex_cli_`, em 11 pastas. As regras 12, 13 e 15 citam os nomes antigos, que valiam na data delas. O `model_folder` dos `meta.json` mudou junto. Os runs das 6 pastas renomeadas que já tinham correção (18 turnos) foram refeitos pelo runner com o nome novo, sem edição manual de evidência, e deram os mesmos vereditos, os mesmos SHA-256 de script e os mesmos CSVs de saída do snapshot tirado antes da troca (`benchmark/log/rename_agentic_prefixes_2026-11-29.json`, conferido por `scripts/rename_agentic_prefixes.py --verify`).
 
 ## 4. Abordagens consideradas
 
@@ -386,7 +392,7 @@ O item 7 é uma decisão do agente, não um pedido do usuário. As tabelas no te
 | Uso | Versão | Interpretador |
 |---|---|---|
 | Ferramentas do benchmark | 3.15.0 | `C:\Python315\python.exe` (`py -3.15`) |
-| Teste dos scripts das 9 LLMs | 3.13.15 | venv `~/.venvs/fincode-py3.13.15` (fora do Dropbox, para não sincronizar), com pandas 3.1.1 e numpy 2.5.5 |
+| Teste dos scripts das 26 pastas de modelo | 3.13.15 | venv `~/.venvs/fincode-py3.13.15` (fora do Dropbox, para não sincronizar), com pandas 3.1.1 e numpy 2.5.5 |
 | Instalado, referência do harness GPT-5 | 3.13.5 | `C:\Python313\python.exe` |
 
 - O 3.13.15 foi instalado com `uvx --from "uv@latest" uv python install 3.13.15`, porque o uv local só conhecia versões até a 3.13.13.
@@ -447,7 +453,7 @@ uakiti_nascimento_fincode/
 │   ├── environments.json              # versão do Python -> interpretador
 │   ├── prompts/turn1.md, turn2.md, turn3.md
 │   └── tests/                         # unittest (py -3.15)
-├── scripts/<modelo>/                  # 21 pastas: 11 em chat (seção 10) e 10 agênticas (regra 12)
+├── scripts/<modelo>/                  # 26 pastas: 12 em chat (seção 10) e 14 agênticas (regras 12, 15 e 16)
 ├── docs/specs/, docs/plans/
 ├── .gitignore, .env_example           # versionados; o .env é local (ignorado)
 └── conversation.json, explanation.pdf, AGENTS.md, README.md, edital (.pdf/.md)
