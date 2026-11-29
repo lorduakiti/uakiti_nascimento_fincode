@@ -12,9 +12,9 @@ from benchmark.run_model import ENVIRONMENTS
 
 ROOT = Path(__file__).resolve().parents[2]
 PROMPTS = ROOT / "benchmark" / "prompts"
-CHAT_MODELS = ("claude_fable_5.5_xhigh", "claude_haiku_5.5_medium", "claude_opus_5.5_xhigh", "claude_sonet_5.5_medium",
-               "gemini_flash_3.8_medium", "gemini_hydrogen_4_high", "librechat_gpt_5_medium",
-               "openai_gpt_5.6_terra_xhigh", "openai_gpt_6_luna_medium")
+CHAT_MODELS = ("claude_fable_5.2_xhigh", "claude_haiku_5.5_medium", "claude_opus_5.5_xhigh", "claude_sonet_5.5_medium",
+               "gemini_flash_3.8_medium", "gemini_hydrogen_4_high", "gemini_neon_4_high", "librechat_gpt_5_medium",
+               "openai_gpt_5.6_terra_xhigh", "openai_gpt_6_luna_medium", "openai_gpt_6_luna_thinking")
 HARNESSES = {"claude_": ("claude_code_", "Claude Code"), "gemini_": ("agy_", "Antigravity CLI"),
              "openai_": ("codex_", "Codex")}
 AGENTIC_COPIES = {model: new + model.removeprefix(old) for model in CHAT_MODELS
@@ -92,11 +92,11 @@ class MetaTests(unittest.TestCase):
     def test_scripts_holds_exactly_the_listed_model_folders(self):
         folders = {p.parent.name for p in (ROOT / "scripts").glob("*/meta.json")}
         self.assertEqual(folders, set(MODELS))
-        self.assertEqual(len(MODELS), 17)
+        self.assertEqual(len(MODELS), 21)
 
     def test_agentic_copies_mirror_their_chat_model(self):
         """claude_ -> claude_code_, gemini_ -> agy_, openai_ -> codex_; only the harness fields change."""
-        self.assertEqual(len(AGENTIC_COPIES), 8)
+        self.assertEqual(len(AGENTIC_COPIES), 10)
         self.assertNotIn("librechat_gpt_5_medium", AGENTIC_COPIES)
         harness_fields = {"model_folder", "interface", "harness_python_version", "notes"}
         for source, copy in AGENTIC_COPIES.items():
