@@ -155,6 +155,8 @@ Situação em 2026-11-29, conferida nos `grade.json`: 19 pastas corrigidas e 7 s
 - `opencode_cli_nemotron_3_ultra_high`, turnos 1 a 3: no turno 1, os lucros acumulados de 2025 saíram como RE₀ − lucro + dividendos, com os sinais trocados, e o aporte do BR01 foi subtraído do capital (89,800,000.00; gabarito 110,200,000.00). O CTA, calculado como resíduo, absorveu a diferença, e a US01, que é em USD, ficou com CTA de −207,280,000.00. O CTA de 2024 saiu com o sinal invertido (`SIGN_CONVENTION`, que não conta). Os turnos 2 e 3 herdam esses erros e somam outros: a eliminação das vendas intercompany entrou no CPV com o sinal invertido (−2,025,900,800.00; gabarito −1,805,900,800.00), o que leva o lucro consolidado a 24,822,020.00 (gabarito 244,822,020.00). Na DFC, repete o atalho de capital de giro do DeepSeek e tira a dívida da diferença dos balanços em USD (−44,900,000.00; gabarito −54,300,000.00).
 - O atalho do capital de giro é o mesmo do `turn3.py` oficial do GPT-5, que também tira a dívida da diferença dos balanços em USD e deixa a perda cambial do BR01 (1,228,800.00) fora do operacional.
 
+A análise qualitativa das 19 pastas corrigidas, com notas de 1 a 5 em 8 fatores, as evidências, os erros por tipo e os vereditos dos 3 melhores e dos 3 piores, está em `benchmark/README.md`.
+
 Para rodar um modelo, siga a [seção 11 do `AGENTS.md`](AGENTS.md#11-próximos-passos-para-o-teste-de-cada-llm). As pastas agênticas rodam numa pasta limpa, fora do repositório, só com `data/data_*.csv`. Nunca rode um modelo com um agente aberto neste repositório: este README e o `AGENTS.md` contêm o gabarito.
 
 ## Hierarquia de pastas
@@ -178,10 +180,11 @@ uakiti_nascimento_fincode/
 │   ├── migrate.py, dataset_v1.py, build_db.py, export_csv.py, build_data_dictionary.py
 │   ├── reference_solver.py, grade.py, run_model.py, settings.py, package_submission.py
 │   ├── environments.json                  # versão do Python -> interpretador
+│   ├── README.md                          # análise qualitativa das respostas dos modelos (notas, 3 melhores e 3 piores)
 │   ├── prompts/turn1.md, turn2.md, turn3.md
 │   ├── answer_key/turn1/, turn2/, turn3/, proofs/
 │   ├── tests/                             # 64 testes (unittest, Python 3.15)
-│   └── log/                               # logs do runner (*.log fica fora do git)
+│   └── log/                               # logs do runner (*.log fica fora do git) e métricas das respostas
 ├── scripts/
 │   ├── validate_python_version.py (+ teste)
 │   ├── *.py                               # scripts auxiliares do agente (AGENTS.md, seção 14)

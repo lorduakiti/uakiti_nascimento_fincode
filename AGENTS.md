@@ -485,6 +485,8 @@ Situação em 2026-11-29, conferida nos `grade.json`: 19 pastas corrigidas e 7 s
 - `opencode_cli_nemotron_3_ultra_high`, turnos 1 a 3: no turno 1, os lucros acumulados de 2025 saíram como RE₀ − lucro + dividendos, com os sinais trocados, e o aporte do BR01 foi subtraído do capital (89,800,000.00; gabarito 110,200,000.00). O CTA, calculado como resíduo, absorveu a diferença, e a US01, que é em USD, ficou com CTA de −207,280,000.00. O CTA de 2024 saiu com o sinal invertido (`SIGN_CONVENTION`, que não conta). Os turnos 2 e 3 herdam esses erros e somam outros: a eliminação das vendas intercompany entrou no CPV com o sinal invertido (−2,025,900,800.00; gabarito −1,805,900,800.00), o que leva o lucro consolidado a 24,822,020.00 (gabarito 244,822,020.00). Na DFC, repete o atalho de capital de giro do DeepSeek e tira a dívida da diferença dos balanços em USD (−44,900,000.00; gabarito −54,300,000.00).
 - O atalho do capital de giro é o mesmo do `turn3.py` oficial do GPT-5, que também tira a dívida da diferença dos balanços em USD e deixa a perda cambial do BR01 (1,228,800.00) fora do operacional.
 
+A análise qualitativa das 19 pastas corrigidas, com notas de 1 a 5 em 8 fatores, as evidências, os erros por tipo e os vereditos dos 3 melhores e dos 3 piores, está em `benchmark/README.md`.
+
 ---
 
 ## 12. Submissão oficial da LILT: regras e passo a passo
@@ -602,6 +604,7 @@ Todos rodam a partir da raiz do projeto. As ferramentas usam Python 3.15 e só a
 |---|---|---|
 | `check_model_table.py` | Confere as tabelas de modelos do `AGENTS.md` e do `README.md` com os `meta.json` e os `grade.json` | `py -3.15 scripts/check_model_table.py .` |
 | `summarize_runs.py` | Resume os `grade.json` de todas as pastas: veredito, categorias e as primeiras N divergências | `py -3.15 scripts/summarize_runs.py . [N]` |
+| `analyze_model_answers.py` | Métricas objetivas de cada turno corrigido, base da análise de `benchmark/README.md`: runner, corretor, saídas, `checks.csv` do modelo, requisitos de código lidos na árvore sintática e tamanho do texto. Só lê, não executa nenhum script de modelo | `py -3.15 scripts/analyze_model_answers.py . [saida.csv]` |
 | `duplicate_selected.py` | Cria a cópia agêntica das pastas de chat indicadas; recusa pasta que já existe | `py -3.15 scripts/duplicate_selected.py . <pasta_de_chat> ...` |
 | `restore_neon_turn3.py` | Restaura um `turn3.py` truncado a partir do script com que o próprio modelo o gravou (regra 14 da especificação); sem `--write`, só compara | `py -3.15 scripts/restore_neon_turn3.py scripts/<pasta> <pasta_de_backup> [--write]` |
 | `probe_float.py` | Prova o ciclo float → CSV → float e o `REAL` em tabela `STRICT` | `py -3.15 scripts/probe_float.py` |
@@ -609,7 +612,7 @@ Todos rodam a partir da raiz do projeto. As ferramentas usam Python 3.15 e só a
 
 Scripts de uso único, guardados como registro das mudanças já aplicadas. Rodados de novo, eles recusam (o texto antigo não existe mais ou a pasta de destino já existe) ou não mudam nada: `rename_tables.py` e `rename_docs.py` (prefixo `data_`, 2026-11-27); `duplicate_models.py`, `register_new_models.py`, `rename_fable.py` e `record_verdicts.py` (2026-11-28); `update_model_list.py`, `record_runs.py`, `rename_agentic_prefixes.py` (este tem também `--verify`, que compara os runs com o snapshot) e `commit_model_folders.py` (um commit por pasta de modelo, com `--dry-run` para ver as mensagens) (2026-11-29). Os scripts de uso único citam os nomes de pasta da data em que rodaram.
 
-Os logs ficam em `benchmark/log/`: `runner_2026-11-29.log` (saída do runner nos 27 scripts corrigidos em 2026-11-29, com os nomes de pasta antigos), `rename_agentic_prefixes_2026-11-29.json` (snapshot dos runs antes da troca de prefixos) e `fake_model_turn1/`. O `.gitignore` ignora `*.log`, então o log do runner não entra no git; a evidência versionada de cada execução é `scripts/<pasta>/runs/turnN/`.
+Os logs ficam em `benchmark/log/`: `runner_2026-11-29.log` (saída do runner nos 27 scripts corrigidos em 2026-11-29, com os nomes de pasta antigos), `rename_agentic_prefixes_2026-11-29.json` (snapshot dos runs antes da troca de prefixos), `model_answers_metrics_2026-11-29.csv` (saída do `analyze_model_answers.py`: uma linha por pasta e turno corrigido, 54 linhas) e `fake_model_turn1/`. O `.gitignore` ignora `*.log`, então o log do runner não entra no git; a evidência versionada de cada execução é `scripts/<pasta>/runs/turnN/`.
 
 ---
 
@@ -647,13 +650,14 @@ uakiti_nascimento_fincode/
 │   ├── migrate.py, dataset_v1.py, build_db.py, export_csv.py, build_data_dictionary.py
 │   ├── reference_solver.py, grade.py, run_model.py, settings.py, package_submission.py
 │   ├── environments.json
+│   ├── README.md                          # análise qualitativa das respostas dos modelos (notas, 3 melhores e 3 piores)
 │   ├── prompts/turn1.md, turn2.md, turn3.md
 │   ├── answer_key/turn1/ (3), turn2/ (7), turn3/ (9), proofs/ (3)   # nunca vai às LLMs nem ao ZIP
 │   ├── tests/ (9 arquivos de teste, 64 testes)
-│   └── log/                               # runner_2026-11-29.log (ignorado pelo git), snapshot da troca de prefixos, fake_model_turn1/
+│   └── log/                               # runner_2026-11-29.log (ignorado pelo git), snapshot da troca de prefixos, métricas das respostas, fake_model_turn1/
 ├── scripts/
 │   ├── validate_python_version.py (+ teste)
-│   ├── *.py                               # 16 scripts auxiliares do agente (seção 14)
+│   ├── *.py                               # 17 scripts auxiliares do agente (seção 14)
 │   ├── <12 pastas de chat>/meta.json      # claude_*, gemini_*, openai_*, librechat_*; turnN.md, turnN.py, runs/turnN/
 │   └── <14 pastas agênticas>/meta.json    # claude_code_cli_*, agy_cli_*, codex_cli_*, grok_cli_*, opencode_cli_*; idem, às vezes README.md
 └── docs/
