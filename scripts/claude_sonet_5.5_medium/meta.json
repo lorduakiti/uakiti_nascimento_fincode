@@ -2,7 +2,7 @@
   "model_folder": "claude_sonet_5.5_medium",
   "vendor": "Anthropic",
   "model_name": "Claude Sonnet 5.5",
-  "interface": null,
+  "interface": "Claude Chat",
   "provider": "Anthropic",
   "model_id": "claude-sonnet-5-5",
   "reasoning": "medium",

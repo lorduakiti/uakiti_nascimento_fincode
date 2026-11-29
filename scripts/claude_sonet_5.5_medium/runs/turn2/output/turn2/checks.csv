@@ -1,0 +1,105 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (2024-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),US01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),US01,0.000000,0.000000,0.000000,PASS
+Trial balance lines not in functional currency (count),BR01,0.000000,0.000000,0.000000,PASS
+Trial balance lines not in functional currency (count),DE01,0.000000,0.000000,0.000000,PASS
+Trial balance lines not in functional currency (count),FR01,0.000000,0.000000,0.000000,PASS
+Trial balance lines not in functional currency (count),JP01,0.000000,0.000000,0.000000,PASS
+Trial balance lines not in functional currency (count),UK01,0.000000,0.000000,0.000000,PASS
+Trial balance lines not in functional currency (count),US01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),US01,1546000000.000000,1546000000.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),US01,1607640000.000000,1607640000.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),UK01,278750000.000000,278750000.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),UK01,308870000.000000,308870000.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),DE01,306800000.000000,306800000.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),DE01,358857600.000000,358857600.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),FR01,169520000.000000,169520000.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),FR01,209380000.000000,209380000.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),BR01,145600000.000000,145600000.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),BR01,163536987.304688,163536987.304688,0.000000,PASS
+Translated balance sheet balances (2024-12-31),JP01,188800000.000000,188800000.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),JP01,201025500.000000,201025500.000000,0.000000,PASS
+CTA 2024-12-31 equals CTA in opening translated equity file,US01,0.000000,0.000000,0.000000,PASS
+CTA 2024-12-31 equals CTA in opening translated equity file,UK01,-25000000.000000,-25000000.000000,0.000000,PASS
+CTA 2024-12-31 equals CTA in opening translated equity file,DE01,-22160000.000000,-22160000.000000,0.000000,PASS
+CTA 2024-12-31 equals CTA in opening translated equity file,FR01,-14480000.000000,-14480000.000000,0.000000,PASS
+CTA 2024-12-31 equals CTA in opening translated equity file,BR01,-41000000.000000,-41000000.000000,0.000000,PASS
+CTA 2024-12-31 equals CTA in opening translated equity file,JP01,-42240000.000000,-42240000.000000,0.000000,PASS
+CTA of USD-functional entity is zero (2025-12-31),US01,0.000000,0.000000,0.000000,PASS
+CTA 2025-12-31 equals independent roll-forward,US01,0.000000,0.000000,0.000000,PASS
+CTA 2025-12-31 equals independent roll-forward,UK01,-6430000.000000,-6430000.000000,0.000000,PASS
+CTA 2025-12-31 equals independent roll-forward,DE01,-388400.000000,-388400.000000,0.000000,PASS
+CTA 2025-12-31 equals independent roll-forward,FR01,3205000.000000,3205000.000000,0.000000,PASS
+CTA 2025-12-31 equals independent roll-forward,BR01,-44000632.695312,-44000632.695312,0.000000,PASS
+CTA 2025-12-31 equals independent roll-forward,JP01,-40285400.000000,-40285400.000000,0.000000,PASS
+Dividends in events file = TB account 3150 (LC),US01,80000000.000000,80000000.000000,0.000000,PASS
+Capital contributions in events file = change in TB account 3000 (LC),US01,0.000000,0.000000,0.000000,PASS
+Dividends in events file = TB account 3150 (LC),UK01,20000000.000000,20000000.000000,0.000000,PASS
+Capital contributions in events file = change in TB account 3000 (LC),UK01,0.000000,0.000000,0.000000,PASS
+Dividends in events file = TB account 3150 (LC),DE01,0.000000,0.000000,0.000000,PASS
+Capital contributions in events file = change in TB account 3000 (LC),DE01,0.000000,0.000000,0.000000,PASS
+Dividends in events file = TB account 3150 (LC),FR01,0.000000,0.000000,0.000000,PASS
+Capital contributions in events file = change in TB account 3000 (LC),FR01,0.000000,0.000000,0.000000,PASS
+Dividends in events file = TB account 3150 (LC),BR01,0.000000,0.000000,0.000000,PASS
+Capital contributions in events file = change in TB account 3000 (LC),BR01,60000000.000000,60000000.000000,0.000000,PASS
+Dividends in events file = TB account 3150 (LC),JP01,1600000000.000000,1600000000.000000,0.000000,PASS
+Capital contributions in events file = change in TB account 3000 (LC),JP01,0.000000,0.000000,0.000000,PASS
+PP&E sub-ledger closing GROSS = TB account 1500 (LC),US01,970000000.000000,970000000.000000,0.000000,PASS
+PP&E sub-ledger closing ACCUMULATED_DEPRECIATION = TB account 1510 (LC),US01,-410000000.000000,-410000000.000000,0.000000,PASS
+PP&E sub-ledger closing GROSS = TB account 1500 (LC),UK01,200000000.000000,200000000.000000,0.000000,PASS
+PP&E sub-ledger closing ACCUMULATED_DEPRECIATION = TB account 1510 (LC),UK01,-75000000.000000,-75000000.000000,0.000000,PASS
+PP&E sub-ledger closing GROSS = TB account 1500 (LC),DE01,290000000.000000,290000000.000000,0.000000,PASS
+PP&E sub-ledger closing ACCUMULATED_DEPRECIATION = TB account 1510 (LC),DE01,-112000000.000000,-112000000.000000,0.000000,PASS
+PP&E sub-ledger closing GROSS = TB account 1500 (LC),FR01,155000000.000000,155000000.000000,0.000000,PASS
+PP&E sub-ledger closing ACCUMULATED_DEPRECIATION = TB account 1510 (LC),FR01,-62000000.000000,-62000000.000000,0.000000,PASS
+PP&E sub-ledger closing GROSS = TB account 1500 (LC),BR01,790000000.000000,790000000.000000,0.000000,PASS
+PP&E sub-ledger closing ACCUMULATED_DEPRECIATION = TB account 1510 (LC),BR01,-240000000.000000,-240000000.000000,0.000000,PASS
+PP&E sub-ledger closing GROSS = TB account 1500 (LC),JP01,24500000000.000000,24500000000.000000,0.000000,PASS
+PP&E sub-ledger closing ACCUMULATED_DEPRECIATION = TB account 1510 (LC),JP01,-9800000000.000000,-9800000000.000000,0.000000,PASS
+IC loan 2024-12-31: creditor receivable in USD = loan amount,US01,50000000.000000,50000000.000000,0.000000,PASS
+IC loan 2024-12-31: debtor payable in USD = loan amount,BR01,50000000.000000,50000000.000000,0.000000,PASS
+IC loan 2025-12-31: creditor receivable in USD = loan amount,US01,50000000.000000,50000000.000000,0.000000,PASS
+IC loan 2025-12-31: debtor payable in USD = loan amount,BR01,50000000.000000,50000000.000000,0.000000,PASS
+Elimination entry nets to zero: 1. Intercompany loan (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: 1. Intercompany loan (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: 2. Intercompany interest (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: 3. Intercompany sales of goods (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: 4. Intercompany dividends (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: 5. Investment in subsidiaries (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: 5. Investment in subsidiaries (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Eliminated IC loan equals intercompany balances file (2024-12-31),GROUP,50000000.000000,50000000.000000,0.000000,PASS
+Eliminated IC loan equals intercompany balances file (2025-12-31),GROUP,50000000.000000,50000000.000000,0.000000,PASS
+Eliminated IC interest equals intercompany transactions file,GROUP,4000000.000000,4000000.000000,0.000000,PASS
+Eliminated IC sales equals intercompany transactions file,GROUP,110000000.000000,110000000.000000,0.000000,PASS
+Eliminated IC dividend income equals intragroup dividends in events file,GROUP,38280000.000000,38280000.000000,0.000000,PASS
+Investment in subsidiaries fully eliminated on consolidation (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Intercompany loan receivable fully eliminated on consolidation (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable fully eliminated on consolidation (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Consolidated balance sheet balances (2024-12-31),GROUP,2089470000.000000,2089470000.000000,0.000000,PASS
+Investment in subsidiaries fully eliminated on consolidation (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Intercompany loan receivable fully eliminated on consolidation (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable fully eliminated on consolidation (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Consolidated balance sheet balances (2025-12-31),GROUP,2293110087.304688,2293110087.304688,0.000000,PASS
+Revenue - intercompany fully eliminated in consolidated income statement,GROUP,0.000000,0.000000,0.000000,PASS
+Interest income - intercompany fully eliminated in consolidated income statement,GROUP,0.000000,0.000000,0.000000,PASS
+Interest expense - intercompany fully eliminated in consolidated income statement,GROUP,0.000000,0.000000,0.000000,PASS
+Dividend income - intercompany fully eliminated in consolidated income statement,GROUP,0.000000,0.000000,0.000000,PASS
+Consolidated net income equals sum of income statement lines,GROUP,244822020.000000,244822020.000000,0.000000,PASS
+Consolidated net income = sum of entity net income less intragroup dividends,GROUP,244822020.000000,244822020.000000,0.000000,PASS
+Consolidated share capital equals parent share capital (2024-12-31),GROUP,400000000.000000,400000000.000000,0.000000,PASS
+Consolidated share capital equals parent share capital (2025-12-31),GROUP,400000000.000000,400000000.000000,0.000000,PASS
+Consolidated AOCI 2024-12-31 equals opening CTA in opening translated equity file,GROUP,-144880000.000000,-144880000.000000,0.000000,PASS
+Equity roll-forward closing balance equals consolidated balance sheet: Share capital,GROUP,400000000.000000,400000000.000000,0.000000,PASS
+Equity roll-forward closing balance equals consolidated balance sheet: Retained earnings,GROUP,977822020.000000,977822020.000000,0.000000,PASS
+Equity roll-forward closing balance equals consolidated balance sheet: Accumulated other comprehensive income,GROUP,-87899432.695312,-87899432.695313,0.000000,PASS
+Equity roll-forward closing balance equals consolidated balance sheet: Total equity,GROUP,1289922587.304688,1289922587.304688,0.000000,PASS
