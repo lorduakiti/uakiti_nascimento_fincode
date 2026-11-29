@@ -1,0 +1,55 @@
+check,entity_id,expected,actual,difference,status
+TB sums to zero 2024-12-31,BR01,0.00,0.00,0.00,PASS
+TB sums to zero 2024-12-31,DE01,0.00,0.00,0.00,PASS
+TB sums to zero 2024-12-31,FR01,0.00,0.00,0.00,PASS
+TB sums to zero 2024-12-31,JP01,0.00,0.00,0.00,PASS
+TB sums to zero 2024-12-31,UK01,0.00,0.00,0.00,PASS
+TB sums to zero 2024-12-31,US01,0.00,0.00,0.00,PASS
+TB sums to zero 2025-12-31,BR01,0.00,0.00,0.00,PASS
+TB sums to zero 2025-12-31,DE01,0.00,0.00,0.00,PASS
+TB sums to zero 2025-12-31,FR01,0.00,0.00,0.00,PASS
+TB sums to zero 2025-12-31,JP01,0.00,0.00,0.00,PASS
+TB sums to zero 2025-12-31,UK01,0.00,0.00,0.00,PASS
+TB sums to zero 2025-12-31,US01,0.00,0.00,0.00,PASS
+BS balances 2024-12-31,BR01,145600000.00,145600000.00,0.00,PASS
+BS balances 2024-12-31,DE01,306800000.00,306800000.00,0.00,PASS
+BS balances 2024-12-31,FR01,169520000.00,169520000.00,0.00,PASS
+BS balances 2024-12-31,JP01,188800000.00,188800000.00,0.00,PASS
+BS balances 2024-12-31,UK01,278750000.00,278750000.00,0.00,PASS
+BS balances 2024-12-31,US01,1546000000.00,1546000000.00,0.00,PASS
+BS balances 2025-12-31,BR01,163536987.30,163536987.30,0.00,PASS
+BS balances 2025-12-31,DE01,358857600.00,358857600.00,0.00,PASS
+BS balances 2025-12-31,FR01,209380000.00,209380000.00,0.00,PASS
+BS balances 2025-12-31,JP01,201025500.00,201025500.00,0.00,PASS
+BS balances 2025-12-31,UK01,308870000.00,308870000.00,0.00,PASS
+BS balances 2025-12-31,US01,1607640000.00,1607640000.00,0.00,PASS
+CTA matches opening (2024-12-31),BR01,41000000.00,41000000.00,0.00,PASS
+CTA matches opening (2024-12-31),DE01,22160000.00,22160000.00,0.00,PASS
+CTA matches opening (2024-12-31),FR01,14480000.00,14480000.00,0.00,PASS
+CTA matches opening (2024-12-31),JP01,42240000.00,42240000.00,0.00,PASS
+CTA matches opening (2024-12-31),UK01,25000000.00,25000000.00,0.00,PASS
+CTA matches opening (2024-12-31),US01,-0.00,0.00,0.00,PASS
+Elimination nets to zero E1 Loan US01-BR01 2024-12-31,,0.00,0.00,0.00,PASS
+Elimination nets to zero E5 Investment vs share capital 2024 2024-12-31,,0.00,0.00,0.00,PASS
+Elimination nets to zero E1 Loan US01-BR01 2025-12-31,,0.00,0.00,0.00,PASS
+Elimination nets to zero E2 Intercompany interest 2025 2025-12-31,,0.00,0.00,0.00,PASS
+Elimination nets to zero E3 Intercompany sales 2025 2025-12-31,,0.00,0.00,0.00,PASS
+Elimination nets to zero E4 Intercompany dividends 2025 2025-12-31,,0.00,0.00,0.00,PASS
+Elimination nets to zero E5 Investment vs share capital 2025 2025-12-31,,0.00,0.00,0.00,PASS
+Consolidated BS balances 2024-12-31,,2089470000.00,2089470000.00,0.00,PASS
+Consolidated BS balances 2025-12-31,,2293110087.30,2293110087.30,0.00,PASS
+Equity rollforward ties to BS (2025) - Share capital,,400000000.00,400000000.00,0.00,PASS
+Equity rollforward ties to BS (2025) - Retained earnings,,977822020.00,977822020.00,0.00,PASS
+Equity rollforward ties to BS (2025) - Accumulated other comprehensive income,,-87899432.70,-87899432.70,0.00,PASS
+Equity rollforward ties to BS (2025) - Total equity,,1289922587.30,1289922587.30,0.00,PASS
+Cash begin + net change = cash end (CF internal tie),,385698837.30,385698837.30,0.00,PASS
+Cash end equals consolidated BS cash (2025),,385698837.30,385698837.30,0.00,PASS
+Cash begin equals consolidated BS cash (2024),,332720000.00,332720000.00,0.00,PASS
+CFO + CFI + CFF + FX effect = Net change,,52978837.30,52978837.30,0.00,PASS
+Entity closing NBV equals entity BS PPE - net (2025),BR01,85937500.00,85937500.00,0.00,PASS
+Entity closing NBV equals entity BS PPE - net (2025),DE01,206480000.00,206480000.00,0.00,PASS
+Entity closing NBV equals entity BS PPE - net (2025),FR01,107880000.00,107880000.00,0.00,PASS
+GROUP closing NBV equals consolidated BS PPE - net (2025),GROUP,1223347500.00,1223347500.00,0.00,PASS
+Entity closing NBV equals entity BS PPE - net (2025),JP01,95550000.00,95550000.00,0.00,PASS
+Entity closing NBV equals entity BS PPE - net (2025),UK01,167500000.00,167500000.00,0.00,PASS
+Entity closing NBV equals entity BS PPE - net (2025),US01,560000000.00,560000000.00,0.00,PASS

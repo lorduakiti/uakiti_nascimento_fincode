@@ -1,0 +1,15 @@
+period_end,elimination,line_item,amount_usd
+2024-12-31,E1 Loan US01-BR01,Intercompany loan payable,50000000.00
+2024-12-31,E1 Loan US01-BR01,Intercompany loan receivable,-50000000.00
+2025-12-31,E1 Loan US01-BR01,Intercompany loan payable,50000000.00
+2025-12-31,E1 Loan US01-BR01,Intercompany loan receivable,-50000000.00
+2025-12-31,E2 Intercompany interest 2025,Revenue,4000000.00
+2025-12-31,E2 Intercompany interest 2025,Interest expense,-4000000.00
+2025-12-31,E3 Intercompany sales 2025,Revenue,110000000.00
+2025-12-31,E3 Intercompany sales 2025,Cost of goods sold,-110000000.00
+2025-12-31,E4 Intercompany dividends 2025,Revenue,38280000.00
+2025-12-31,E4 Intercompany dividends 2025,Dividends declared,-38280000.00
+2024-12-31,E5 Investment vs share capital 2024,Share capital,496000000.00
+2024-12-31,E5 Investment vs share capital 2024,Investment in subsidiaries,-496000000.00
+2025-12-31,E5 Investment vs share capital 2025,Share capital,506200000.00
+2025-12-31,E5 Investment vs share capital 2025,Investment in subsidiaries,-506200000.00

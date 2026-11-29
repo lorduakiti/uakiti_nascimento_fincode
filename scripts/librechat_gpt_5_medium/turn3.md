@@ -1,0 +1,3 @@
+Here is the complete Python script as requested. Save it as turn3.py in your project root (next to the data/ folder) and run it with: python turn3.py
+
+It includes steps 1 and 2 (translation and consolidation) and adds step 3: a consolidated statement of cash flows (indirect method) and a USD PPE roll-forward per entity and for the group. It prints all outputs, validates key checks (including cash flow ties and PPE ties), and saves every table to output/turn3/.

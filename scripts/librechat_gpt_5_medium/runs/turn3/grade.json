@@ -1,0 +1,98 @@
+{
+  "run": "scripts\\librechat_gpt_5_medium\\runs\\turn3",
+  "turn": 3,
+  "verdict": "FAIL_FINANCIAL",
+  "run_failure": null,
+  "categories": {
+    "CASH_FLOW": 2,
+    "CASH_FLOW_FX": 1
+  },
+  "files": [
+    {
+      "file": "entity_balance_sheet_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 204,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "entity_income_statement_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 72,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_income_statement",
+      "status": "PASS",
+      "findings": [],
+      "compared": 8,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_balance_sheet",
+      "status": "PASS",
+      "findings": [],
+      "compared": 28,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "equity_rollforward",
+      "status": "PASS",
+      "findings": [],
+      "compared": 20,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_cash_flow",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "net cash from operating activities"
+          ],
+          "expected": "353499060",
+          "actual": "339836170.00",
+          "difference": "-13662890.00",
+          "category": "CASH_FLOW"
+        },
+        {
+          "key": [
+            "net cash from financing activities"
+          ],
+          "expected": "-134300000",
+          "actual": "-124900000.00",
+          "difference": "9400000.00",
+          "category": "CASH_FLOW"
+        },
+        {
+          "key": [
+            "effect of exchange rate changes on cash and cash equivalents"
+          ],
+          "expected": "10775377.3046875",
+          "actual": "15038267.30",
+          "difference": "4262889.9953125",
+          "category": "CASH_FLOW_FX"
+        }
+      ],
+      "compared": 10,
+      "extra_rows": 6,
+      "duplicate_keys": []
+    },
+    {
+      "file": "ppe_rollforward_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 105,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    }
+  ],
+  "identities": [],
+  "tolerance_usd": "0.01"
+}

@@ -1,0 +1,106 @@
+entity_id,component,line_item,amount_usd
+BR01,Gross cost,Opening balance,112000000.00
+BR01,Gross cost,Additions,14745600.00
+BR01,Gross cost,Depreciation,0.00
+BR01,Gross cost,Foreign exchange translation difference,-3308100.00
+BR01,Gross cost,Closing balance,123437500.00
+BR01,Accumulated depreciation,Opening balance,-28800000.00
+BR01,Accumulated depreciation,Additions,0.00
+BR01,Accumulated depreciation,Depreciation,-9830400.00
+BR01,Accumulated depreciation,Foreign exchange translation difference,1130400.00
+BR01,Accumulated depreciation,Closing balance,-37500000.00
+BR01,Net book value,Opening balance,83200000.00
+BR01,Net book value,Additions,14745600.00
+BR01,Net book value,Depreciation,-9830400.00
+BR01,Net book value,Foreign exchange translation difference,-2177700.00
+BR01,Net book value,Closing balance,85937500.00
+DE01,Gross cost,Opening balance,270400000.00
+DE01,Gross cost,Additions,33000000.00
+DE01,Gross cost,Depreciation,0.00
+DE01,Gross cost,Foreign exchange translation difference,33000000.00
+DE01,Gross cost,Closing balance,336400000.00
+DE01,Accumulated depreciation,Opening balance,-93600000.00
+DE01,Accumulated depreciation,Additions,0.00
+DE01,Accumulated depreciation,Depreciation,-24200000.00
+DE01,Accumulated depreciation,Foreign exchange translation difference,-12120000.00
+DE01,Accumulated depreciation,Closing balance,-129920000.00
+DE01,Net book value,Opening balance,176800000.00
+DE01,Net book value,Additions,33000000.00
+DE01,Net book value,Depreciation,-24200000.00
+DE01,Net book value,Foreign exchange translation difference,20880000.00
+DE01,Net book value,Closing balance,206480000.00
+FR01,Gross cost,Opening balance,145600000.00
+FR01,Gross cost,Additions,16500000.00
+FR01,Gross cost,Depreciation,0.00
+FR01,Gross cost,Foreign exchange translation difference,17700000.00
+FR01,Gross cost,Closing balance,179800000.00
+FR01,Accumulated depreciation,Opening balance,-52000000.00
+FR01,Accumulated depreciation,Additions,0.00
+FR01,Accumulated depreciation,Depreciation,-13200000.00
+FR01,Accumulated depreciation,Foreign exchange translation difference,-6720000.00
+FR01,Accumulated depreciation,Closing balance,-71920000.00
+FR01,Net book value,Opening balance,93600000.00
+FR01,Net book value,Additions,16500000.00
+FR01,Net book value,Depreciation,-13200000.00
+FR01,Net book value,Foreign exchange translation difference,10980000.00
+FR01,Net book value,Closing balance,107880000.00
+GROUP,Gross cost,Opening balance,1793800000.00
+GROUP,Gross cost,Additions,176995600.00
+GROUP,Gross cost,Depreciation,0.00
+GROUP,Gross cost,Foreign exchange translation difference,66091900.00
+GROUP,Gross cost,Closing balance,2036887500.00
+GROUP,Accumulated depreciation,Opening balance,-650600000.00
+GROUP,Accumulated depreciation,Additions,0.00
+GROUP,Accumulated depreciation,Depreciation,-138790400.00
+GROUP,Accumulated depreciation,Foreign exchange translation difference,-24149600.00
+GROUP,Accumulated depreciation,Closing balance,-813540000.00
+GROUP,Net book value,Opening balance,1143200000.00
+GROUP,Net book value,Additions,176995600.00
+GROUP,Net book value,Depreciation,-138790400.00
+GROUP,Net book value,Foreign exchange translation difference,41942300.00
+GROUP,Net book value,Closing balance,1223347500.00
+JP01,Gross cost,Opening balance,140800000.00
+JP01,Gross cost,Additions,16750000.00
+JP01,Gross cost,Depreciation,0.00
+JP01,Gross cost,Foreign exchange translation difference,1700000.00
+JP01,Gross cost,Closing balance,159250000.00
+JP01,Accumulated depreciation,Opening balance,-51200000.00
+JP01,Accumulated depreciation,Additions,0.00
+JP01,Accumulated depreciation,Depreciation,-12060000.00
+JP01,Accumulated depreciation,Foreign exchange translation difference,-440000.00
+JP01,Accumulated depreciation,Closing balance,-63700000.00
+JP01,Net book value,Opening balance,89600000.00
+JP01,Net book value,Additions,16750000.00
+JP01,Net book value,Depreciation,-12060000.00
+JP01,Net book value,Foreign exchange translation difference,1260000.00
+JP01,Net book value,Closing balance,95550000.00
+UK01,Gross cost,Opening balance,225000000.00
+UK01,Gross cost,Additions,26000000.00
+UK01,Gross cost,Depreciation,0.00
+UK01,Gross cost,Foreign exchange translation difference,17000000.00
+UK01,Gross cost,Closing balance,268000000.00
+UK01,Accumulated depreciation,Opening balance,-75000000.00
+UK01,Accumulated depreciation,Additions,0.00
+UK01,Accumulated depreciation,Depreciation,-19500000.00
+UK01,Accumulated depreciation,Foreign exchange translation difference,-6000000.00
+UK01,Accumulated depreciation,Closing balance,-100500000.00
+UK01,Net book value,Opening balance,150000000.00
+UK01,Net book value,Additions,26000000.00
+UK01,Net book value,Depreciation,-19500000.00
+UK01,Net book value,Foreign exchange translation difference,11000000.00
+UK01,Net book value,Closing balance,167500000.00
+US01,Gross cost,Opening balance,900000000.00
+US01,Gross cost,Additions,70000000.00
+US01,Gross cost,Depreciation,0.00
+US01,Gross cost,Foreign exchange translation difference,0.00
+US01,Gross cost,Closing balance,970000000.00
+US01,Accumulated depreciation,Opening balance,-350000000.00
+US01,Accumulated depreciation,Additions,0.00
+US01,Accumulated depreciation,Depreciation,-60000000.00
+US01,Accumulated depreciation,Foreign exchange translation difference,0.00
+US01,Accumulated depreciation,Closing balance,-410000000.00
+US01,Net book value,Opening balance,550000000.00
+US01,Net book value,Additions,70000000.00
+US01,Net book value,Depreciation,-60000000.00
+US01,Net book value,Foreign exchange translation difference,0.00
+US01,Net book value,Closing balance,560000000.00

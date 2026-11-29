@@ -1,0 +1,12 @@
+C:\Users\LORDUA~1\AppData\Local\Temp\fincode_run_x9r3xoc5\turn2.py:61: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  closing_df.set_index(["currency", "rate_date"], inplace=True)
+C:\Users\LORDUA~1\AppData\Local\Temp\fincode_run_x9r3xoc5\turn2.py:65: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  average_df.set_index("currency", inplace=True)
+C:\Users\LORDUA~1\AppData\Local\Temp\fincode_run_x9r3xoc5\turn2.py:69: Pandas4Warning: The inplace keyword in DataFrame.set_index is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  spot_df.set_index(["currency", "rate_date"], inplace=True)
+C:\Users\LORDUA~1\AppData\Local\Temp\fincode_run_x9r3xoc5\turn2.py:646: Pandas4Warning: The inplace keyword in DataFrame.rename is deprecated and will be removed in a future version (PDEP-8).
+See https://pandas.pydata.org/docs/dev/whatsnew/v3.1.0.html#deprecation-inplace for more details.
+  cons_final.rename(columns={"consol_line": "line_item"}, inplace=True)
