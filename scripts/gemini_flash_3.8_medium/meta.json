@@ -2,7 +2,7 @@
   "model_folder": "gemini_flash_3.8_medium",
   "vendor": "Google",
   "model_name": "Gemini Flash 3.8",
-  "interface": null,
+  "interface": "Gemini Chat",
   "provider": "Google",
   "model_id": null,
   "reasoning": "medium",
