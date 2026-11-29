@@ -1,0 +1,53 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (2024-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),US01,1546000000.00,1546000000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),UK01,278750000.00,278750000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),DE01,306800000.00,306800000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),FR01,169520000.00,169520000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),BR01,145600000.00,145600000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),JP01,188800000.00,188800000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),US01,1607640000.00,1607640000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),UK01,308870000.00,308870000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),DE01,358857600.00,358857600.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),FR01,209380000.00,209380000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),BR01,163536987.30,163536987.30,0.00,PASS
+Translated balance sheet balances (2025-12-31),JP01,201025500.00,201025500.00,0.00,PASS
+2024-12-31 CTA equals opening translated equity,US01,0.00,0.00,0.00,PASS
+2024-12-31 CTA equals opening translated equity,UK01,25000000.00,25000000.00,0.00,PASS
+2024-12-31 CTA equals opening translated equity,DE01,22160000.00,22160000.00,0.00,PASS
+2024-12-31 CTA equals opening translated equity,FR01,14480000.00,14480000.00,0.00,PASS
+2024-12-31 CTA equals opening translated equity,BR01,41000000.00,41000000.00,0.00,PASS
+2024-12-31 CTA equals opening translated equity,JP01,42240000.00,42240000.00,0.00,PASS
+Elimination entry nets to zero (2024-12-31 Intercompany loan),CONSOLIDATED,0.00,0.00,0.00,PASS
+Elimination entry nets to zero (2024-12-31 Investment in subsidiaries),CONSOLIDATED,0.00,0.00,0.00,PASS
+Elimination entry nets to zero (2025-12-31 Intercompany loan),CONSOLIDATED,0.00,0.00,0.00,PASS
+Elimination entry nets to zero (2025-12-31 Investment in subsidiaries),CONSOLIDATED,0.00,0.00,0.00,PASS
+Elimination entry nets to zero (2025-12-31 Intercompany interest),CONSOLIDATED,0.00,0.00,0.00,PASS
+Elimination entry nets to zero (2025-12-31 Intercompany sales of goods),CONSOLIDATED,0.00,0.00,0.00,PASS
+Elimination entry nets to zero (2025-12-31 Intercompany dividends),CONSOLIDATED,0.00,0.00,0.00,PASS
+Consolidated balance sheet balances (2024-12-31),CONSOLIDATED,2089470000.00,2089470000.00,0.00,PASS
+Consolidated balance sheet balances (2025-12-31),CONSOLIDATED,2293110087.30,2293110087.30,0.00,PASS
+Equity rollforward closing equals balance sheet (Share capital),CONSOLIDATED,400000000.00,400000000.00,0.00,PASS
+Equity rollforward closing equals balance sheet (Retained earnings),CONSOLIDATED,977822020.00,977822020.00,0.00,PASS
+Equity rollforward closing equals balance sheet (Accumulated other comprehensive income),CONSOLIDATED,-87899432.70,-87899432.70,0.00,PASS
+Equity rollforward closing equals balance sheet (Total equity),CONSOLIDATED,1289922587.30,1289922587.30,0.00,PASS
+Cash at beginning + net change = cash at end = BS cash,CONSOLIDATED,385698837.30,385698837.30,0.00,PASS
+Operating + investing + financing + FX effect = net change in cash,CONSOLIDATED,52978837.30,52978837.30,0.00,PASS
+Closing net book value equals BS PPE - net,US01,560000000.00,560000000.00,0.00,PASS
+Closing net book value equals BS PPE - net,UK01,167500000.00,167500000.00,0.00,PASS
+Closing net book value equals BS PPE - net,DE01,206480000.00,206480000.00,0.00,PASS
+Closing net book value equals BS PPE - net,FR01,107880000.00,107880000.00,0.00,PASS
+Closing net book value equals BS PPE - net,BR01,85937500.00,85937500.00,0.00,PASS
+Closing net book value equals BS PPE - net,JP01,95550000.00,95550000.00,0.00,PASS
+Closing net book value equals BS PPE - net (GROUP),GROUP,1223347500.00,1223347500.00,0.00,PASS

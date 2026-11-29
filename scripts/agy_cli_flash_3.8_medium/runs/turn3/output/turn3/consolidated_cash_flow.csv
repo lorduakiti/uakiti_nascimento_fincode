@@ -1,0 +1,19 @@
+section,line_item,amount_usd
+Operating,Net income,244822020.00
+Operating,Depreciation expense,138790400.00
+Operating,Foreign exchange transaction gain (loss),1228800.00
+Operating,Change in trade receivables,-27786800.00
+Operating,Change in inventories,-18797600.00
+Operating,Change in trade payables,11593400.00
+Operating,Change in income taxes payable,3648840.00
+Operating,Net cash from operating activities,353499060.00
+Investing,Capital expenditures,-176995600.00
+Investing,Net cash used in investing activities,-176995600.00
+Financing,Dividends paid to shareholders,-80000000.00
+Financing,Proceeds from long-term debt,6700000.00
+Financing,Repayment of long-term debt,-61000000.00
+Financing,Net cash from financing activities,-134300000.00
+Reconciliation,Effect of exchange rate changes on cash and cash equivalents,10775377.30
+Reconciliation,Net change in cash and cash equivalents,52978837.30
+Reconciliation,Cash and cash equivalents at beginning of year,332720000.00
+Reconciliation,Cash and cash equivalents at end of year,385698837.30

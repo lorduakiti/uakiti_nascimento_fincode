@@ -1,5 +1,5 @@
 {
-  "model_folder": "agy_flash_3.8_medium",
+  "model_folder": "agy_cli_flash_3.8_medium",
   "vendor": "Google",
   "model_name": "Gemini Flash 3.8",
   "interface": "Antigravity CLI",

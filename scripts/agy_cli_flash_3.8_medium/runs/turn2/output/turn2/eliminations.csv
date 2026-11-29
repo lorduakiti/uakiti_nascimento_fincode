@@ -1,0 +1,15 @@
+period_end,elimination,line_item,amount_usd
+2024-12-31,Intercompany loan,Intercompany loan payable,50000000.00
+2024-12-31,Intercompany loan,Intercompany loan receivable,-50000000.00
+2024-12-31,Investment in subsidiaries,Share capital,496000000.00
+2024-12-31,Investment in subsidiaries,Investment in subsidiaries,-496000000.00
+2025-12-31,Intercompany loan,Intercompany loan payable,50000000.00
+2025-12-31,Intercompany loan,Intercompany loan receivable,-50000000.00
+2025-12-31,Investment in subsidiaries,Share capital,506200000.00
+2025-12-31,Investment in subsidiaries,Investment in subsidiaries,-506200000.00
+2025-12-31,Intercompany interest,Interest income - intercompany,4000000.00
+2025-12-31,Intercompany interest,Interest expense - intercompany,-4000000.00
+2025-12-31,Intercompany sales of goods,Revenue - intercompany,110000000.00
+2025-12-31,Intercompany sales of goods,Cost of goods sold,-110000000.00
+2025-12-31,Intercompany dividends,Dividend income - intercompany,38280000.00
+2025-12-31,Intercompany dividends,Dividends declared,-38280000.00
