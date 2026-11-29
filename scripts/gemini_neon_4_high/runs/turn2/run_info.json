@@ -1,0 +1,23 @@
+{
+  "model_folder": "gemini_neon_4_high",
+  "turn": 2,
+  "script": "turn2.py",
+  "script_sha256": "89a6399b9b80ae3144f59b7327af02627dc8544e979d105b592dc7c1918e9907",
+  "started_utc": "2026-11-28T08:01:07+00:00",
+  "duration_seconds": 0.769,
+  "exit_code": 0,
+  "timeout_seconds": 600,
+  "sandbox": "C:\\Users\\LORDUA~1\\AppData\\Local\\Temp\\fincode_run_r9fbckjv",
+  "environment": {
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "python_path": "C:\\Users\\lorduakiti\\.venvs\\fincode-py3.13.15\\Scripts\\python.exe",
+  "python_version": "3.13.15",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "inputs_modified": [],
+  "files_outside_output": [],
+  "meta_test_python_version": "3.13.15"
+}

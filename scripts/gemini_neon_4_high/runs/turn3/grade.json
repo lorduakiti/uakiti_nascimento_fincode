@@ -1,0 +1,67 @@
+{
+  "run": "scripts\\gemini_neon_4_high\\runs\\turn3",
+  "turn": 3,
+  "verdict": "PASS",
+  "run_failure": null,
+  "categories": {},
+  "files": [
+    {
+      "file": "entity_balance_sheet_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 204,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "entity_income_statement_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 72,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_income_statement",
+      "status": "PASS",
+      "findings": [],
+      "compared": 8,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_balance_sheet",
+      "status": "PASS",
+      "findings": [],
+      "compared": 28,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "equity_rollforward",
+      "status": "PASS",
+      "findings": [],
+      "compared": 20,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_cash_flow",
+      "status": "PASS",
+      "findings": [],
+      "compared": 10,
+      "extra_rows": 8,
+      "duplicate_keys": []
+    },
+    {
+      "file": "ppe_rollforward_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 105,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    }
+  ],
+  "identities": [],
+  "tolerance_usd": "0.01"
+}
