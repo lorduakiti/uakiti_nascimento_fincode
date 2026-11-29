@@ -1,0 +1,53 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero,BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero,US01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,BR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,BR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,DE01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,DE01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,FR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,FR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,UK01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,UK01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,US01,0.00,0.00,0.00,PASS
+Translated balance sheet balances,US01,0.00,0.00,0.00,PASS
+2024 CTA agrees to opening translated equity,US01,-0.00,0.00,0.00,PASS
+2024 CTA agrees to opening translated equity,UK01,-25000000.00,-25000000.00,0.00,PASS
+2024 CTA agrees to opening translated equity,DE01,-22160000.00,-22160000.00,0.00,PASS
+2024 CTA agrees to opening translated equity,FR01,-14480000.00,-14480000.00,0.00,PASS
+2024 CTA agrees to opening translated equity,BR01,-41000000.00,-41000000.00,0.00,PASS
+2024 CTA agrees to opening translated equity,JP01,-42240000.00,-42240000.00,0.00,PASS
+Elimination entry nets to zero,"('2024-12-31', 'Intercompany loan')",0.00,0.00,0.00,PASS
+Elimination entry nets to zero,"('2024-12-31', 'Investment in subsidiaries')",0.00,-992000000.00,-992000000.00,FAIL
+Elimination entry nets to zero,"('2025-12-31', 'Intercompany dividends')",0.00,0.00,0.00,PASS
+Elimination entry nets to zero,"('2025-12-31', 'Intercompany interest')",0.00,0.00,0.00,PASS
+Elimination entry nets to zero,"('2025-12-31', 'Intercompany loan')",0.00,0.00,0.00,PASS
+Elimination entry nets to zero,"('2025-12-31', 'Intercompany sales of goods')",0.00,0.00,0.00,PASS
+Elimination entry nets to zero,"('2025-12-31', 'Investment in subsidiaries')",0.00,-1012400000.00,-1012400000.00,FAIL
+Consolidated balance sheet balances,2024-12-31,0.00,-50000000.00,-50000000.00,FAIL
+Consolidated balance sheet balances,2025-12-31,0.00,-50000000.00,-50000000.00,FAIL
+Equity roll-forward closing agrees to balance sheet,Share capital,-106200000.00,-106200000.00,0.00,PASS
+Equity roll-forward closing agrees to balance sheet,Retained earnings,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing agrees to balance sheet,Accumulated other comprehensive income,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing agrees to balance sheet,Total equity,783722587.30,783722587.30,0.00,PASS
+Cash roll-forward and closing cash tie to balance sheet,GROUP,0.00,0.00,0.00,PASS
+Cash flow sections reconcile to net change,GROUP,0.00,0.00,0.00,PASS
+PPE closing net book value ties to balance sheet,US01,560000000.00,560000000.00,0.00,PASS
+PPE closing net book value ties to balance sheet,UK01,167500000.00,167500000.00,0.00,PASS
+PPE closing net book value ties to balance sheet,DE01,206480000.00,206480000.00,0.00,PASS
+PPE closing net book value ties to balance sheet,FR01,107880000.00,107880000.00,0.00,PASS
+PPE closing net book value ties to balance sheet,BR01,85937500.00,85937500.00,0.00,PASS
+PPE closing net book value ties to balance sheet,JP01,95550000.00,95550000.00,0.00,PASS
+PPE closing net book value ties to balance sheet,GROUP,1223347500.00,1223347500.00,0.00,PASS

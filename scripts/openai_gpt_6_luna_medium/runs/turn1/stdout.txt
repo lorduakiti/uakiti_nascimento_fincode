@@ -1,0 +1,287 @@
+
+Translated balance sheet (USD)
+entity_id period_end                          line_item    amount_usd
+     US01 2024-12-31          Cash and cash equivalents  1.800000e+08
+     US01 2024-12-31                  Trade receivables  1.500000e+08
+     US01 2024-12-31                        Inventories  1.200000e+08
+     US01 2024-12-31 Property plant and equipment - net  5.500000e+08
+     US01 2024-12-31         Investment in subsidiaries  4.960000e+08
+     US01 2024-12-31       Intercompany loan receivable  5.000000e+07
+     US01 2024-12-31                       Total assets  1.546000e+09
+     US01 2024-12-31                     Trade payables  1.100000e+08
+     US01 2024-12-31               Income taxes payable  2.000000e+07
+     US01 2024-12-31                     Long-term debt  6.000000e+08
+     US01 2024-12-31          Intercompany loan payable -0.000000e+00
+     US01 2024-12-31                  Total liabilities  7.300000e+08
+     US01 2024-12-31                      Share capital  4.000000e+08
+     US01 2024-12-31                  Retained earnings  4.160000e+08
+     US01 2024-12-31  Cumulative translation adjustment  0.000000e+00
+     US01 2024-12-31                       Total equity  8.160000e+08
+     US01 2024-12-31       Total liabilities and equity  1.546000e+09
+     US01 2025-12-31          Cash and cash equivalents  2.014400e+08
+     US01 2025-12-31                  Trade receivables  1.620000e+08
+     US01 2025-12-31                        Inventories  1.280000e+08
+     US01 2025-12-31 Property plant and equipment - net  5.600000e+08
+     US01 2025-12-31         Investment in subsidiaries  5.062000e+08
+     US01 2025-12-31       Intercompany loan receivable  5.000000e+07
+     US01 2025-12-31                       Total assets  1.607640e+09
+     US01 2025-12-31                     Trade payables  1.160000e+08
+     US01 2025-12-31               Income taxes payable  2.200000e+07
+     US01 2025-12-31                     Long-term debt  5.500000e+08
+     US01 2025-12-31          Intercompany loan payable -0.000000e+00
+     US01 2025-12-31                  Total liabilities  6.880000e+08
+     US01 2025-12-31                      Share capital  4.000000e+08
+     US01 2025-12-31                  Retained earnings  5.196400e+08
+     US01 2025-12-31  Cumulative translation adjustment  0.000000e+00
+     US01 2025-12-31                       Total equity  9.196400e+08
+     US01 2025-12-31       Total liabilities and equity  1.607640e+09
+     UK01 2024-12-31          Cash and cash equivalents  5.000000e+07
+     UK01 2024-12-31                  Trade receivables  4.375000e+07
+     UK01 2024-12-31                        Inventories  3.500000e+07
+     UK01 2024-12-31 Property plant and equipment - net  1.500000e+08
+     UK01 2024-12-31         Investment in subsidiaries  0.000000e+00
+     UK01 2024-12-31       Intercompany loan receivable  0.000000e+00
+     UK01 2024-12-31                       Total assets  2.787500e+08
+     UK01 2024-12-31                     Trade payables  3.750000e+07
+     UK01 2024-12-31               Income taxes payable  6.250000e+06
+     UK01 2024-12-31                     Long-term debt -0.000000e+00
+     UK01 2024-12-31          Intercompany loan payable -0.000000e+00
+     UK01 2024-12-31                  Total liabilities  4.375000e+07
+     UK01 2024-12-31                      Share capital  1.200000e+08
+     UK01 2024-12-31                  Retained earnings  1.400000e+08
+     UK01 2024-12-31  Cumulative translation adjustment -2.500000e+07
+     UK01 2024-12-31                       Total equity  2.350000e+08
+     UK01 2024-12-31       Total liabilities and equity  2.787500e+08
+     UK01 2025-12-31          Cash and cash equivalents  5.025000e+07
+     UK01 2025-12-31                  Trade receivables  5.092000e+07
+     UK01 2025-12-31                        Inventories  4.020000e+07
+     UK01 2025-12-31 Property plant and equipment - net  1.675000e+08
+     UK01 2025-12-31         Investment in subsidiaries  0.000000e+00
+     UK01 2025-12-31       Intercompany loan receivable  0.000000e+00
+     UK01 2025-12-31                       Total assets  3.088700e+08
+     UK01 2025-12-31                     Trade payables  4.154000e+07
+     UK01 2025-12-31               Income taxes payable  7.035000e+06
+     UK01 2025-12-31                     Long-term debt -0.000000e+00
+     UK01 2025-12-31          Intercompany loan payable -0.000000e+00
+     UK01 2025-12-31                  Total liabilities  4.857500e+07
+     UK01 2025-12-31                      Share capital  1.200000e+08
+     UK01 2025-12-31                  Retained earnings  1.467250e+08
+     UK01 2025-12-31  Cumulative translation adjustment -6.430000e+06
+     UK01 2025-12-31                       Total equity  2.602950e+08
+     UK01 2025-12-31       Total liabilities and equity  3.088700e+08
+     DE01 2024-12-31          Cash and cash equivalents  3.120000e+07
+     DE01 2024-12-31                  Trade receivables  4.680000e+07
+     DE01 2024-12-31                        Inventories  5.200000e+07
+     DE01 2024-12-31 Property plant and equipment - net  1.768000e+08
+     DE01 2024-12-31         Investment in subsidiaries  0.000000e+00
+     DE01 2024-12-31       Intercompany loan receivable  0.000000e+00
+     DE01 2024-12-31                       Total assets  3.068000e+08
+     DE01 2024-12-31                     Trade payables  4.160000e+07
+     DE01 2024-12-31               Income taxes payable  4.160000e+06
+     DE01 2024-12-31                     Long-term debt  8.320000e+07
+     DE01 2024-12-31          Intercompany loan payable -0.000000e+00
+     DE01 2024-12-31                  Total liabilities  1.289600e+08
+     DE01 2024-12-31                      Share capital  1.200000e+08
+     DE01 2024-12-31                  Retained earnings  8.000000e+07
+     DE01 2024-12-31  Cumulative translation adjustment -2.216000e+07
+     DE01 2024-12-31                       Total equity  1.778400e+08
+     DE01 2024-12-31       Total liabilities and equity  3.068000e+08
+     DE01 2025-12-31          Cash and cash equivalents  3.173760e+07
+     DE01 2025-12-31                  Trade receivables  5.684000e+07
+     DE01 2025-12-31                        Inventories  6.380000e+07
+     DE01 2025-12-31 Property plant and equipment - net  2.064800e+08
+     DE01 2025-12-31         Investment in subsidiaries  0.000000e+00
+     DE01 2025-12-31       Intercompany loan receivable  0.000000e+00
+     DE01 2025-12-31                       Total assets  3.588576e+08
+     DE01 2025-12-31                     Trade payables  4.988000e+07
+     DE01 2025-12-31               Income taxes payable  5.220000e+06
+     DE01 2025-12-31                     Long-term debt  8.120000e+07
+     DE01 2025-12-31          Intercompany loan payable -0.000000e+00
+     DE01 2025-12-31                  Total liabilities  1.363000e+08
+     DE01 2025-12-31                      Share capital  1.200000e+08
+     DE01 2025-12-31                  Retained earnings  1.029460e+08
+     DE01 2025-12-31  Cumulative translation adjustment -3.884000e+05
+     DE01 2025-12-31                       Total equity  2.225576e+08
+     DE01 2025-12-31       Total liabilities and equity  3.588576e+08
+     FR01 2024-12-31          Cash and cash equivalents  1.872000e+07
+     FR01 2024-12-31                  Trade receivables  3.120000e+07
+     FR01 2024-12-31                        Inventories  2.600000e+07
+     FR01 2024-12-31 Property plant and equipment - net  9.360000e+07
+     FR01 2024-12-31         Investment in subsidiaries  0.000000e+00
+     FR01 2024-12-31       Intercompany loan receivable  0.000000e+00
+     FR01 2024-12-31                       Total assets  1.695200e+08
+     FR01 2024-12-31                     Trade payables  2.288000e+07
+     FR01 2024-12-31               Income taxes payable  3.120000e+06
+     FR01 2024-12-31                     Long-term debt -0.000000e+00
+     FR01 2024-12-31          Intercompany loan payable -0.000000e+00
+     FR01 2024-12-31                  Total liabilities  2.600000e+07
+     FR01 2024-12-31                      Share capital  6.600000e+07
+     FR01 2024-12-31                  Retained earnings  9.200000e+07
+     FR01 2024-12-31  Cumulative translation adjustment -1.448000e+07
+     FR01 2024-12-31                       Total equity  1.435200e+08
+     FR01 2024-12-31       Total liabilities and equity  1.695200e+08
+     FR01 2025-12-31          Cash and cash equivalents  3.654000e+07
+     FR01 2025-12-31                  Trade receivables  3.712000e+07
+     FR01 2025-12-31                        Inventories  2.784000e+07
+     FR01 2025-12-31 Property plant and equipment - net  1.078800e+08
+     FR01 2025-12-31         Investment in subsidiaries  0.000000e+00
+     FR01 2025-12-31       Intercompany loan receivable  0.000000e+00
+     FR01 2025-12-31                       Total assets  2.093800e+08
+     FR01 2025-12-31                     Trade payables  2.378000e+07
+     FR01 2025-12-31               Income taxes payable  3.770000e+06
+     FR01 2025-12-31                     Long-term debt -0.000000e+00
+     FR01 2025-12-31          Intercompany loan payable -0.000000e+00
+     FR01 2025-12-31                  Total liabilities  2.755000e+07
+     FR01 2025-12-31                      Share capital  6.600000e+07
+     FR01 2025-12-31                  Retained earnings  1.126250e+08
+     FR01 2025-12-31  Cumulative translation adjustment  3.205000e+06
+     FR01 2025-12-31                       Total equity  1.818300e+08
+     FR01 2025-12-31       Total liabilities and equity  2.093800e+08
+     BR01 2024-12-31          Cash and cash equivalents  1.440000e+07
+     BR01 2024-12-31                  Trade receivables  2.560000e+07
+     BR01 2024-12-31                        Inventories  2.240000e+07
+     BR01 2024-12-31 Property plant and equipment - net  8.320000e+07
+     BR01 2024-12-31         Investment in subsidiaries  0.000000e+00
+     BR01 2024-12-31       Intercompany loan receivable  0.000000e+00
+     BR01 2024-12-31                       Total assets  1.456000e+08
+     BR01 2024-12-31                     Trade payables  1.920000e+07
+     BR01 2024-12-31               Income taxes payable  2.400000e+06
+     BR01 2024-12-31                     Long-term debt -0.000000e+00
+     BR01 2024-12-31          Intercompany loan payable  5.000000e+07
+     BR01 2024-12-31                  Total liabilities  7.160000e+07
+     BR01 2024-12-31                      Share capital  1.000000e+08
+     BR01 2024-12-31                  Retained earnings  1.500000e+07
+     BR01 2024-12-31  Cumulative translation adjustment -4.100000e+07
+     BR01 2024-12-31                       Total equity  7.400000e+07
+     BR01 2024-12-31       Total liabilities and equity  1.456000e+08
+     BR01 2025-12-31          Cash and cash equivalents  2.525574e+07
+     BR01 2025-12-31                  Trade receivables  2.812500e+07
+     BR01 2025-12-31                        Inventories  2.421875e+07
+     BR01 2025-12-31 Property plant and equipment - net  8.593750e+07
+     BR01 2025-12-31         Investment in subsidiaries  0.000000e+00
+     BR01 2025-12-31       Intercompany loan receivable  0.000000e+00
+     BR01 2025-12-31                       Total assets  1.635370e+08
+     BR01 2025-12-31                     Trade payables  2.031250e+07
+     BR01 2025-12-31               Income taxes payable  2.500000e+06
+     BR01 2025-12-31                     Long-term debt -0.000000e+00
+     BR01 2025-12-31          Intercompany loan payable  5.000000e+07
+     BR01 2025-12-31                  Total liabilities  7.281250e+07
+     BR01 2025-12-31                      Share capital  1.102000e+08
+     BR01 2025-12-31                  Retained earnings  2.452512e+07
+     BR01 2025-12-31  Cumulative translation adjustment -4.400063e+07
+     BR01 2025-12-31                       Total equity  9.072449e+07
+     BR01 2025-12-31       Total liabilities and equity  1.635370e+08
+     JP01 2024-12-31          Cash and cash equivalents  3.840000e+07
+     JP01 2024-12-31                  Trade receivables  3.520000e+07
+     JP01 2024-12-31                        Inventories  2.560000e+07
+     JP01 2024-12-31 Property plant and equipment - net  8.960000e+07
+     JP01 2024-12-31         Investment in subsidiaries  0.000000e+00
+     JP01 2024-12-31       Intercompany loan receivable  0.000000e+00
+     JP01 2024-12-31                       Total assets  1.888000e+08
+     JP01 2024-12-31                     Trade payables  2.880000e+07
+     JP01 2024-12-31               Income taxes payable  3.840000e+06
+     JP01 2024-12-31                     Long-term debt  3.840000e+07
+     JP01 2024-12-31          Intercompany loan payable -0.000000e+00
+     JP01 2024-12-31                  Total liabilities  7.104000e+07
+     JP01 2024-12-31                      Share capital  9.000000e+07
+     JP01 2024-12-31                  Retained earnings  7.000000e+07
+     JP01 2024-12-31  Cumulative translation adjustment -4.224000e+07
+     JP01 2024-12-31                       Total equity  1.177600e+08
+     JP01 2024-12-31       Total liabilities and equity  1.888000e+08
+     JP01 2025-12-31          Cash and cash equivalents  4.047550e+07
+     JP01 2025-12-31                  Trade receivables  3.770000e+07
+     JP01 2025-12-31                        Inventories  2.730000e+07
+     JP01 2025-12-31 Property plant and equipment - net  9.555000e+07
+     JP01 2025-12-31         Investment in subsidiaries  0.000000e+00
+     JP01 2025-12-31       Intercompany loan receivable  0.000000e+00
+     JP01 2025-12-31                       Total assets  2.010255e+08
+     JP01 2025-12-31                     Trade payables  3.022500e+07
+     JP01 2025-12-31               Income taxes payable  4.225000e+06
+     JP01 2025-12-31                     Long-term debt  4.550000e+07
+     JP01 2025-12-31          Intercompany loan payable -0.000000e+00
+     JP01 2025-12-31                  Total liabilities  7.995000e+07
+     JP01 2025-12-31                      Share capital  9.000000e+07
+     JP01 2025-12-31                  Retained earnings  7.136090e+07
+     JP01 2025-12-31  Cumulative translation adjustment -4.028540e+07
+     JP01 2025-12-31                       Total equity  1.210755e+08
+     JP01 2025-12-31       Total liabilities and equity  2.010255e+08
+
+Translated income statement (USD)
+entity_id                                   line_item   amount_usd
+     US01                     Revenue - third parties 1200000000.0
+     US01                      Revenue - intercompany  110000000.0
+     US01                          Cost of goods sold -780000000.0
+     US01 Selling general and administrative expenses -260000000.0
+     US01                        Depreciation expense  -60000000.0
+     US01              Interest income - intercompany    4000000.0
+     US01                 Interest expense - external  -30000000.0
+     US01              Dividend income - intercompany   38280000.0
+     US01                          Income tax expense  -38640000.0
+     US01                                  Net income  183640000.0
+     UK01                     Revenue - third parties  416000000.0
+     UK01                          Cost of goods sold -260000000.0
+     UK01 Selling general and administrative expenses  -91000000.0
+     UK01                        Depreciation expense  -19500000.0
+     UK01                          Income tax expense  -11375000.0
+     UK01                                  Net income   34125000.0
+     DE01                     Revenue - third parties  462000000.0
+     DE01                          Cost of goods sold -319000000.0
+     DE01 Selling general and administrative expenses  -82500000.0
+     DE01                        Depreciation expense  -24200000.0
+     DE01                 Interest expense - external   -3520000.0
+     DE01                          Income tax expense   -9834000.0
+     DE01                                  Net income   22946000.0
+     FR01                     Revenue - third parties  286000000.0
+     FR01                          Cost of goods sold -192500000.0
+     FR01 Selling general and administrative expenses  -52800000.0
+     FR01                        Depreciation expense  -13200000.0
+     FR01                          Income tax expense   -6875000.0
+     FR01                                  Net income   20625000.0
+     BR01                     Revenue - third parties  262144000.0
+     BR01                          Cost of goods sold -183500800.0
+     BR01 Selling general and administrative expenses  -49152000.0
+     BR01                        Depreciation expense   -9830400.0
+     BR01             Interest expense - intercompany   -4000000.0
+     BR01    Foreign exchange transaction gain (loss)   -1228800.0
+     BR01                          Income tax expense   -4906880.0
+     BR01                                  Net income    9525120.0
+     JP01                     Revenue - third parties  268000000.0
+     JP01                          Cost of goods sold -180900000.0
+     JP01 Selling general and administrative expenses  -56950000.0
+     JP01                        Depreciation expense  -12060000.0
+     JP01                 Interest expense - external    -603000.0
+     JP01                          Income tax expense   -5246100.0
+     JP01                                  Net income   12240900.0
+
+Validation checks (check, expected, actual, difference, PASS/FAIL)
+                                       check entity_id   expected      actual  difference status
+                  Trial balance sums to zero      BR01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      BR01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      DE01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      DE01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      FR01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      FR01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      JP01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      JP01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      UK01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      UK01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      US01        0.0         0.0         0.0   PASS
+                  Trial balance sums to zero      US01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      BR01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      BR01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      DE01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      DE01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      FR01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      FR01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      JP01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      JP01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      UK01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      UK01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      US01        0.0         0.0         0.0   PASS
+           Translated balance sheet balances      US01        0.0         0.0         0.0   PASS
+2024 CTA agrees to opening translated equity      US01        0.0         0.0         0.0   PASS
+2024 CTA agrees to opening translated equity      UK01 25000000.0 -25000000.0 -50000000.0   FAIL
+2024 CTA agrees to opening translated equity      DE01 22160000.0 -22160000.0 -44320000.0   FAIL
+2024 CTA agrees to opening translated equity      FR01 14480000.0 -14480000.0 -28960000.0   FAIL
+2024 CTA agrees to opening translated equity      BR01 41000000.0 -41000000.0 -82000000.0   FAIL
+2024 CTA agrees to opening translated equity      JP01 42240000.0 -42240000.0 -84480000.0   FAIL

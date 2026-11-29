@@ -2,7 +2,7 @@
   "model_folder": "openai_gpt_6_luna_medium",
   "vendor": "OpenAI",
   "model_name": "GPT-6 Luna",
-  "interface": null,
+  "interface": "ChatGPT Chat",
   "provider": "OpenAI",
   "model_id": null,
   "reasoning": "medium",

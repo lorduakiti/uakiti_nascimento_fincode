@@ -1,0 +1,13 @@
+section,line_item,amount_usd
+Operating,Net income,245902020.00
+Operating,Depreciation and amortization,138790400.00
+Operating,Changes in operating assets and liabilities,-43776250.00
+Operating,Net cash from operating activities,340916170.00
+Investing,Capital expenditures,-176995600.00
+Investing,Net cash used in investing activities,-176995600.00
+Financing,Dividends paid to shareholders,-80000000.00
+Financing,Net cash from financing activities,-124900000.00
+Reconciliation,Effect of exchange rate changes on cash and cash equivalents,13958267.30
+Reconciliation,Net change in cash and cash equivalents,52978837.30
+Reconciliation,Cash and cash equivalents at beginning of year,332720000.00
+Reconciliation,Cash and cash equivalents at end of year,385698837.30

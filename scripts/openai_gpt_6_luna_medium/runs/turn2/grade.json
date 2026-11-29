@@ -1,0 +1,292 @@
+{
+  "run": "scripts\\openai_gpt_6_luna_medium\\runs\\turn2",
+  "turn": 2,
+  "verdict": "FAIL_FINANCIAL",
+  "run_failure": null,
+  "categories": {
+    "CTA": 3,
+    "ELIMINATION": 19,
+    "IDENTITY_BREAK": 2
+  },
+  "files": [
+    {
+      "file": "entity_balance_sheet_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 204,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "entity_income_statement_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 72,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_income_statement",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "revenue"
+          ],
+          "expected": "2894144000",
+          "actual": "2785224000.00",
+          "difference": "-108920000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "cost of goods sold"
+          ],
+          "expected": "-1805900800",
+          "actual": "-1695900800.00",
+          "difference": "110000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "net income"
+          ],
+          "expected": "244822020",
+          "actual": "245902020.00",
+          "difference": "1080000.00",
+          "category": "ELIMINATION"
+        }
+      ],
+      "compared": 8,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_balance_sheet",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "2024-12-31",
+            "total assets"
+          ],
+          "expected": "2089470000",
+          "actual": "1543470000.00",
+          "difference": "-546000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2024-12-31",
+            "share capital"
+          ],
+          "expected": "400000000",
+          "actual": "-96000000.00",
+          "difference": "-496000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2024-12-31",
+            "total equity"
+          ],
+          "expected": "1068120000",
+          "actual": "572120000.00",
+          "difference": "-496000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2024-12-31",
+            "total liabilities and equity"
+          ],
+          "expected": "2089470000",
+          "actual": "1593470000.00",
+          "difference": "-496000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2025-12-31",
+            "total assets"
+          ],
+          "expected": "2293110087.3046875",
+          "actual": "1736910087.30",
+          "difference": "-556200000.0046875",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2025-12-31",
+            "share capital"
+          ],
+          "expected": "400000000",
+          "actual": "-106200000.00",
+          "difference": "-506200000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2025-12-31",
+            "total equity"
+          ],
+          "expected": "1289922587.3046875",
+          "actual": "783722587.30",
+          "difference": "-506200000.0046875",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "2025-12-31",
+            "total liabilities and equity"
+          ],
+          "expected": "2293110087.3046875",
+          "actual": "1786910087.30",
+          "difference": "-506200000.0046875",
+          "category": "ELIMINATION"
+        }
+      ],
+      "compared": 28,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "equity_rollforward",
+      "status": "FAIL",
+      "findings": [
+        {
+          "key": [
+            "share capital",
+            "opening balance"
+          ],
+          "expected": "400000000",
+          "actual": "-96000000.00",
+          "difference": "-496000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "share capital",
+            "other comprehensive income"
+          ],
+          "expected": "0",
+          "actual": "-10200000.00",
+          "difference": "-10200000.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "share capital",
+            "closing balance"
+          ],
+          "expected": "400000000",
+          "actual": "-106200000.00",
+          "difference": "-506200000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "retained earnings",
+            "net income"
+          ],
+          "expected": "244822020",
+          "actual": "245902020.00",
+          "difference": "1080000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "retained earnings",
+            "dividends declared"
+          ],
+          "expected": "-80000000",
+          "actual": "-118280000.00",
+          "difference": "-38280000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "retained earnings",
+            "other comprehensive income"
+          ],
+          "expected": "0",
+          "actual": "37200000.00",
+          "difference": "37200000.00",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "total equity",
+            "opening balance"
+          ],
+          "expected": "1068120000",
+          "actual": "572120000.00",
+          "difference": "-496000000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "total equity",
+            "net income"
+          ],
+          "expected": "244822020",
+          "actual": "245902020.00",
+          "difference": "1080000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "total equity",
+            "dividends declared"
+          ],
+          "expected": "-80000000",
+          "actual": "-118280000.00",
+          "difference": "-38280000.00",
+          "category": "ELIMINATION"
+        },
+        {
+          "key": [
+            "total equity",
+            "other comprehensive income"
+          ],
+          "expected": "56980567.3046875",
+          "actual": "83980567.30",
+          "difference": "26999999.9953125",
+          "category": "CTA"
+        },
+        {
+          "key": [
+            "total equity",
+            "closing balance"
+          ],
+          "expected": "1289922587.3046875",
+          "actual": "783722587.30",
+          "difference": "-506200000.0046875",
+          "category": "ELIMINATION"
+        }
+      ],
+      "compared": 20,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    }
+  ],
+  "identities": [
+    {
+      "file": "consolidated_balance_sheet",
+      "identity": "2024-12-31: total assets = total liabilities and equity",
+      "left": "1543470000.00",
+      "right": "1593470000.00",
+      "difference": "-50000000.00",
+      "category": "IDENTITY_BREAK"
+    },
+    {
+      "file": "consolidated_balance_sheet",
+      "identity": "2025-12-31: total assets = total liabilities and equity",
+      "left": "1736910087.30",
+      "right": "1786910087.30",
+      "difference": "-50000000.00",
+      "category": "IDENTITY_BREAK"
+    }
+  ],
+  "tolerance_usd": "0.01"
+}
