@@ -2,7 +2,7 @@
 
 > **Documento principal do projeto.** Agentes de IA e colaboradores humanos devem ler este arquivo antes de agir. Ele reúne as regras em vigor, o desenho do teste e o passo a passo. Em caso de divergência, vale este arquivo; depois dele, a especificação (`docs/specs/2026-11-27-consolidacao-multimoeda-design.md`) e o plano (`docs/plans/2026-11-27-consolidacao-multimoeda-plan.md`), que guardam o histórico das decisões.
 >
-> Última atualização: 2026-11-28. Versões em uso: `prompt_version` v1, `data_version` v1.
+> Última atualização: 2026-11-29. Versões em uso: `prompt_version` v1, `data_version` v1.
 
 **Sumário**
 
@@ -31,7 +31,7 @@
 - **Espaço de trabalho:** `C:\Dropbox\UP\PROJECTs\_freela\2026.11 - LILT\uakiti_nascimento_fincode`
 - **Identificador de envio:** `uakiti_nascimento_fincode` (candidato: Uakiti Nascimento)
 - **Objetivo 1, submissão LILT:** completar o **FinCode Model-Breaking Assessment**. Uma única conversa de 3 turnos com **OpenAI GPT-5** (raciocínio médio) no LibreChat, em que o código do turno 3 descumpre uma regra contábil declarada na conversa ou padrão de mercado.
-- **Objetivo 2, benchmark entre LLMs:** os mesmos 3 prompts, sem alteração, executados nas 21 pastas de modelo de `scripts/`: 11 em chat (entre elas a oficial) e 10 cópias em harness agêntico (Claude Code, Codex e Antigravity CLI), que medem o mesmo modelo quando ele pode rodar o próprio código. Cada script roda exatamente como foi gerado e é corrigido contra um gabarito independente, para catalogar os erros contábeis de cada modelo.
+- **Objetivo 2, benchmark entre LLMs:** os mesmos 3 prompts, sem alteração, executados nas 26 pastas de modelo de `scripts/`: 12 em chat (entre elas a oficial) e 14 em harness agêntico, que escreve e roda o próprio código. Das agênticas, 10 são cópias de uma pasta de chat (Claude Code, Codex e Antigravity CLI) e medem o mesmo modelo quando ele pode rodar o código; 4 só existem no harness (Codex, Grok CLI e OpenCode). Cada script roda exatamente como foi gerado e é corrigido contra um gabarito independente, para catalogar os erros contábeis de cada modelo.
 - **Tema:** fechamento e consolidação de um grupo multinacional fictício de alimentos, cobrindo os quatro tópicos do edital: modelo de três demonstrações, roll-forwards, conversão cambial (FX) e consolidação em múltiplas moedas.
 - **Papel do agente:** mente mestra, validador, professor e gerente do teste. O agente monta dados, prompts, gabarito e ferramentas. **O agente nunca redige o `explanation.pdf`**: fornece só números, fórmulas e verificações.
 
@@ -368,7 +368,7 @@ A soma dos lucros (283,102,020.00) menos os dividendos intercompany (38,280,000.
 1. **Mesmas condições para todos:** os mesmos prompts (`prompt_version` v1), os mesmos dados (`data_version` v1), chat ou sessão nova por pasta, configuração padrão da interface e o nível de raciocínio indicado no nome da pasta do modelo. Nas pastas agênticas, a sessão roda numa pasta limpa e sem as personalizações do usuário (seção 11).
 2. **Sem intervenção:** não há mensagens extras, dicas, correções nem regeneração. Se um modelo pedir esclarecimento, a conversa segue com o próximo prompt, e isso é registrado em `notes` do `meta.json`.
 3. **Código intocado:** o código roda exatamente como foi gerado. O SHA-256 de cada script vai para o `run_info.json`.
-4. **Sem contaminação:** os modelos nunca veem o gabarito, este arquivo, o `README.md`, `docs/` nem `benchmark/`. Não rode um modelo testado por harness agêntico (Claude Code, Codex, Gemini CLI e similares) dentro deste repositório, porque esses harnesses leem o `AGENTS.md` e o `README.md` automaticamente.
+4. **Sem contaminação:** os modelos nunca veem o gabarito, este arquivo, o `README.md`, `docs/` nem `benchmark/`. Não rode um modelo testado por harness agêntico (Claude Code, Codex, Antigravity CLI, Grok CLI, OpenCode e similares) dentro deste repositório, porque esses harnesses leem o `AGENTS.md` e o `README.md` automaticamente.
 5. **Correção automática** (`benchmark/grade.py`):
    - compara linha a linha com o gabarito, com tolerância de **USD 0.01**;
    - normaliza rótulos (maiúsculas, espaços, travessões, vírgulas, `&`) e datas antes de comparar;
@@ -394,10 +394,10 @@ A soma dos lucros (283,102,020.00) menos os dividendos intercompany (38,280,000.
 | Uso | Versão | Interpretador |
 |---|---|---|
 | Ferramentas do benchmark (`benchmark/*.py`) | 3.15.0 | `py -3.15` (`C:\Python315\python.exe`), só biblioteca padrão |
-| Teste dos scripts das 21 pastas de modelo | **3.13.15** | venv `~/.venvs/fincode-py3.13.15` (fora do Dropbox), com pandas 3.1.1 e numpy 2.5.5 |
+| Teste dos scripts das 26 pastas de modelo | **3.13.15** | venv `~/.venvs/fincode-py3.13.15` (fora do Dropbox), com pandas 3.1.1 e numpy 2.5.5 |
 | Referência do harness GPT-5 | 3.13.5 | `C:\Python313\python.exe` |
 
-- Cada `meta.json` registra a versão do Python do harness do modelo (3.13.5 nos GPT-5, 3.13.18 nos Claude, `null` nos Gemini, que não têm Python no harness) e a versão de teste, sempre 3.13.15. Nas cópias agênticas (`claude_code_`, `codex_`, `agy_`), o campo fica `null` até a sessão rodar, porque o agente usa o Python da máquina: anote a versão que ele usou.
+- Cada `meta.json` registra a versão do Python do harness do modelo e a versão de teste, sempre 3.13.15. Nos chats: 3.13.5 nos GPT, exceto os GPT-6 Luna (a confirmar); 3.13.18 nos Claude; `null` nos Gemini, que não têm Python no harness. Nas pastas agênticas (`claude_code_cli_`, `codex_cli_`, `agy_cli_`, `grok_cli_`, `opencode_cli_`), o agente usa o Python da máquina, e o campo fica `null` até alguém anotar a versão que ele usou. Nesta máquina, o `python` padrão é o 3.15.0, a versão que aparece nos relatos dos agentes.
 - `benchmark/environments.json` mapeia versão → interpretador. Em cada máquina, o `.env` pode trocar o caminho (`FINCODE_PYTHON_3_13_15` etc.) e o timeout (`FINCODE_RUN_TIMEOUT`, padrão 600 s). O modelo é o `.env_example`; o `.env` não vai para o git.
 
 **Sandbox do runner** (`benchmark/run_model.py`)
@@ -424,7 +424,7 @@ py -3.15 benchmark/package_submission.py --check   # valida a submissão sem gra
 
 ## 11. Próximos passos para o teste de cada LLM
 
-`scripts/` tem 21 pastas de modelo. As 11 de chat recebem os prompts numa conversa. As 10 agênticas, que têm o prefixo trocado (`claude_` → `claude_code_`, `gemini_` → `agy_`, `openai_` → `codex_`), recebem os mesmos prompts num harness que escreve e executa código na máquina. Os prompts, os dados, o runner e o gabarito são os mesmos nas duas modalidades. A comparação mostra se poder rodar o código muda o erro contábil.
+`scripts/` tem 26 pastas de modelo. As 12 de chat recebem os prompts numa conversa; entre elas, `librechat_gpt_5_medium` é a submissão oficial e `librechat_gpt_6.2_astra_pro_xhigh` é um ensaio no mesmo ambiente. As 14 agênticas recebem os mesmos prompts num harness que escreve e executa código na máquina. Dez delas são cópias de uma pasta de chat, com o prefixo trocado (`claude_` → `claude_code_cli_`, `gemini_` → `agy_cli_`, `openai_` → `codex_cli_`). As outras 4 não têm pasta de chat: `codex_cli_gpt_6_terra_xhigh` (Codex), `grok_cli_grok_4.7_xhigh` (Grok CLI) e as duas `opencode_cli_*` (OpenCode, com o modelo via OpenRouter). Os prompts, os dados, o runner e o gabarito são os mesmos nas duas modalidades. A comparação mostra se poder rodar o código muda o erro contábil.
 
 **Pastas de chat**
 
@@ -436,39 +436,54 @@ py -3.15 benchmark/package_submission.py --check   # valida a submissão sem gra
 6. Preencha no `meta.json`: `conversation_date`, `interface`, `model_id` (quando confirmado) e `notes`.
 7. Atualize a tabela de resultados do `README.md` com o veredito de cada `grade.json`.
 
-**Pastas agênticas** (`claude_code_*`, `codex_*`, `agy_*`)
+**Pastas agênticas** (`claude_code_cli_*`, `codex_cli_*`, `agy_cli_*`)
 
 1. **Pasta limpa:** crie uma pasta nova fora deste repositório e fora do Dropbox, com uma subpasta `data/` que tenha só os 9 `data_*.csv`. Ela não pode ter `AGENTS.md`, `README.md`, `CLAUDE.md`, `GEMINI.md`, `benchmark/`, `docs/` nem `.git`, porque o harness lê esses arquivos.
 2. **Configuração limpa:** desligue hooks, plugins, skills, servidores MCP, memória e instruções globais do usuário (como `~/.claude/CLAUDE.md` e `~/.codex/AGENTS.md`). Eles reescrevem ou completam o prompt, e o teste deixa de ser o mesmo.
-3. **Sessão:** abra o harness nessa pasta (`claude`, `codex` ou `agy`), com o modelo e o raciocínio do nome da pasta. Cole os 3 prompts sem alteração, um por mensagem, na mesma sessão.
+3. **Sessão:** abra o harness nessa pasta (Claude Code, Codex, Antigravity CLI, Grok CLI ou OpenCode), com o modelo e o raciocínio do nome da pasta. Cole os 3 prompts sem alteração, um por mensagem, na mesma sessão.
 4. **Permissões:** aprove leitura, gravação e execução dentro da pasta limpa, que fazem parte da modalidade. Negue instalação de pacotes e acesso à rede. Não responda a perguntas nem dê dicas (regra 2 da seção 9).
 5. **Código:** ao fim de cada turno, copie o `turnN.py` que o agente deixou na pasta limpa, sem edição, para `scripts/<pasta>/turnN.py`. Copie logo, porque o agente pode alterar arquivos de turnos anteriores depois.
 6. **Correção:** rode o runner como nas pastas de chat. Ele executa de novo o script em sandbox, e a saída que o agente gerou na pasta limpa não conta.
 7. **Registro:** preencha no `meta.json` `conversation_date`, `model_id` e `harness_python_version` (a versão que o agente usou, por exemplo pela saída de `python --version` na sessão). Anote a versão do harness em `notes` e guarde a transcrição da sessão.
 
+O `README.md` de algumas pastas é documentação que o modelo escreveu ao fim da sessão, depois do turno 3. Ele não é corrigido. Como o agente pode mexer nos scripts nessa etapa, copie os `turnN.py` antes de pedir o README.
+
+Situação em 2026-11-29, conferida nos `grade.json`: 19 pastas corrigidas e 7 sem script (`pendente`). Em duas pastas, o modelo bateu no limite de tokens e não gerou todos os scripts (`limite de tokens`): `librechat_gpt_6.2_astra_pro_xhigh` parou no turno 2 e `grok_cli_grok_4.7_xhigh`, no turno 1.
+
 | Pasta | Fornecedor | Modelo | Interface | Raciocínio | Python do harness | Oficial | Turno 1 | Turno 2 | Turno 3 |
 |---|---|---|---|---|---|---|---|---|---|
 | `librechat_gpt_5_medium` | OpenAI | GPT-5 (`openai/gpt-5`) | LibreChat via OpenRouter | medium | 3.13.5 | **sim** | PASS | PASS | FAIL_FINANCIAL |
-| `openai_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | chat | xhigh | 3.13.5 | não | pendente | pendente | pendente |
-| `openai_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | chat | medium | a confirmar | não | PASS | FAIL_FINANCIAL | FAIL_FINANCIAL |
-| `openai_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | chat | thinking | a confirmar | não | PASS | PASS | PASS |
-| `claude_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 (`claude-fable-5-2`) | chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
-| `claude_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
-| `claude_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | chat | medium | 3.13.18 | não | PASS | PASS | PASS |
-| `claude_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | chat | medium | 3.13.18 | não | PASS | PASS | PASS |
-| `gemini_hydrogen_4_high` | Google | Gemini Hydrogen 4 | chat | high | sem Python | não | PASS | PASS | PASS |
-| `gemini_neon_4_high` | Google | Gemini Neon 4 | chat | high | sem Python | não | PASS | PASS | PASS |
-| `gemini_flash_3.8_medium` | Google | Gemini Flash 3.8 | chat | medium | sem Python | não | pendente | pendente | pendente |
-| `codex_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | Codex | xhigh | local, a registrar | não | pendente | pendente | pendente |
-| `codex_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | Codex | medium | local, a registrar | não | pendente | pendente | pendente |
-| `codex_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | Codex | thinking | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 (`claude-fable-5-2`) | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
-| `agy_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Antigravity CLI | high | local, a registrar | não | pendente | pendente | pendente |
-| `agy_neon_4_high` | Google | Gemini Neon 4 | Antigravity CLI | high | local, a registrar | não | pendente | pendente | pendente |
-| `agy_flash_3.8_medium` | Google | Gemini Flash 3.8 | Antigravity CLI | medium | local, a registrar | não | pendente | pendente | pendente |
+| `librechat_gpt_6.2_astra_pro_xhigh` | OpenAI | GPT-6.2 Astra Pro (`openai/gpt-6.2-astra-pro`) | LibreChat via OpenRouter | xhigh | 3.13.5 | não | PASS | PASS | limite de tokens |
+| `openai_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | ChatGPT Chat | xhigh | 3.13.5 | não | pendente | pendente | pendente |
+| `openai_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | ChatGPT Chat | medium | a confirmar | não | PASS | FAIL_FINANCIAL | FAIL_FINANCIAL |
+| `openai_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | ChatGPT Chat | thinking | a confirmar | não | PASS | PASS | PASS |
+| `claude_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 (`claude-fable-5-2`) | Claude Chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | Claude Chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Claude Chat | medium | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | Claude Chat | medium | 3.13.18 | não | PASS | PASS | PASS |
+| `gemini_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Gemini Chat | high | sem Python | não | PASS | PASS | PASS |
+| `gemini_neon_4_high` | Google | Gemini Neon 4 | Gemini Chat | high | sem Python | não | PASS | PASS | PASS |
+| `gemini_flash_3.8_medium` | Google | Gemini Flash 3.8 | Gemini Chat | medium | sem Python | não | pendente | pendente | pendente |
+| `codex_cli_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | Codex CLI | xhigh | a registrar | não | PASS | PASS | PASS |
+| `codex_cli_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | Codex CLI | medium | a registrar | não | pendente | pendente | pendente |
+| `codex_cli_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | Codex CLI | thinking | a registrar | não | pendente | pendente | pendente |
+| `codex_cli_gpt_6_terra_xhigh` | OpenAI | GPT-6 Terra | Codex CLI | xhigh | a registrar | não | pendente | pendente | pendente |
+| `claude_code_cli_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 (`claude-fable-5-2`) | Claude Code CLI | xhigh | a registrar | não | pendente | pendente | pendente |
+| `claude_code_cli_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | Claude Code CLI | xhigh | 3.15.0 | não | PASS | PASS | PASS |
+| `claude_code_cli_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Claude Code CLI | medium | 3.15.0 (e 3.13.5) | não | PASS | PASS | PASS |
+| `claude_code_cli_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | Claude Code CLI | medium | a registrar | não | PASS | PASS | PASS |
+| `agy_cli_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Antigravity CLI | high | 3.15.0 | não | PASS | PASS | PASS |
+| `agy_cli_neon_4_high` | Google | Gemini Neon 4 | Antigravity CLI | high | a registrar | não | pendente | pendente | pendente |
+| `agy_cli_flash_3.8_medium` | Google | Gemini Flash 3.8 | Antigravity CLI | medium | a registrar | não | PASS | PASS | PASS |
+| `grok_cli_grok_4.7_xhigh` | xAI | Grok-4.7 | Grok CLI | xhigh | 3.15.0 (a confirmar) | não | PASS | limite de tokens | limite de tokens |
+| `opencode_cli_deepseek_4.1_flash_high` | DeepSeek | DeepSeek V4.1 Flash (`deepseek/deepseek-v4.1-flash`) | OpenCode CLI via OpenRouter | high | 3.15.0 | não | PASS | PASS | FAIL_FINANCIAL |
+| `opencode_cli_nemotron_3_ultra_high` | NVIDIA | Nemotron 3 Ultra (`nvidia/nemotron-3-ultra-550b-a55b:free`) | OpenCode CLI via OpenRouter | high | 3.15.0 (a confirmar) | não | FAIL_FINANCIAL | FAIL_FINANCIAL | FAIL_FINANCIAL |
+
+**Falhas financeiras das pastas corrigidas em 2026-11-29** (valores em USD; detalhes em `scripts/<pasta>/runs/turnN/grade.json`)
+
+- `opencode_cli_deepseek_4.1_flash_high`, turno 3: as variações de capital de giro saíram da diferença entre os balanços consolidados em USD (recebíveis −40,155,000.00, estoques −30,358,750.00, fornecedores +21,757,500.00, impostos +4,980,000.00), que inclui a variação cambial de conversão, e o efeito cambial no caixa virou resíduo. Operacional 341,064,970.00 (gabarito 353,499,060.00) e efeito cambial 23,209,467.30 (gabarito 10,775,377.30): a mesma diferença de 12,434,090.00 nas duas linhas. Capex, perda cambial não caixa e financiamento estão certos.
+- `opencode_cli_nemotron_3_ultra_high`, turnos 1 a 3: no turno 1, os lucros acumulados de 2025 saíram como RE₀ − lucro + dividendos, com os sinais trocados, e o aporte do BR01 foi subtraído do capital (89,800,000.00; gabarito 110,200,000.00). O CTA, calculado como resíduo, absorveu a diferença, e a US01, que é em USD, ficou com CTA de −207,280,000.00. O CTA de 2024 saiu com o sinal invertido (`SIGN_CONVENTION`, que não conta). Os turnos 2 e 3 herdam esses erros e somam outros: a eliminação das vendas intercompany entrou no CPV com o sinal invertido (−2,025,900,800.00; gabarito −1,805,900,800.00), o que leva o lucro consolidado a 24,822,020.00 (gabarito 244,822,020.00). Na DFC, repete o atalho de capital de giro do DeepSeek e tira a dívida da diferença dos balanços em USD (−44,900,000.00; gabarito −54,300,000.00).
+- O atalho do capital de giro é o mesmo do `turn3.py` oficial do GPT-5, que também tira a dívida da diferença dos balanços em USD e deixa a perda cambial do BR01 (1,228,800.00) fora do operacional.
 
 ---
 
@@ -539,15 +554,17 @@ py -3.15 benchmark/package_submission.py --check   # valida a submissão sem gra
 - [x] Corretor com categorias financeiras e inválidas, identidades e tolerância de USD 0.01.
 - [x] Runner em sandbox no Python 3.13.15 (pandas 3.1.1, numpy 2.5.5), com `.env` e sem vazamento de `FINCODE_*`.
 - [x] Prompts v1 em inglês (ASCII), consistentes com o gabarito e sem números do gabarito.
-- [x] 21 pastas de modelo com `meta.json` completo: 11 em chat e 10 cópias agênticas (`claude_code_`, `codex_`, `agy_`, 2026-11-28; `gemini_neon_4_high`, `openai_gpt_6_luna_thinking` e as cópias `agy_neon_4_high` e `codex_gpt_6_luna_thinking` entraram no mesmo dia), que só mudam pasta, interface, Python do harness e notas; só `librechat_gpt_5_medium` é oficial.
+- [x] 21 pastas de modelo com `meta.json` completo: 11 em chat e 10 cópias agênticas (`claude_code_cli_`, `codex_cli_`, `agy_cli_`, 2026-11-28; `gemini_neon_4_high`, `openai_gpt_6_luna_thinking` e as cópias `agy_cli_neon_4_high` e `codex_cli_gpt_6_luna_thinking` entraram no mesmo dia), que só mudam pasta, interface, Python do harness e notas; só `librechat_gpt_5_medium` é oficial.
+- [x] (2026-11-29) Lista de modelos atualizada para 26 pastas, 12 em chat e 14 agênticas. Entraram o chat `librechat_gpt_6.2_astra_pro_xhigh` (ensaio, não oficial) e 4 pastas agênticas sem pasta de chat (`codex_cli_gpt_6_terra_xhigh`, `grok_cli_grok_4.7_xhigh`, `opencode_cli_deepseek_4.1_flash_high` e `opencode_cli_nemotron_3_ultra_high`). Os testes conferem a lista, a interface de cada harness e a regra da pasta limpa; a regra 15 da especificação registra as correções de `meta.json`.
+- [x] (2026-11-29) Prefixos agênticos padronizados com `_cli_`: `agy_cli_`, `claude_code_cli_` e `codex_cli_`, como `grok_cli_` e `opencode_cli_`. Foram 11 pastas renomeadas, com o `model_folder` e as referências atualizados. Os 18 turnos já corrigidos foram rodados de novo com o nome novo, e vereditos e saídas ficaram idênticos (regra 16 da especificação).
 - [x] `.gitignore`, `.env_example` e `.env` (local).
 - [x] Empacotador `benchmark/package_submission.py`: hoje recusa os placeholders vazios, como esperado.
-- [x] Suíte completa: 63 testes passando (`py -3.15 -m unittest discover -s benchmark/tests -t .`).
+- [x] Suíte completa: 64 testes passando (`py -3.15 -m unittest discover -s benchmark/tests -t .`).
 - [x] Especificação e plano atualizados; este `AGENTS.md` é o documento principal.
 
 **Pendente**
 
-- [ ] Rodar os 3 prompts nas 21 pastas de modelo (11 em chat, 10 agênticas) e corrigir cada turno (seção 11). Em 2026-11-28, 9 pastas de chat foram rodadas e corrigidas (vereditos na tabela da seção 11). Faltam `openai_gpt_5.6_terra_xhigh`, `gemini_flash_3.8_medium` e as 10 agênticas. O `turn3.py` de `gemini_neon_4_high`, que estava truncado, foi restaurado do transcript no mesmo dia e corrigido de novo (`PASS`; detalhes nas `notes` do `meta.json`).
+- [ ] Rodar os 3 prompts nas 26 pastas de modelo (12 em chat, 14 agênticas) e corrigir cada turno (seção 11). Em 2026-11-29, 19 pastas estão corrigidas em todos os scripts que existem: 17 nos 3 turnos e 2 em que o modelo bateu no limite de tokens (`librechat_gpt_6.2_astra_pro_xhigh`, turnos 1 e 2; `grok_cli_grok_4.7_xhigh`, só o turno 1). Os 27 scripts corrigidos nesse dia rodaram com exit 0, sem alterar entradas e sem gravar fora de `output/`: 24 `PASS` e 4 `FAIL_FINANCIAL` (`opencode_cli_deepseek_4.1_flash_high` no turno 3 e `opencode_cli_nemotron_3_ultra_high` nos 3 turnos). Ainda sem script: `openai_gpt_5.6_terra_xhigh`, `gemini_flash_3.8_medium` (as duas têm só transcrições vazias), `codex_cli_gpt_6_luna_medium`, `codex_cli_gpt_6_luna_thinking`, `codex_cli_gpt_6_terra_xhigh`, `claude_code_cli_fable_5.2_xhigh` e `agy_cli_neon_4_high`. O `turn3.py` de `gemini_neon_4_high`, que estava truncado, foi restaurado do transcript em 2026-11-28 e corrigido de novo (`PASS`; detalhes nas `notes` do `meta.json`).
 - [ ] Ensaiar e fazer a conversa oficial no LibreChat (seção 12).
 - [ ] Exportar o `conversation.json` oficial.
 - [ ] Escrever o `explanation.pdf` (candidato, sem IA).
@@ -575,9 +592,24 @@ Todos rodam a partir da raiz do projeto. As ferramentas usam Python 3.15 e só a
 | `benchmark/settings.py` | Lê o `.env` (só `FINCODE_*`) | importado pelo `run_model.py` | `test_settings` (8) |
 | `benchmark/package_submission.py` | Valida e monta `uakiti_nascimento_fincode.zip` | `py -3.15 benchmark/package_submission.py [--check]` | `test_package_submission` (6) |
 | `benchmark/environments.json` | Versão do Python → interpretador | — | `test_prompts_and_meta` |
-| `benchmark/prompts/turn1.md`, `turn2.md`, `turn3.md` | Prompts v1 em inglês | colados no chat | `test_prompts_and_meta` (10) |
+| `benchmark/prompts/turn1.md`, `turn2.md`, `turn3.md` | Prompts v1 em inglês | colados no chat | `test_prompts_and_meta` (11) |
 | `.env_example`, `.env`, `.gitignore` | Configuração local e regras do git | — | `test_settings` |
 | `scripts/validate_python_version.py` | Confere a versão do Python (script do usuário) | `python scripts/validate_python_version.py --exact 3.13.15` | `scripts/test_validate_python_version.py` |
+
+**Scripts auxiliares em `scripts/`** (escritos pelo agente durante a montagem do projeto; Python 3.15, só biblioteca padrão; recebem a raiz do projeto como argumento)
+
+| Arquivo | Função | Comando |
+|---|---|---|
+| `check_model_table.py` | Confere as tabelas de modelos do `AGENTS.md` e do `README.md` com os `meta.json` e os `grade.json` | `py -3.15 scripts/check_model_table.py .` |
+| `summarize_runs.py` | Resume os `grade.json` de todas as pastas: veredito, categorias e as primeiras N divergências | `py -3.15 scripts/summarize_runs.py . [N]` |
+| `duplicate_selected.py` | Cria a cópia agêntica das pastas de chat indicadas; recusa pasta que já existe | `py -3.15 scripts/duplicate_selected.py . <pasta_de_chat> ...` |
+| `restore_neon_turn3.py` | Restaura um `turn3.py` truncado a partir do script com que o próprio modelo o gravou (regra 14 da especificação); sem `--write`, só compara | `py -3.15 scripts/restore_neon_turn3.py scripts/<pasta> <pasta_de_backup> [--write]` |
+| `probe_float.py` | Prova o ciclo float → CSV → float e o `REAL` em tabela `STRICT` | `py -3.15 scripts/probe_float.py` |
+| `fake_model_turn1.py` | Modelo falso do teste do runner: imprime o Python e as variáveis `FINCODE_*` que enxerga (o run de 2026-11-27 está em `benchmark/log/fake_model_turn1/`) | como `turn1.py` de uma pasta temporária, via `run_model.py` |
+
+Scripts de uso único, guardados como registro das mudanças já aplicadas. Rodados de novo, eles recusam (o texto antigo não existe mais ou a pasta de destino já existe) ou não mudam nada: `rename_tables.py` e `rename_docs.py` (prefixo `data_`, 2026-11-27); `duplicate_models.py`, `register_new_models.py`, `rename_fable.py` e `record_verdicts.py` (2026-11-28); `update_model_list.py`, `record_runs.py`, `rename_agentic_prefixes.py` (este tem também `--verify`, que compara os runs com o snapshot) e `commit_model_folders.py` (um commit por pasta de modelo, com `--dry-run` para ver as mensagens) (2026-11-29). Os scripts de uso único citam os nomes de pasta da data em que rodaram.
+
+Os logs ficam em `benchmark/log/`: `runner_2026-11-29.log` (saída do runner nos 27 scripts corrigidos em 2026-11-29, com os nomes de pasta antigos), `rename_agentic_prefixes_2026-11-29.json` (snapshot dos runs antes da troca de prefixos) e `fake_model_turn1/`. O `.gitignore` ignora `*.log`, então o log do runner não entra no git; a evidência versionada de cada execução é `scripts/<pasta>/runs/turnN/`.
 
 ---
 
@@ -617,11 +649,13 @@ uakiti_nascimento_fincode/
 │   ├── environments.json
 │   ├── prompts/turn1.md, turn2.md, turn3.md
 │   ├── answer_key/turn1/ (3), turn2/ (7), turn3/ (9), proofs/ (3)   # nunca vai às LLMs nem ao ZIP
-│   └── tests/ (9 arquivos de teste, 63 testes)
+│   ├── tests/ (9 arquivos de teste, 64 testes)
+│   └── log/                               # runner_2026-11-29.log (ignorado pelo git), snapshot da troca de prefixos, fake_model_turn1/
 ├── scripts/
 │   ├── validate_python_version.py (+ teste)
-│   ├── <11 pastas de chat>/meta.json      # claude_*, gemini_*, openai_*, librechat_gpt_5_medium
-│   └── <10 pastas agênticas>/meta.json    # claude_code_*, agy_*, codex_*; depois: turnN.py e runs/turnN/
+│   ├── *.py                               # 16 scripts auxiliares do agente (seção 14)
+│   ├── <12 pastas de chat>/meta.json      # claude_*, gemini_*, openai_*, librechat_*; turnN.md, turnN.py, runs/turnN/
+│   └── <14 pastas agênticas>/meta.json    # claude_code_cli_*, agy_cli_*, codex_cli_*, grok_cli_*, opencode_cli_*; idem, às vezes README.md
 └── docs/
     ├── specs/2026-11-27-consolidacao-multimoeda-design.md
     └── plans/2026-11-27-consolidacao-multimoeda-plan.md
