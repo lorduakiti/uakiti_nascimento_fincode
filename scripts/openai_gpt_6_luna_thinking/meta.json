@@ -1,0 +1,20 @@
+{
+  "model_folder": "openai_gpt_6_luna_thinking",
+  "vendor": "OpenAI",
+  "model_name": "GPT-6 Luna",
+  "interface": "ChatGPT Chat",
+  "provider": "OpenAI",
+  "model_id": null,
+  "reasoning": "thinking",
+  "harness_python_version": null,
+  "test_python_version": "3.13.15",
+  "libraries": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "conversation_date": null,
+  "prompt_version": "v1",
+  "data_version": "v1",
+  "official_submission": false,
+  "notes": "Harness Python version to confirm. Fill in interface and model_id when the conversation runs."
+}

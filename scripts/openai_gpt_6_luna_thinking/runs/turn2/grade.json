@@ -1,0 +1,51 @@
+{
+  "run": "scripts\\openai_gpt_6_luna_thinking\\runs\\turn2",
+  "turn": 2,
+  "verdict": "PASS",
+  "run_failure": null,
+  "categories": {},
+  "files": [
+    {
+      "file": "entity_balance_sheet_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 204,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "entity_income_statement_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 72,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_income_statement",
+      "status": "PASS",
+      "findings": [],
+      "compared": 8,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "consolidated_balance_sheet",
+      "status": "PASS",
+      "findings": [],
+      "compared": 28,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "equity_rollforward",
+      "status": "PASS",
+      "findings": [],
+      "compared": 20,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    }
+  ],
+  "identities": [],
+  "tolerance_usd": "0.01"
+}

@@ -1,0 +1,112 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (2024-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),US01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),US01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),UK01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),UK01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),DE01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),DE01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),FR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),FR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),BR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),BR01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),JP01,0.00,0.00,0.00,PASS
+2024-12-31 CTA agrees to opening translated equity,US01,-0.00,0.00,0.00,PASS
+2024-12-31 CTA agrees to opening translated equity,UK01,-25000000.00,-25000000.00,0.00,PASS
+2024-12-31 CTA agrees to opening translated equity,DE01,-22160000.00,-22160000.00,0.00,PASS
+2024-12-31 CTA agrees to opening translated equity,FR01,-14480000.00,-14480000.00,0.00,PASS
+2024-12-31 CTA agrees to opening translated equity,BR01,-41000000.00,-41000000.00,0.00,PASS
+2024-12-31 CTA agrees to opening translated equity,JP01,-42240000.00,-42240000.00,0.00,PASS
+Elimination entry nets to zero: Intercompany loan: US01 to BR01 (USD) (2024-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Investment in subsidiaries (2024-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Intercompany loan: US01 to BR01 (USD) (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Investment in subsidiaries (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Intercompany sale of goods: IC-2025-001 (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Intercompany sale of goods: IC-2025-002 (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Intercompany interest: IC-2025-003 (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Intercompany dividend: EV-2025-001 (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination entry nets to zero: Intercompany dividend: EV-2025-003 (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Consolidated balance sheet balances (2024-12-31),GROUP,0.00,0.00,0.00,PASS
+Consolidated balance sheet balances (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Equity roll-forward closing balance agrees to balance sheet (Share capital),GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing balance agrees to balance sheet (Retained earnings),GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing balance agrees to balance sheet (Accumulated other comprehensive income),GROUP,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing balance agrees to balance sheet (Total equity),GROUP,1289922587.30,1289922587.30,0.00,PASS
+Equity roll-forward movements reconcile (Share capital),GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward movements reconcile (Retained earnings),GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward movements reconcile (Accumulated other comprehensive income),GROUP,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward movements reconcile (Total equity),GROUP,1289922587.30,1289922587.30,0.00,PASS
+Intercompany loan schedule agrees to receivable (2024-12-31),US01,50000000.00,50000000.00,0.00,PASS
+Intercompany loan schedule agrees to payable (2024-12-31),BR01,50000000.00,50000000.00,0.00,PASS
+Intercompany loan schedule agrees to receivable (2025-12-31),US01,50000000.00,50000000.00,0.00,PASS
+Intercompany loan schedule agrees to payable (2025-12-31),BR01,50000000.00,50000000.00,0.00,PASS
+Parent investment agrees to subsidiary historical share capital (2024-12-31),US01,496000000.00,496000000.00,0.00,PASS
+Parent investment agrees to subsidiary historical share capital (2025-12-31),US01,506200000.00,506200000.00,0.00,PASS
+Intercompany transaction schedule agrees to seller income (Revenue - intercompany),US01,110000000.00,110000000.00,0.00,PASS
+Intercompany transaction schedule agrees to seller income (Interest income - intercompany),US01,4000000.00,4000000.00,0.00,PASS
+Intercompany interest schedule agrees to buyer expense,BR01,-4000000.00,-4000000.00,-0.00,PASS
+Intercompany dividend events agree to recipient dividend income,US01,38280000.00,38280000.00,0.00,PASS
+Consolidated net income agrees to translated entities plus P&L eliminations,GROUP,244822020.00,244822020.00,0.00,PASS
+External parent capital contributions are zero under the specified roll-forward rows,US01,0.00,0.00,0.00,PASS
+Cash-flow beginning cash agrees to opening consolidated balance sheet,GROUP,332720000.00,332720000.00,0.00,PASS
+Beginning cash plus net change equals ending cash,GROUP,385698837.30,385698837.30,0.00,PASS
+Cash-flow ending cash agrees to consolidated balance sheet,GROUP,385698837.30,385698837.30,0.00,PASS
+"Operating, investing, financing and FX effect reconcile to net change in cash",GROUP,52978837.30,52978837.30,0.00,PASS
+PPE net book value agrees to balance sheet (US01/2024-12-31),US01,550000000.00,550000000.00,0.00,PASS
+PPE net book value agrees to balance sheet (US01/2025-12-31),US01,560000000.00,560000000.00,0.00,PASS
+PPE net book value agrees to balance sheet (UK01/2024-12-31),UK01,150000000.00,150000000.00,0.00,PASS
+PPE net book value agrees to balance sheet (UK01/2025-12-31),UK01,167500000.00,167500000.00,0.00,PASS
+PPE net book value agrees to balance sheet (DE01/2024-12-31),DE01,176800000.00,176800000.00,0.00,PASS
+PPE net book value agrees to balance sheet (DE01/2025-12-31),DE01,206480000.00,206480000.00,0.00,PASS
+PPE net book value agrees to balance sheet (FR01/2024-12-31),FR01,93600000.00,93600000.00,0.00,PASS
+PPE net book value agrees to balance sheet (FR01/2025-12-31),FR01,107880000.00,107880000.00,0.00,PASS
+PPE net book value agrees to balance sheet (BR01/2024-12-31),BR01,83200000.00,83200000.00,0.00,PASS
+PPE net book value agrees to balance sheet (BR01/2025-12-31),BR01,85937500.00,85937500.00,0.00,PASS
+PPE net book value agrees to balance sheet (JP01/2024-12-31),JP01,89600000.00,89600000.00,0.00,PASS
+PPE net book value agrees to balance sheet (JP01/2025-12-31),JP01,95550000.00,95550000.00,0.00,PASS
+PPE net book value agrees to balance sheet (GROUP/2024-12-31),GROUP,1143200000.00,1143200000.00,0.00,PASS
+PPE net book value agrees to balance sheet (GROUP/2025-12-31),GROUP,1223347500.00,1223347500.00,0.00,PASS
+PPE subledger agrees to trial balance (US01/Property plant and equipment - gross/2024-12-31),US01,900000000.00,900000000.00,0.00,PASS
+PPE subledger agrees to trial balance (US01/Property plant and equipment - gross/2025-12-31),US01,970000000.00,970000000.00,0.00,PASS
+PPE subledger agrees to trial balance (US01/Accumulated depreciation/2024-12-31),US01,-350000000.00,-350000000.00,0.00,PASS
+PPE subledger agrees to trial balance (US01/Accumulated depreciation/2025-12-31),US01,-410000000.00,-410000000.00,0.00,PASS
+PPE depreciation agrees to income-statement account (US01),US01,-60000000.00,-60000000.00,0.00,PASS
+PPE subledger agrees to trial balance (UK01/Property plant and equipment - gross/2024-12-31),UK01,180000000.00,180000000.00,0.00,PASS
+PPE subledger agrees to trial balance (UK01/Property plant and equipment - gross/2025-12-31),UK01,200000000.00,200000000.00,0.00,PASS
+PPE subledger agrees to trial balance (UK01/Accumulated depreciation/2024-12-31),UK01,-60000000.00,-60000000.00,0.00,PASS
+PPE subledger agrees to trial balance (UK01/Accumulated depreciation/2025-12-31),UK01,-75000000.00,-75000000.00,0.00,PASS
+PPE depreciation agrees to income-statement account (UK01),UK01,-15000000.00,-15000000.00,0.00,PASS
+PPE subledger agrees to trial balance (DE01/Property plant and equipment - gross/2024-12-31),DE01,260000000.00,260000000.00,0.00,PASS
+PPE subledger agrees to trial balance (DE01/Property plant and equipment - gross/2025-12-31),DE01,290000000.00,290000000.00,0.00,PASS
+PPE subledger agrees to trial balance (DE01/Accumulated depreciation/2024-12-31),DE01,-90000000.00,-90000000.00,0.00,PASS
+PPE subledger agrees to trial balance (DE01/Accumulated depreciation/2025-12-31),DE01,-112000000.00,-112000000.00,0.00,PASS
+PPE depreciation agrees to income-statement account (DE01),DE01,-22000000.00,-22000000.00,0.00,PASS
+PPE subledger agrees to trial balance (FR01/Property plant and equipment - gross/2024-12-31),FR01,140000000.00,140000000.00,0.00,PASS
+PPE subledger agrees to trial balance (FR01/Property plant and equipment - gross/2025-12-31),FR01,155000000.00,155000000.00,0.00,PASS
+PPE subledger agrees to trial balance (FR01/Accumulated depreciation/2024-12-31),FR01,-50000000.00,-50000000.00,0.00,PASS
+PPE subledger agrees to trial balance (FR01/Accumulated depreciation/2025-12-31),FR01,-62000000.00,-62000000.00,0.00,PASS
+PPE depreciation agrees to income-statement account (FR01),FR01,-12000000.00,-12000000.00,0.00,PASS
+PPE subledger agrees to trial balance (BR01/Property plant and equipment - gross/2024-12-31),BR01,700000000.00,700000000.00,0.00,PASS
+PPE subledger agrees to trial balance (BR01/Property plant and equipment - gross/2025-12-31),BR01,790000000.00,790000000.00,0.00,PASS
+PPE subledger agrees to trial balance (BR01/Accumulated depreciation/2024-12-31),BR01,-180000000.00,-180000000.00,0.00,PASS
+PPE subledger agrees to trial balance (BR01/Accumulated depreciation/2025-12-31),BR01,-240000000.00,-240000000.00,0.00,PASS
+PPE depreciation agrees to income-statement account (BR01),BR01,-60000000.00,-60000000.00,0.00,PASS
+PPE subledger agrees to trial balance (JP01/Property plant and equipment - gross/2024-12-31),JP01,22000000000.00,22000000000.00,0.00,PASS
+PPE subledger agrees to trial balance (JP01/Property plant and equipment - gross/2025-12-31),JP01,24500000000.00,24500000000.00,0.00,PASS
+PPE subledger agrees to trial balance (JP01/Accumulated depreciation/2024-12-31),JP01,-8000000000.00,-8000000000.00,0.00,PASS
+PPE subledger agrees to trial balance (JP01/Accumulated depreciation/2025-12-31),JP01,-9800000000.00,-9800000000.00,0.00,PASS
+PPE depreciation agrees to income-statement account (JP01),JP01,-1800000000.00,-1800000000.00,0.00,PASS
+PPE depreciation agrees to consolidated income-statement depreciation,GROUP,-138790400.00,-138790400.00,0.00,PASS
+Capital expenditures equal cash paid for PPE additions,GROUP,-176995600.00,-176995600.00,0.00,PASS

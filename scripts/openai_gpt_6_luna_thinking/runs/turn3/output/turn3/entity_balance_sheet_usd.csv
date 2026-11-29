@@ -1,0 +1,205 @@
+entity_id,period_end,line_item,amount_usd
+US01,2024-12-31,Cash and cash equivalents,180000000.00
+US01,2024-12-31,Trade receivables,150000000.00
+US01,2024-12-31,Inventories,120000000.00
+US01,2024-12-31,Property plant and equipment - net,550000000.00
+US01,2024-12-31,Investment in subsidiaries,496000000.00
+US01,2024-12-31,Intercompany loan receivable,50000000.00
+US01,2024-12-31,Total assets,1546000000.00
+US01,2024-12-31,Trade payables,110000000.00
+US01,2024-12-31,Income taxes payable,20000000.00
+US01,2024-12-31,Long-term debt,600000000.00
+US01,2024-12-31,Intercompany loan payable,-0.00
+US01,2024-12-31,Total liabilities,730000000.00
+US01,2024-12-31,Share capital,400000000.00
+US01,2024-12-31,Retained earnings,416000000.00
+US01,2024-12-31,Cumulative translation adjustment,0.00
+US01,2024-12-31,Total equity,816000000.00
+US01,2024-12-31,Total liabilities and equity,1546000000.00
+US01,2025-12-31,Cash and cash equivalents,201440000.00
+US01,2025-12-31,Trade receivables,162000000.00
+US01,2025-12-31,Inventories,128000000.00
+US01,2025-12-31,Property plant and equipment - net,560000000.00
+US01,2025-12-31,Investment in subsidiaries,506200000.00
+US01,2025-12-31,Intercompany loan receivable,50000000.00
+US01,2025-12-31,Total assets,1607640000.00
+US01,2025-12-31,Trade payables,116000000.00
+US01,2025-12-31,Income taxes payable,22000000.00
+US01,2025-12-31,Long-term debt,550000000.00
+US01,2025-12-31,Intercompany loan payable,-0.00
+US01,2025-12-31,Total liabilities,688000000.00
+US01,2025-12-31,Share capital,400000000.00
+US01,2025-12-31,Retained earnings,519640000.00
+US01,2025-12-31,Cumulative translation adjustment,0.00
+US01,2025-12-31,Total equity,919640000.00
+US01,2025-12-31,Total liabilities and equity,1607640000.00
+UK01,2024-12-31,Cash and cash equivalents,50000000.00
+UK01,2024-12-31,Trade receivables,43750000.00
+UK01,2024-12-31,Inventories,35000000.00
+UK01,2024-12-31,Property plant and equipment - net,150000000.00
+UK01,2024-12-31,Investment in subsidiaries,0.00
+UK01,2024-12-31,Intercompany loan receivable,0.00
+UK01,2024-12-31,Total assets,278750000.00
+UK01,2024-12-31,Trade payables,37500000.00
+UK01,2024-12-31,Income taxes payable,6250000.00
+UK01,2024-12-31,Long-term debt,-0.00
+UK01,2024-12-31,Intercompany loan payable,-0.00
+UK01,2024-12-31,Total liabilities,43750000.00
+UK01,2024-12-31,Share capital,120000000.00
+UK01,2024-12-31,Retained earnings,140000000.00
+UK01,2024-12-31,Cumulative translation adjustment,-25000000.00
+UK01,2024-12-31,Total equity,235000000.00
+UK01,2024-12-31,Total liabilities and equity,278750000.00
+UK01,2025-12-31,Cash and cash equivalents,50250000.00
+UK01,2025-12-31,Trade receivables,50920000.00
+UK01,2025-12-31,Inventories,40200000.00
+UK01,2025-12-31,Property plant and equipment - net,167500000.00
+UK01,2025-12-31,Investment in subsidiaries,0.00
+UK01,2025-12-31,Intercompany loan receivable,0.00
+UK01,2025-12-31,Total assets,308870000.00
+UK01,2025-12-31,Trade payables,41540000.00
+UK01,2025-12-31,Income taxes payable,7035000.00
+UK01,2025-12-31,Long-term debt,-0.00
+UK01,2025-12-31,Intercompany loan payable,-0.00
+UK01,2025-12-31,Total liabilities,48575000.00
+UK01,2025-12-31,Share capital,120000000.00
+UK01,2025-12-31,Retained earnings,146725000.00
+UK01,2025-12-31,Cumulative translation adjustment,-6430000.00
+UK01,2025-12-31,Total equity,260295000.00
+UK01,2025-12-31,Total liabilities and equity,308870000.00
+DE01,2024-12-31,Cash and cash equivalents,31200000.00
+DE01,2024-12-31,Trade receivables,46800000.00
+DE01,2024-12-31,Inventories,52000000.00
+DE01,2024-12-31,Property plant and equipment - net,176800000.00
+DE01,2024-12-31,Investment in subsidiaries,0.00
+DE01,2024-12-31,Intercompany loan receivable,0.00
+DE01,2024-12-31,Total assets,306800000.00
+DE01,2024-12-31,Trade payables,41600000.00
+DE01,2024-12-31,Income taxes payable,4160000.00
+DE01,2024-12-31,Long-term debt,83200000.00
+DE01,2024-12-31,Intercompany loan payable,-0.00
+DE01,2024-12-31,Total liabilities,128960000.00
+DE01,2024-12-31,Share capital,120000000.00
+DE01,2024-12-31,Retained earnings,80000000.00
+DE01,2024-12-31,Cumulative translation adjustment,-22160000.00
+DE01,2024-12-31,Total equity,177840000.00
+DE01,2024-12-31,Total liabilities and equity,306800000.00
+DE01,2025-12-31,Cash and cash equivalents,31737600.00
+DE01,2025-12-31,Trade receivables,56840000.00
+DE01,2025-12-31,Inventories,63800000.00
+DE01,2025-12-31,Property plant and equipment - net,206480000.00
+DE01,2025-12-31,Investment in subsidiaries,0.00
+DE01,2025-12-31,Intercompany loan receivable,0.00
+DE01,2025-12-31,Total assets,358857600.00
+DE01,2025-12-31,Trade payables,49880000.00
+DE01,2025-12-31,Income taxes payable,5220000.00
+DE01,2025-12-31,Long-term debt,81200000.00
+DE01,2025-12-31,Intercompany loan payable,-0.00
+DE01,2025-12-31,Total liabilities,136300000.00
+DE01,2025-12-31,Share capital,120000000.00
+DE01,2025-12-31,Retained earnings,102946000.00
+DE01,2025-12-31,Cumulative translation adjustment,-388400.00
+DE01,2025-12-31,Total equity,222557600.00
+DE01,2025-12-31,Total liabilities and equity,358857600.00
+FR01,2024-12-31,Cash and cash equivalents,18720000.00
+FR01,2024-12-31,Trade receivables,31200000.00
+FR01,2024-12-31,Inventories,26000000.00
+FR01,2024-12-31,Property plant and equipment - net,93600000.00
+FR01,2024-12-31,Investment in subsidiaries,0.00
+FR01,2024-12-31,Intercompany loan receivable,0.00
+FR01,2024-12-31,Total assets,169520000.00
+FR01,2024-12-31,Trade payables,22880000.00
+FR01,2024-12-31,Income taxes payable,3120000.00
+FR01,2024-12-31,Long-term debt,-0.00
+FR01,2024-12-31,Intercompany loan payable,-0.00
+FR01,2024-12-31,Total liabilities,26000000.00
+FR01,2024-12-31,Share capital,66000000.00
+FR01,2024-12-31,Retained earnings,92000000.00
+FR01,2024-12-31,Cumulative translation adjustment,-14480000.00
+FR01,2024-12-31,Total equity,143520000.00
+FR01,2024-12-31,Total liabilities and equity,169520000.00
+FR01,2025-12-31,Cash and cash equivalents,36540000.00
+FR01,2025-12-31,Trade receivables,37120000.00
+FR01,2025-12-31,Inventories,27840000.00
+FR01,2025-12-31,Property plant and equipment - net,107880000.00
+FR01,2025-12-31,Investment in subsidiaries,0.00
+FR01,2025-12-31,Intercompany loan receivable,0.00
+FR01,2025-12-31,Total assets,209380000.00
+FR01,2025-12-31,Trade payables,23780000.00
+FR01,2025-12-31,Income taxes payable,3770000.00
+FR01,2025-12-31,Long-term debt,-0.00
+FR01,2025-12-31,Intercompany loan payable,-0.00
+FR01,2025-12-31,Total liabilities,27550000.00
+FR01,2025-12-31,Share capital,66000000.00
+FR01,2025-12-31,Retained earnings,112625000.00
+FR01,2025-12-31,Cumulative translation adjustment,3205000.00
+FR01,2025-12-31,Total equity,181830000.00
+FR01,2025-12-31,Total liabilities and equity,209380000.00
+BR01,2024-12-31,Cash and cash equivalents,14400000.00
+BR01,2024-12-31,Trade receivables,25600000.00
+BR01,2024-12-31,Inventories,22400000.00
+BR01,2024-12-31,Property plant and equipment - net,83200000.00
+BR01,2024-12-31,Investment in subsidiaries,0.00
+BR01,2024-12-31,Intercompany loan receivable,0.00
+BR01,2024-12-31,Total assets,145600000.00
+BR01,2024-12-31,Trade payables,19200000.00
+BR01,2024-12-31,Income taxes payable,2400000.00
+BR01,2024-12-31,Long-term debt,-0.00
+BR01,2024-12-31,Intercompany loan payable,50000000.00
+BR01,2024-12-31,Total liabilities,71600000.00
+BR01,2024-12-31,Share capital,100000000.00
+BR01,2024-12-31,Retained earnings,15000000.00
+BR01,2024-12-31,Cumulative translation adjustment,-41000000.00
+BR01,2024-12-31,Total equity,74000000.00
+BR01,2024-12-31,Total liabilities and equity,145600000.00
+BR01,2025-12-31,Cash and cash equivalents,25255737.30
+BR01,2025-12-31,Trade receivables,28125000.00
+BR01,2025-12-31,Inventories,24218750.00
+BR01,2025-12-31,Property plant and equipment - net,85937500.00
+BR01,2025-12-31,Investment in subsidiaries,0.00
+BR01,2025-12-31,Intercompany loan receivable,0.00
+BR01,2025-12-31,Total assets,163536987.30
+BR01,2025-12-31,Trade payables,20312500.00
+BR01,2025-12-31,Income taxes payable,2500000.00
+BR01,2025-12-31,Long-term debt,-0.00
+BR01,2025-12-31,Intercompany loan payable,50000000.00
+BR01,2025-12-31,Total liabilities,72812500.00
+BR01,2025-12-31,Share capital,110200000.00
+BR01,2025-12-31,Retained earnings,24525120.00
+BR01,2025-12-31,Cumulative translation adjustment,-44000632.70
+BR01,2025-12-31,Total equity,90724487.30
+BR01,2025-12-31,Total liabilities and equity,163536987.30
+JP01,2024-12-31,Cash and cash equivalents,38400000.00
+JP01,2024-12-31,Trade receivables,35200000.00
+JP01,2024-12-31,Inventories,25600000.00
+JP01,2024-12-31,Property plant and equipment - net,89600000.00
+JP01,2024-12-31,Investment in subsidiaries,0.00
+JP01,2024-12-31,Intercompany loan receivable,0.00
+JP01,2024-12-31,Total assets,188800000.00
+JP01,2024-12-31,Trade payables,28800000.00
+JP01,2024-12-31,Income taxes payable,3840000.00
+JP01,2024-12-31,Long-term debt,38400000.00
+JP01,2024-12-31,Intercompany loan payable,-0.00
+JP01,2024-12-31,Total liabilities,71040000.00
+JP01,2024-12-31,Share capital,90000000.00
+JP01,2024-12-31,Retained earnings,70000000.00
+JP01,2024-12-31,Cumulative translation adjustment,-42240000.00
+JP01,2024-12-31,Total equity,117760000.00
+JP01,2024-12-31,Total liabilities and equity,188800000.00
+JP01,2025-12-31,Cash and cash equivalents,40475500.00
+JP01,2025-12-31,Trade receivables,37700000.00
+JP01,2025-12-31,Inventories,27300000.00
+JP01,2025-12-31,Property plant and equipment - net,95550000.00
+JP01,2025-12-31,Investment in subsidiaries,0.00
+JP01,2025-12-31,Intercompany loan receivable,0.00
+JP01,2025-12-31,Total assets,201025500.00
+JP01,2025-12-31,Trade payables,30225000.00
+JP01,2025-12-31,Income taxes payable,4225000.00
+JP01,2025-12-31,Long-term debt,45500000.00
+JP01,2025-12-31,Intercompany loan payable,-0.00
+JP01,2025-12-31,Total liabilities,79950000.00
+JP01,2025-12-31,Share capital,90000000.00
+JP01,2025-12-31,Retained earnings,71360900.00
+JP01,2025-12-31,Cumulative translation adjustment,-40285400.00
+JP01,2025-12-31,Total equity,121075500.00
+JP01,2025-12-31,Total liabilities and equity,201025500.00
