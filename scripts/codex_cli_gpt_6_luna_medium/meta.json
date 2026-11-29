@@ -1,8 +1,8 @@
 {
-  "model_folder": "codex_gpt_6_luna_medium",
+  "model_folder": "codex_cli_gpt_6_luna_medium",
   "vendor": "OpenAI",
   "model_name": "GPT-6 Luna",
-  "interface": "Codex",
+  "interface": "Codex CLI",
   "provider": "OpenAI",
   "model_id": null,
   "reasoning": "medium",
