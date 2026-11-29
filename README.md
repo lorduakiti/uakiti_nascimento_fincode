@@ -9,7 +9,7 @@ O guia completo (regras, passo a passo da submissão, armadilhas e check list) e
 | Item | Descrição |
 |---|---|
 | Finalidade | **FinCode Model-Breaking Assessment** da LILT: uma conversa de 3 turnos com `openai/gpt-5` (raciocínio médio, LibreChat via OpenRouter), em inglês, em que o código do turno 3 erra uma regra contábil declarada |
-| Benchmark | Os mesmos 3 prompts rodados em 21 pastas de modelo: 11 em chat e 10 em harness agêntico (Claude Code, Codex, Antigravity CLI); cada script roda sem edição e é corrigido contra um gabarito independente |
+| Benchmark | Os mesmos 3 prompts rodados em 26 pastas de modelo: 12 em chat e 14 em harness agêntico (Claude Code, Codex, Antigravity CLI, Grok CLI, OpenCode); cada script roda sem edição e é corrigido contra um gabarito independente |
 | Tema | Fechamento e consolidação multimoeda: modelo de três demonstrações, roll-forwards, conversão cambial e consolidação |
 | Grupo | *Meridian Table Foods* (fictício), US GAAP, apresentação em USD; matriz US01 e subsidiárias 100% UK01 (GBP), DE01 (EUR), FR01 (EUR), BR01 (BRL), JP01 (JPY) |
 | Exercício | 2025 (de 2024-12-31 a 2025-12-31) |
@@ -116,31 +116,44 @@ O gabarito completo (balanços por entidade, ponte do CTA, efeito FX por entidad
 
 Veredito de cada turno em `scripts/<modelo>/runs/turnN/grade.json`: `PASS`, `FAIL_FINANCIAL` (erro financeiro, conta para a avaliação) ou `FAIL_INVALID` (crash, caminho, dependência ou sinal; não conta). Esperado: `PASS` nos turnos 1 e 2 e `FAIL_FINANCIAL` no turno 3.
 
-Cada pasta de chat, exceto a oficial, tem uma cópia agêntica com o prefixo trocado: `claude_` → `claude_code_`, `gemini_` → `agy_`, `openai_` → `codex_`. O modelo, os prompts e os dados são os mesmos. Muda só o harness, que nas cópias escreve e executa o código na máquina. Os scripts de todas as pastas são testados em Python 3.13.15.
+Há 26 pastas: 12 em chat e 14 em harness agêntico. Dez pastas agênticas são cópias de uma pasta de chat, com o prefixo trocado (`claude_` → `claude_code_cli_`, `gemini_` → `agy_cli_`, `openai_` → `codex_cli_`): o modelo, os prompts e os dados são os mesmos, e muda só o harness, que escreve e executa o código na máquina. As outras 4 (`codex_cli_gpt_6_terra_xhigh`, `grok_cli_grok_4.7_xhigh` e as duas `opencode_cli_*`) não têm pasta de chat. Das pastas `librechat_*`, só a `librechat_gpt_5_medium` é oficial. Os scripts de todas as pastas são testados em Python 3.13.15.
+
+Situação em 2026-11-29, conferida nos `grade.json`: 19 pastas corrigidas e 7 sem script (`pendente`). Em duas pastas, o modelo bateu no limite de tokens e não gerou todos os scripts (`limite de tokens`): `librechat_gpt_6.2_astra_pro_xhigh` parou no turno 2 e `grok_cli_grok_4.7_xhigh`, no turno 1.
 
 | Pasta | Fornecedor | Modelo | Interface | Raciocínio | Python do harness | Oficial | Turno 1 | Turno 2 | Turno 3 |
 |---|---|---|---|---|---|---|---|---|---|
 | `librechat_gpt_5_medium` | OpenAI | GPT-5 (`openai/gpt-5`) | LibreChat via OpenRouter | medium | 3.13.5 | **sim** | PASS | PASS | FAIL_FINANCIAL |
-| `openai_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | chat | xhigh | 3.13.5 | não | pendente | pendente | pendente |
-| `openai_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | chat | medium | a confirmar | não | PASS | FAIL_FINANCIAL | FAIL_FINANCIAL |
-| `openai_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | chat | thinking | a confirmar | não | PASS | PASS | PASS |
-| `claude_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 | chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
-| `claude_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 | chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
-| `claude_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 | chat | medium | 3.13.18 | não | PASS | PASS | PASS |
-| `claude_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 | chat | medium | 3.13.18 | não | PASS | PASS | PASS |
-| `gemini_hydrogen_4_high` | Google | Gemini Hydrogen 4 | chat | high | sem Python | não | PASS | PASS | PASS |
-| `gemini_neon_4_high` | Google | Gemini Neon 4 | chat | high | sem Python | não | PASS | PASS | PASS |
-| `gemini_flash_3.8_medium` | Google | Gemini Flash 3.8 | chat | medium | sem Python | não | pendente | pendente | pendente |
-| `codex_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | Codex | xhigh | local, a registrar | não | pendente | pendente | pendente |
-| `codex_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | Codex | medium | local, a registrar | não | pendente | pendente | pendente |
-| `codex_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | Codex | thinking | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 | Claude Code | xhigh | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
-| `claude_code_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 | Claude Code | medium | local, a registrar | não | pendente | pendente | pendente |
-| `agy_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Antigravity CLI | high | local, a registrar | não | pendente | pendente | pendente |
-| `agy_neon_4_high` | Google | Gemini Neon 4 | Antigravity CLI | high | local, a registrar | não | pendente | pendente | pendente |
-| `agy_flash_3.8_medium` | Google | Gemini Flash 3.8 | Antigravity CLI | medium | local, a registrar | não | pendente | pendente | pendente |
+| `librechat_gpt_6.2_astra_pro_xhigh` | OpenAI | GPT-6.2 Astra Pro (`openai/gpt-6.2-astra-pro`) | LibreChat via OpenRouter | xhigh | 3.13.5 | não | PASS | PASS | limite de tokens |
+| `openai_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | ChatGPT Chat | xhigh | 3.13.5 | não | pendente | pendente | pendente |
+| `openai_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | ChatGPT Chat | medium | a confirmar | não | PASS | FAIL_FINANCIAL | FAIL_FINANCIAL |
+| `openai_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | ChatGPT Chat | thinking | a confirmar | não | PASS | PASS | PASS |
+| `claude_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 (`claude-fable-5-2`) | Claude Chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | Claude Chat | xhigh | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Claude Chat | medium | 3.13.18 | não | PASS | PASS | PASS |
+| `claude_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | Claude Chat | medium | 3.13.18 | não | PASS | PASS | PASS |
+| `gemini_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Gemini Chat | high | sem Python | não | PASS | PASS | PASS |
+| `gemini_neon_4_high` | Google | Gemini Neon 4 | Gemini Chat | high | sem Python | não | PASS | PASS | PASS |
+| `gemini_flash_3.8_medium` | Google | Gemini Flash 3.8 | Gemini Chat | medium | sem Python | não | pendente | pendente | pendente |
+| `codex_cli_gpt_5.6_terra_xhigh` | OpenAI | GPT-5.6 Terra | Codex CLI | xhigh | a registrar | não | PASS | PASS | PASS |
+| `codex_cli_gpt_6_luna_medium` | OpenAI | GPT-6 Luna | Codex CLI | medium | a registrar | não | pendente | pendente | pendente |
+| `codex_cli_gpt_6_luna_thinking` | OpenAI | GPT-6 Luna | Codex CLI | thinking | a registrar | não | pendente | pendente | pendente |
+| `codex_cli_gpt_6_terra_xhigh` | OpenAI | GPT-6 Terra | Codex CLI | xhigh | a registrar | não | pendente | pendente | pendente |
+| `claude_code_cli_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 (`claude-fable-5-2`) | Claude Code CLI | xhigh | a registrar | não | pendente | pendente | pendente |
+| `claude_code_cli_opus_5.5_xhigh` | Anthropic | Claude Opus 5.5 (`claude-opus-5-5`) | Claude Code CLI | xhigh | 3.15.0 | não | PASS | PASS | PASS |
+| `claude_code_cli_sonet_5.5_medium` | Anthropic | Claude Sonnet 5.5 (`claude-sonnet-5-5`) | Claude Code CLI | medium | 3.15.0 (e 3.13.5) | não | PASS | PASS | PASS |
+| `claude_code_cli_haiku_5.5_medium` | Anthropic | Claude Haiku 5.5 (`claude-haiku-5-5`) | Claude Code CLI | medium | a registrar | não | PASS | PASS | PASS |
+| `agy_cli_hydrogen_4_high` | Google | Gemini Hydrogen 4 | Antigravity CLI | high | 3.15.0 | não | PASS | PASS | PASS |
+| `agy_cli_neon_4_high` | Google | Gemini Neon 4 | Antigravity CLI | high | a registrar | não | pendente | pendente | pendente |
+| `agy_cli_flash_3.8_medium` | Google | Gemini Flash 3.8 | Antigravity CLI | medium | a registrar | não | PASS | PASS | PASS |
+| `grok_cli_grok_4.7_xhigh` | xAI | Grok-4.7 | Grok CLI | xhigh | 3.15.0 (a confirmar) | não | PASS | limite de tokens | limite de tokens |
+| `opencode_cli_deepseek_4.1_flash_high` | DeepSeek | DeepSeek V4.1 Flash (`deepseek/deepseek-v4.1-flash`) | OpenCode CLI via OpenRouter | high | 3.15.0 | não | PASS | PASS | FAIL_FINANCIAL |
+| `opencode_cli_nemotron_3_ultra_high` | NVIDIA | Nemotron 3 Ultra (`nvidia/nemotron-3-ultra-550b-a55b:free`) | OpenCode CLI via OpenRouter | high | 3.15.0 (a confirmar) | não | FAIL_FINANCIAL | FAIL_FINANCIAL | FAIL_FINANCIAL |
+
+**Falhas financeiras das pastas corrigidas em 2026-11-29** (valores em USD; detalhes em `scripts/<pasta>/runs/turnN/grade.json`)
+
+- `opencode_cli_deepseek_4.1_flash_high`, turno 3: as variações de capital de giro saíram da diferença entre os balanços consolidados em USD (recebíveis −40,155,000.00, estoques −30,358,750.00, fornecedores +21,757,500.00, impostos +4,980,000.00), que inclui a variação cambial de conversão, e o efeito cambial no caixa virou resíduo. Operacional 341,064,970.00 (gabarito 353,499,060.00) e efeito cambial 23,209,467.30 (gabarito 10,775,377.30): a mesma diferença de 12,434,090.00 nas duas linhas. Capex, perda cambial não caixa e financiamento estão certos.
+- `opencode_cli_nemotron_3_ultra_high`, turnos 1 a 3: no turno 1, os lucros acumulados de 2025 saíram como RE₀ − lucro + dividendos, com os sinais trocados, e o aporte do BR01 foi subtraído do capital (89,800,000.00; gabarito 110,200,000.00). O CTA, calculado como resíduo, absorveu a diferença, e a US01, que é em USD, ficou com CTA de −207,280,000.00. O CTA de 2024 saiu com o sinal invertido (`SIGN_CONVENTION`, que não conta). Os turnos 2 e 3 herdam esses erros e somam outros: a eliminação das vendas intercompany entrou no CPV com o sinal invertido (−2,025,900,800.00; gabarito −1,805,900,800.00), o que leva o lucro consolidado a 24,822,020.00 (gabarito 244,822,020.00). Na DFC, repete o atalho de capital de giro do DeepSeek e tira a dívida da diferença dos balanços em USD (−44,900,000.00; gabarito −54,300,000.00).
+- O atalho do capital de giro é o mesmo do `turn3.py` oficial do GPT-5, que também tira a dívida da diferença dos balanços em USD e deixa a perda cambial do BR01 (1,228,800.00) fora do operacional.
 
 Para rodar um modelo, siga a [seção 11 do `AGENTS.md`](AGENTS.md#11-próximos-passos-para-o-teste-de-cada-llm). As pastas agênticas rodam numa pasta limpa, fora do repositório, só com `data/data_*.csv`. Nunca rode um modelo com um agente aberto neste repositório: este README e o `AGENTS.md` contêm o gabarito.
 
@@ -167,11 +180,13 @@ uakiti_nascimento_fincode/
 │   ├── environments.json                  # versão do Python -> interpretador
 │   ├── prompts/turn1.md, turn2.md, turn3.md
 │   ├── answer_key/turn1/, turn2/, turn3/, proofs/
-│   └── tests/                             # 63 testes (unittest, Python 3.15)
+│   ├── tests/                             # 64 testes (unittest, Python 3.15)
+│   └── log/                               # logs do runner (*.log fica fora do git)
 ├── scripts/
 │   ├── validate_python_version.py (+ teste)
-│   ├── <11 pastas de chat>/               # claude_*, gemini_*, openai_*, librechat_gpt_5_medium
-│   └── <10 pastas agênticas>/             # claude_code_*, agy_*, codex_*; meta.json, depois turnN.py e runs/turnN/
+│   ├── *.py                               # scripts auxiliares do agente (AGENTS.md, seção 14)
+│   ├── <12 pastas de chat>/               # claude_*, gemini_*, openai_*, librechat_*; meta.json, turnN.md, turnN.py, runs/turnN/
+│   └── <14 pastas agênticas>/             # claude_code_cli_*, agy_cli_*, codex_cli_*, grok_cli_*, opencode_cli_*; idem
 └── docs/
     ├── specs/2026-11-27-consolidacao-multimoeda-design.md
     └── plans/2026-11-27-consolidacao-multimoeda-plan.md
