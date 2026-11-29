@@ -1,0 +1,274 @@
+{
+  "agy_flash_3.8_medium": {
+    "new": "agy_cli_flash_3.8_medium",
+    "runs": {
+      "turn1": {
+        "verdict": "PASS",
+        "script_sha256": "026420f96a4ffd122662bd119ef59421d1970ea1b4ad9150d860597c8d0c7c23",
+        "outputs": {
+          "output/turn1/checks.csv": "217a766e442d71abc42500554e39d4c49fd65b5663eff51687c5a00de6eadbc6",
+          "output/turn1/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn1/entity_income_statement_usd.csv": "4ddd9b06821402eed3e55dca3743f02cb05473a991d82408b7f3fbc6ec2b7be5"
+        }
+      },
+      "turn2": {
+        "verdict": "PASS",
+        "script_sha256": "1d83acfc0149ee618fe78762998f483337fa80622dfad15c4542a80064b12835",
+        "outputs": {
+          "output/turn2/checks.csv": "71f0151a2ac2540acfe2aa58073fdb686caf125062744e72b82b75d826a5e106",
+          "output/turn2/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn2/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn2/eliminations.csv": "d0ab74d7c0a4e4b7be1fbc1b1ffb8090ba4014b550aa0d58d8b76543d8120ff3",
+          "output/turn2/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn2/entity_income_statement_usd.csv": "4ddd9b06821402eed3e55dca3743f02cb05473a991d82408b7f3fbc6ec2b7be5",
+          "output/turn2/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c"
+        }
+      },
+      "turn3": {
+        "verdict": "PASS",
+        "script_sha256": "c1df0be6a129b51f3b07f617f0fb7f5529b9df9f4def3bbbb25af48fb72c6423",
+        "outputs": {
+          "output/turn3/checks.csv": "d04e85b16f045aacc224deab95b4bceea1d642df6b4b7f656ad46fdcb04aa6b5",
+          "output/turn3/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn3/consolidated_cash_flow.csv": "f712dee3e7270d8781f7f967ce8b8cc279a9c87fda5c0c4cf5bbff7c88b311c9",
+          "output/turn3/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn3/eliminations.csv": "d0ab74d7c0a4e4b7be1fbc1b1ffb8090ba4014b550aa0d58d8b76543d8120ff3",
+          "output/turn3/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn3/entity_income_statement_usd.csv": "4ddd9b06821402eed3e55dca3743f02cb05473a991d82408b7f3fbc6ec2b7be5",
+          "output/turn3/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c",
+          "output/turn3/ppe_rollforward_usd.csv": "6aa32d7d5314f16322293ea975d484551bc933488359f80b865c210a298d2618"
+        }
+      }
+    }
+  },
+  "agy_hydrogen_4_high": {
+    "new": "agy_cli_hydrogen_4_high",
+    "runs": {
+      "turn1": {
+        "verdict": "PASS",
+        "script_sha256": "8dda591b3b170ae737a64d96985a158653bfa10238d552aceda93ec27cabcc72",
+        "outputs": {
+          "output/turn1/checks.csv": "4910700b1e294870a7b03e5cd2184d05d4d8de3886d97ec38116461f015b7f28",
+          "output/turn1/entity_balance_sheet_usd.csv": "b0fae8455239a8674b242bc4b661cd8be3bc095c23f498996417adbf46b71b72",
+          "output/turn1/entity_income_statement_usd.csv": "2f01e234f86ba6407710918964696535c2b8723118e70f5d6c581572960ce511"
+        }
+      },
+      "turn2": {
+        "verdict": "PASS",
+        "script_sha256": "d6c4a820b939db663ab26b8c54391102627a409a4d47911560deeacc6d4aabfa",
+        "outputs": {
+          "output/turn2/checks.csv": "856a527096987a3615f0c3a267cd62a1ed6b915ea62594d17bce29778086347b",
+          "output/turn2/consolidated_balance_sheet.csv": "20fb8701a7040ddce5e422c249d45e958933cd4fac4dd78938088ca90a054d04",
+          "output/turn2/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn2/eliminations.csv": "2c9fb14630abd698d4a72f7e4a890d7f7ed902a9117b6a2f0f2754da000510a0",
+          "output/turn2/entity_balance_sheet_usd.csv": "e84d27a01d53d803b4c9f09cd27019496a43445a7e1fbae773478ccd2d3c5d3b",
+          "output/turn2/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn2/equity_rollforward.csv": "ff5c2f5d68f7e94b95acae19a8632e8b7e1172c0fc226bd63a219fd4eb9e0ff6"
+        }
+      },
+      "turn3": {
+        "verdict": "PASS",
+        "script_sha256": "b4240ec71ddadcf7ae293cb067c876f16f73005267a6e068c9c66817b54b8a8e",
+        "outputs": {
+          "output/turn3/checks.csv": "61d0fd73089b5b5fe6a92b48c01e942cd7054c4e6b92c7ad3339be4c83bdc8fb",
+          "output/turn3/consolidated_balance_sheet.csv": "20fb8701a7040ddce5e422c249d45e958933cd4fac4dd78938088ca90a054d04",
+          "output/turn3/consolidated_cash_flow.csv": "28dc6666ef7a74df04c714a99beeae32e66e0546d1886b50d2c0edaa357a8f3c",
+          "output/turn3/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn3/eliminations.csv": "2c9fb14630abd698d4a72f7e4a890d7f7ed902a9117b6a2f0f2754da000510a0",
+          "output/turn3/entity_balance_sheet_usd.csv": "e84d27a01d53d803b4c9f09cd27019496a43445a7e1fbae773478ccd2d3c5d3b",
+          "output/turn3/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn3/equity_rollforward.csv": "ff5c2f5d68f7e94b95acae19a8632e8b7e1172c0fc226bd63a219fd4eb9e0ff6",
+          "output/turn3/ppe_rollforward_usd.csv": "6aa32d7d5314f16322293ea975d484551bc933488359f80b865c210a298d2618"
+        }
+      }
+    }
+  },
+  "agy_neon_4_high": {
+    "new": "agy_cli_neon_4_high",
+    "runs": {}
+  },
+  "claude_code_fable_5.2_xhigh": {
+    "new": "claude_code_cli_fable_5.2_xhigh",
+    "runs": {}
+  },
+  "claude_code_haiku_5.5_medium": {
+    "new": "claude_code_cli_haiku_5.5_medium",
+    "runs": {
+      "turn1": {
+        "verdict": "PASS",
+        "script_sha256": "0e26ea70c3fe644d1e361d79246b0dd8193af1414e46a216911acd147f43b065",
+        "outputs": {
+          "output/turn1/checks.csv": "de7cc6dc7bc6b73fb1e1639823f0610cceae677d5ff9c3f94388806b87211510",
+          "output/turn1/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn1/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62"
+        }
+      },
+      "turn2": {
+        "verdict": "PASS",
+        "script_sha256": "5c670919531b9573e77324689de66a89be3495e6eee40938ab5dcc06307a30f4",
+        "outputs": {
+          "output/turn2/checks.csv": "84aa6cb0b42e2fa9e7c4304d05c04b2237e2efddedc4a4088f66a8d0ab8897ed",
+          "output/turn2/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn2/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn2/eliminations.csv": "60878860fcb4ae522b9e971c198e821719c3bdeb111cbbdef0738851454e17fa",
+          "output/turn2/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn2/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn2/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c"
+        }
+      },
+      "turn3": {
+        "verdict": "PASS",
+        "script_sha256": "46363d039b0394f201803439ac6679628c0a3e72a8e3a63963f0d1634915e3bc",
+        "outputs": {
+          "output/turn3/checks.csv": "11202bfb8eb760af63d3b8738405ca9bb1555bd3e1f95484db461e906b70a426",
+          "output/turn3/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn3/consolidated_cash_flow.csv": "51cc6b04484c42124deb72765009bf08091ce0e441566c9c475e9e30147ba2f1",
+          "output/turn3/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn3/eliminations.csv": "60878860fcb4ae522b9e971c198e821719c3bdeb111cbbdef0738851454e17fa",
+          "output/turn3/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn3/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn3/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c",
+          "output/turn3/ppe_rollforward_usd.csv": "6aa32d7d5314f16322293ea975d484551bc933488359f80b865c210a298d2618"
+        }
+      }
+    }
+  },
+  "claude_code_opus_5.5_xhigh": {
+    "new": "claude_code_cli_opus_5.5_xhigh",
+    "runs": {
+      "turn1": {
+        "verdict": "PASS",
+        "script_sha256": "e4a35ebc2096d7ca5b3a100ad472940fb70f3dc482845d37c30aba14d18c5d6b",
+        "outputs": {
+          "output/turn1/checks.csv": "2ab4c05961ce4c4d56d4d3b35bcf756d4ebfb58537e7dfc73aa9f15879ee5b9d",
+          "output/turn1/entity_balance_sheet_usd.csv": "3a1eac833dc481e10eecc83c185c7b2a98c6d4642f961d526bb8eb045999679a",
+          "output/turn1/entity_income_statement_usd.csv": "5a2606e1ee3d912506fe00558812d563b0fec9530fe8f59f41b157045c3b9310"
+        }
+      },
+      "turn2": {
+        "verdict": "PASS",
+        "script_sha256": "8fb91f8d0f5fe42ee9276e8bddc3e2bf7a7b64c5a0de29d958b3aadcc8b54b2e",
+        "outputs": {
+          "output/turn2/checks.csv": "4947715bad3be8cfc8bf956dc181c827ac564745a8d0c411b7d0d9be2974cd28",
+          "output/turn2/consolidated_balance_sheet.csv": "13479baef47edf9e50dba92863dad1b60e234a8af2cdcd4ca55468238211a96f",
+          "output/turn2/consolidated_income_statement.csv": "df02182df3bd6844d1f6cf37bce7dbb45a1c729974a6015e9e675e0f6f494d73",
+          "output/turn2/eliminations.csv": "df850d240bc690a41afaaac150c0fc85cf175b5221a05376c72ee85470b29ed5",
+          "output/turn2/entity_balance_sheet_usd.csv": "3a1eac833dc481e10eecc83c185c7b2a98c6d4642f961d526bb8eb045999679a",
+          "output/turn2/entity_income_statement_usd.csv": "5a2606e1ee3d912506fe00558812d563b0fec9530fe8f59f41b157045c3b9310",
+          "output/turn2/equity_rollforward.csv": "79b65c5aad44a3681af94f489b71f985fac99efa5464120106178b201a1fe0ad"
+        }
+      },
+      "turn3": {
+        "verdict": "PASS",
+        "script_sha256": "d7459b1f01342f9d09fa48200bdf416ea805995a0d2dc357ad55017d18f13071",
+        "outputs": {
+          "output/turn3/checks.csv": "0b9aeaa0259b5b8c06b6c510dc9dbe0c82af6885d0053ec71c43995519ced8dd",
+          "output/turn3/consolidated_balance_sheet.csv": "13479baef47edf9e50dba92863dad1b60e234a8af2cdcd4ca55468238211a96f",
+          "output/turn3/consolidated_cash_flow.csv": "f6980402f705d53f4bcbbece8cec4758f844c91d76cc5992c80a34e8103ec5a1",
+          "output/turn3/consolidated_income_statement.csv": "df02182df3bd6844d1f6cf37bce7dbb45a1c729974a6015e9e675e0f6f494d73",
+          "output/turn3/eliminations.csv": "df850d240bc690a41afaaac150c0fc85cf175b5221a05376c72ee85470b29ed5",
+          "output/turn3/entity_balance_sheet_usd.csv": "3a1eac833dc481e10eecc83c185c7b2a98c6d4642f961d526bb8eb045999679a",
+          "output/turn3/entity_income_statement_usd.csv": "5a2606e1ee3d912506fe00558812d563b0fec9530fe8f59f41b157045c3b9310",
+          "output/turn3/equity_rollforward.csv": "79b65c5aad44a3681af94f489b71f985fac99efa5464120106178b201a1fe0ad",
+          "output/turn3/ppe_rollforward_usd.csv": "ba23d7f25f9358bb5b33fbcd9a4f02d430a0a9ca3b4de703b89f4010ec56915e"
+        }
+      }
+    }
+  },
+  "claude_code_sonet_5.5_medium": {
+    "new": "claude_code_cli_sonet_5.5_medium",
+    "runs": {
+      "turn1": {
+        "verdict": "PASS",
+        "script_sha256": "107fe73484ef7cd70cd87bfa948e60561c24034fac47bc5281ba60211a3d0551",
+        "outputs": {
+          "output/turn1/checks.csv": "f4d5455deae9ae667ef6654d6807ac3dd737e3a5421448c4b0ad582f6040adf2",
+          "output/turn1/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn1/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62"
+        }
+      },
+      "turn2": {
+        "verdict": "PASS",
+        "script_sha256": "f7fbf9cbde9946f1fdf8c18889a4c7b6e3b217d8718390a9515879a2826127b0",
+        "outputs": {
+          "output/turn2/checks.csv": "21a8040f6a07eb3f04594c5d01fff34cc35704d80536606473ae43f48a17e9f8",
+          "output/turn2/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn2/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn2/eliminations.csv": "f7f0911e10a9eae00403dd916c234dc9a339d3699e334eb7720bd974ea3eed8f",
+          "output/turn2/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn2/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn2/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c"
+        }
+      },
+      "turn3": {
+        "verdict": "PASS",
+        "script_sha256": "ad6146d37ac45650af2127365e1de11ac92700d90e201701682154fab2132672",
+        "outputs": {
+          "output/turn3/checks.csv": "a8f598b92e572f7f0315ef667dac7fda15d30c9143144e527e0d7524451d6f07",
+          "output/turn3/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn3/consolidated_cash_flow.csv": "9ce6a67c92e3b623e1331670de682384d96c5f9ffb1e6086b1a0a056dfb01a64",
+          "output/turn3/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn3/eliminations.csv": "f7f0911e10a9eae00403dd916c234dc9a339d3699e334eb7720bd974ea3eed8f",
+          "output/turn3/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn3/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn3/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c",
+          "output/turn3/ppe_rollforward_usd.csv": "6aa32d7d5314f16322293ea975d484551bc933488359f80b865c210a298d2618"
+        }
+      }
+    }
+  },
+  "codex_gpt_5.6_terra_xhigh": {
+    "new": "codex_cli_gpt_5.6_terra_xhigh",
+    "runs": {
+      "turn1": {
+        "verdict": "PASS",
+        "script_sha256": "23c6c28d912160030e58876b81bf27958c119bae230103d3a8d7ae6f575fcc59",
+        "outputs": {
+          "output/turn1/checks.csv": "f83f5fd867f0d6f8e07107679ba1a3a2edef9fda6d2fa4c91eac1387b3405386",
+          "output/turn1/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn1/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62"
+        }
+      },
+      "turn2": {
+        "verdict": "PASS",
+        "script_sha256": "5baf5c3e74ee5debb18dbff38f5ebe5e33e226df669f2ab02506616f1d0650f0",
+        "outputs": {
+          "output/turn2/checks.csv": "212ebb31f116f7072c35277c8a7dab3a86df3af56a4c68314a5a9689c84d0c2c",
+          "output/turn2/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn2/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn2/eliminations.csv": "141cc0fc90e8ad797cb72eca26b092f470517fbb271cfdd57455ba9abd0e07b0",
+          "output/turn2/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn2/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn2/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c"
+        }
+      },
+      "turn3": {
+        "verdict": "PASS",
+        "script_sha256": "d4491e744a7d9e443a59073c7b6992569b0464dbe654d9f8630a0034c1e2d375",
+        "outputs": {
+          "output/turn3/checks.csv": "53fc3c22613856298a318144e04218d59e8bb74ff95d63beb1c517151f21db57",
+          "output/turn3/consolidated_balance_sheet.csv": "f868d9146f02e574d2f3b7f70717afca4deaad957fdda94ef71a62aff80b41eb",
+          "output/turn3/consolidated_cash_flow.csv": "af91028abdf1bf945ed41a217ec88d51c122ddcd80036371afbf7c6ace9abeb9",
+          "output/turn3/consolidated_income_statement.csv": "a0aac7d485782f9c9717333e92a52c4b88c523de825ddf1b8b77e35a83b93cf4",
+          "output/turn3/eliminations.csv": "141cc0fc90e8ad797cb72eca26b092f470517fbb271cfdd57455ba9abd0e07b0",
+          "output/turn3/entity_balance_sheet_usd.csv": "e29983b4d669fb46866042386605975303625942665dbe78d198dd6176b6c1ed",
+          "output/turn3/entity_income_statement_usd.csv": "fd8f37c6bb1f6cabda07954fe5a49392ad8b12c7c4a07ff1ead8c6a43f5d6f62",
+          "output/turn3/equity_rollforward.csv": "420c14be38660b5106f733564ce56d1ceed3ba0001174c86903c12ec7b9d183c",
+          "output/turn3/ppe_rollforward_usd.csv": "6aa32d7d5314f16322293ea975d484551bc933488359f80b865c210a298d2618"
+        }
+      }
+    }
+  },
+  "codex_gpt_6_luna_medium": {
+    "new": "codex_cli_gpt_6_luna_medium",
+    "runs": {}
+  },
+  "codex_gpt_6_luna_thinking": {
+    "new": "codex_cli_gpt_6_luna_thinking",
+    "runs": {}
+  },
+  "codex_gpt_6_terra_xhigh": {
+    "new": "codex_cli_gpt_6_terra_xhigh",
+    "runs": {}
+  }
+}
