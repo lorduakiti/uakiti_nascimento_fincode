@@ -28,3 +28,8 @@
 scripts/*/** -text
 # Exception: meta.json files are written by this project.
 scripts/*/meta.json text eol=lf
+
+# The fake model of the runner test and its run (AGENTS.md, section 14): byte for byte, so the
+# script_sha256 in benchmark/log/fake_model_turn1/run_info.json still matches after a checkout.
+scripts/fake_model_turn1.py -text
+benchmark/log/fake_model_turn1/** -text
