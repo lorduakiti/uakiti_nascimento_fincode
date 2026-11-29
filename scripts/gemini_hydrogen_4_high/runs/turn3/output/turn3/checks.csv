@@ -1,0 +1,103 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (2024-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),US01,1546000000.00,1546000000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),UK01,278750000.00,278750000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),DE01,306800000.00,306800000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),FR01,169520000.00,169520000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),BR01,145600000.00,145600000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),JP01,188800000.00,188800000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),US01,1607640000.00,1607640000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),UK01,308870000.00,308870000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),DE01,358857600.00,358857600.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),FR01,209380000.00,209380000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),BR01,163536987.30,163536987.30,0.00,PASS
+Translated balance sheet balances (2025-12-31),JP01,201025500.00,201025500.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,US01,0.00,0.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,UK01,-25000000.00,-25000000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,DE01,-22160000.00,-22160000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,FR01,-14480000.00,-14480000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,BR01,-41000000.00,-41000000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,JP01,-42240000.00,-42240000.00,0.00,PASS
+2025 dividends in TB match equity events (LC),US01,80000000.00,80000000.00,0.00,PASS
+2025 dividends in TB match equity events (LC),UK01,20000000.00,20000000.00,0.00,PASS
+2025 dividends in TB match equity events (LC),DE01,0.00,0.00,0.00,PASS
+2025 dividends in TB match equity events (LC),FR01,0.00,0.00,0.00,PASS
+2025 dividends in TB match equity events (LC),BR01,0.00,0.00,0.00,PASS
+2025 dividends in TB match equity events (LC),JP01,1600000000.00,1600000000.00,0.00,PASS
+Elimination nets to zero: Intercompany loan (2024-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries (2024-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany loan (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany interest (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany sales of goods (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany dividends (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+IC loan receivable equals payable (2024-12-31),GROUP,50000000.00,50000000.00,0.00,PASS
+Investment in subsidiaries equals sub share capital (2024-12-31),GROUP,496000000.00,496000000.00,0.00,PASS
+IC loan receivable equals payable (2025-12-31),GROUP,50000000.00,50000000.00,0.00,PASS
+Investment in subsidiaries equals sub share capital (2025-12-31),GROUP,506200000.00,506200000.00,0.00,PASS
+IC interest income equals IC interest expense (2025),GROUP,4000000.00,4000000.00,0.00,PASS
+IC revenue equals IC purchases in COGS (2025),GROUP,110000000.00,110000000.00,0.00,PASS
+IC dividend income equals sub dividends to parent (2025),GROUP,38280000.00,38280000.00,0.00,PASS
+Consolidated balance sheet balances (2024-12-31),GROUP,2089470000.00,2089470000.00,0.00,PASS
+Consolidated balance sheet balances (2025-12-31),GROUP,2293110087.30,2293110087.30,0.00,PASS
+Equity roll-forward closing matches BS: Share capital,GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing matches BS: Retained earnings,GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing matches BS: Accumulated other comprehensive income,GROUP,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing matches BS: Total equity,GROUP,1289922587.30,1289922587.30,0.00,PASS
+Cash flow: Operating + Investing + Financing + FX = Net change,GROUP,52978837.30,52978837.30,0.00,PASS
+Cash flow: Beginning cash + Net change = Ending cash,GROUP,385698837.30,385698837.30,0.00,PASS
+Cash flow: Beginning cash equals 2024-12-31 consolidated BS cash,GROUP,332720000.00,332720000.00,0.00,PASS
+Cash flow: Ending cash equals 2025-12-31 consolidated BS cash,GROUP,385698837.30,385698837.30,0.00,PASS
+PP&E LC gross roll-forward reconciles,US01,970000000.00,970000000.00,0.00,PASS
+PP&E LC accumulated depreciation roll-forward reconciles,US01,-410000000.00,-410000000.00,0.00,PASS
+PP&E LC gross roll-forward reconciles,UK01,200000000.00,200000000.00,0.00,PASS
+PP&E LC accumulated depreciation roll-forward reconciles,UK01,-75000000.00,-75000000.00,0.00,PASS
+PP&E LC gross roll-forward reconciles,DE01,290000000.00,290000000.00,0.00,PASS
+PP&E LC accumulated depreciation roll-forward reconciles,DE01,-112000000.00,-112000000.00,0.00,PASS
+PP&E LC gross roll-forward reconciles,FR01,155000000.00,155000000.00,0.00,PASS
+PP&E LC accumulated depreciation roll-forward reconciles,FR01,-62000000.00,-62000000.00,0.00,PASS
+PP&E LC gross roll-forward reconciles,BR01,790000000.00,790000000.00,0.00,PASS
+PP&E LC accumulated depreciation roll-forward reconciles,BR01,-240000000.00,-240000000.00,0.00,PASS
+PP&E LC gross roll-forward reconciles,JP01,24500000000.00,24500000000.00,0.00,PASS
+PP&E LC accumulated depreciation roll-forward reconciles,JP01,-9800000000.00,-9800000000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Gross cost,US01,970000000.00,970000000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Accumulated depreciation,US01,-410000000.00,-410000000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Net book value,US01,560000000.00,560000000.00,0.00,PASS
+PP&E closing NBV matches 2025-12-31 balance sheet,US01,560000000.00,560000000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Gross cost,UK01,268000000.00,268000000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Accumulated depreciation,UK01,-100500000.00,-100500000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Net book value,UK01,167500000.00,167500000.00,0.00,PASS
+PP&E closing NBV matches 2025-12-31 balance sheet,UK01,167500000.00,167500000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Gross cost,DE01,336400000.00,336400000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Accumulated depreciation,DE01,-129920000.00,-129920000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Net book value,DE01,206480000.00,206480000.00,0.00,PASS
+PP&E closing NBV matches 2025-12-31 balance sheet,DE01,206480000.00,206480000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Gross cost,FR01,179800000.00,179800000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Accumulated depreciation,FR01,-71920000.00,-71920000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Net book value,FR01,107880000.00,107880000.00,0.00,PASS
+PP&E closing NBV matches 2025-12-31 balance sheet,FR01,107880000.00,107880000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Gross cost,BR01,123437500.00,123437500.00,0.00,PASS
+PP&E USD roll-forward reconciles: Accumulated depreciation,BR01,-37500000.00,-37500000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Net book value,BR01,85937500.00,85937500.00,0.00,PASS
+PP&E closing NBV matches 2025-12-31 balance sheet,BR01,85937500.00,85937500.00,0.00,PASS
+PP&E USD roll-forward reconciles: Gross cost,JP01,159250000.00,159250000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Accumulated depreciation,JP01,-63700000.00,-63700000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Net book value,JP01,95550000.00,95550000.00,0.00,PASS
+PP&E closing NBV matches 2025-12-31 balance sheet,JP01,95550000.00,95550000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Gross cost,GROUP,2036887500.00,2036887500.00,0.00,PASS
+PP&E USD roll-forward reconciles: Accumulated depreciation,GROUP,-813540000.00,-813540000.00,0.00,PASS
+PP&E USD roll-forward reconciles: Net book value,GROUP,1223347500.00,1223347500.00,0.00,PASS
+PP&E closing NBV matches 2025-12-31 balance sheet,GROUP,1223347500.00,1223347500.00,0.00,PASS
+GROUP PP&E additions match negative CapEx on cash flow statement,GROUP,176995600.00,176995600.00,0.00,PASS
+GROUP PP&E depreciation matches consolidated income statement,GROUP,-138790400.00,-138790400.00,0.00,PASS

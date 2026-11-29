@@ -1,0 +1,98 @@
+=== Translated Balance Sheet at 2024-12-31 (USD) ===
+line_item                          |          US01 |         UK01 |         DE01 |         FR01 |         BR01 |         JP01
+-----------------------------------+---------------+--------------+--------------+--------------+--------------+-------------
+Cash and cash equivalents          |  180000000.00 |  50000000.00 |  31200000.00 |  18720000.00 |  14400000.00 |  38400000.00
+Trade receivables                  |  150000000.00 |  43750000.00 |  46800000.00 |  31200000.00 |  25600000.00 |  35200000.00
+Inventories                        |  120000000.00 |  35000000.00 |  52000000.00 |  26000000.00 |  22400000.00 |  25600000.00
+Property plant and equipment - net |  550000000.00 | 150000000.00 | 176800000.00 |  93600000.00 |  83200000.00 |  89600000.00
+Investment in subsidiaries         |  496000000.00 |         0.00 |         0.00 |         0.00 |         0.00 |         0.00
+Intercompany loan receivable       |   50000000.00 |         0.00 |         0.00 |         0.00 |         0.00 |         0.00
+Total assets                       | 1546000000.00 | 278750000.00 | 306800000.00 | 169520000.00 | 145600000.00 | 188800000.00
+Trade payables                     |  110000000.00 |  37500000.00 |  41600000.00 |  22880000.00 |  19200000.00 |  28800000.00
+Income taxes payable               |   20000000.00 |   6250000.00 |   4160000.00 |   3120000.00 |   2400000.00 |   3840000.00
+Long-term debt                     |  600000000.00 |         0.00 |  83200000.00 |         0.00 |         0.00 |  38400000.00
+Intercompany loan payable          |          0.00 |         0.00 |         0.00 |         0.00 |  50000000.00 |         0.00
+Total liabilities                  |  730000000.00 |  43750000.00 | 128960000.00 |  26000000.00 |  71600000.00 |  71040000.00
+Share capital                      |  400000000.00 | 120000000.00 | 120000000.00 |  66000000.00 | 100000000.00 |  90000000.00
+Retained earnings                  |  416000000.00 | 140000000.00 |  80000000.00 |  92000000.00 |  15000000.00 |  70000000.00
+Cumulative translation adjustment  |          0.00 | -25000000.00 | -22160000.00 | -14480000.00 | -41000000.00 | -42240000.00
+Total equity                       |  816000000.00 | 235000000.00 | 177840000.00 | 143520000.00 |  74000000.00 | 117760000.00
+Total liabilities and equity       | 1546000000.00 | 278750000.00 | 306800000.00 | 169520000.00 | 145600000.00 | 188800000.00
+
+=== Translated Balance Sheet at 2025-12-31 (USD) ===
+line_item                          |          US01 |         UK01 |         DE01 |         FR01 |         BR01 |         JP01
+-----------------------------------+---------------+--------------+--------------+--------------+--------------+-------------
+Cash and cash equivalents          |  201440000.00 |  50250000.00 |  31737600.00 |  36540000.00 |  25255737.30 |  40475500.00
+Trade receivables                  |  162000000.00 |  50920000.00 |  56840000.00 |  37120000.00 |  28125000.00 |  37700000.00
+Inventories                        |  128000000.00 |  40200000.00 |  63800000.00 |  27840000.00 |  24218750.00 |  27300000.00
+Property plant and equipment - net |  560000000.00 | 167500000.00 | 206480000.00 | 107880000.00 |  85937500.00 |  95550000.00
+Investment in subsidiaries         |  506200000.00 |         0.00 |         0.00 |         0.00 |         0.00 |         0.00
+Intercompany loan receivable       |   50000000.00 |         0.00 |         0.00 |         0.00 |         0.00 |         0.00
+Total assets                       | 1607640000.00 | 308870000.00 | 358857600.00 | 209380000.00 | 163536987.30 | 201025500.00
+Trade payables                     |  116000000.00 |  41540000.00 |  49880000.00 |  23780000.00 |  20312500.00 |  30225000.00
+Income taxes payable               |   22000000.00 |   7035000.00 |   5220000.00 |   3770000.00 |   2500000.00 |   4225000.00
+Long-term debt                     |  550000000.00 |         0.00 |  81200000.00 |         0.00 |         0.00 |  45500000.00
+Intercompany loan payable          |          0.00 |         0.00 |         0.00 |         0.00 |  50000000.00 |         0.00
+Total liabilities                  |  688000000.00 |  48575000.00 | 136300000.00 |  27550000.00 |  72812500.00 |  79950000.00
+Share capital                      |  400000000.00 | 120000000.00 | 120000000.00 |  66000000.00 | 110200000.00 |  90000000.00
+Retained earnings                  |  519640000.00 | 146725000.00 | 102946000.00 | 112625000.00 |  24525120.00 |  71360900.00
+Cumulative translation adjustment  |          0.00 |  -6430000.00 |   -388400.00 |   3205000.00 | -44000632.70 | -40285400.00
+Total equity                       |  919640000.00 | 260295000.00 | 222557600.00 | 181830000.00 |  90724487.30 | 121075500.00
+Total liabilities and equity       | 1607640000.00 | 308870000.00 | 358857600.00 | 209380000.00 | 163536987.30 | 201025500.00
+
+=== Translated 2025 Income Statement (USD) ===
+line_item                                   |          US01 |          UK01 |          DE01 |          FR01 |          BR01 |          JP01
+--------------------------------------------+---------------+---------------+---------------+---------------+---------------+--------------
+Revenue - third parties                     | 1200000000.00 |  416000000.00 |  462000000.00 |  286000000.00 |  262144000.00 |  268000000.00
+Revenue - intercompany                      |  110000000.00 |          0.00 |          0.00 |          0.00 |          0.00 |          0.00
+Cost of goods sold                          | -780000000.00 | -260000000.00 | -319000000.00 | -192500000.00 | -183500800.00 | -180900000.00
+Selling general and administrative expenses | -260000000.00 |  -91000000.00 |  -82500000.00 |  -52800000.00 |  -49152000.00 |  -56950000.00
+Depreciation expense                        |  -60000000.00 |  -19500000.00 |  -24200000.00 |  -13200000.00 |   -9830400.00 |  -12060000.00
+Interest income - intercompany              |    4000000.00 |          0.00 |          0.00 |          0.00 |          0.00 |          0.00
+Interest expense - external                 |  -30000000.00 |          0.00 |   -3520000.00 |          0.00 |          0.00 |    -603000.00
+Interest expense - intercompany             |          0.00 |          0.00 |          0.00 |          0.00 |   -4000000.00 |          0.00
+Foreign exchange transaction gain (loss)    |          0.00 |          0.00 |          0.00 |          0.00 |   -1228800.00 |          0.00
+Dividend income - intercompany              |   38280000.00 |          0.00 |          0.00 |          0.00 |          0.00 |          0.00
+Income tax expense                          |  -38640000.00 |  -11375000.00 |   -9834000.00 |   -6875000.00 |   -4906880.00 |   -5246100.00
+Net income                                  |  183640000.00 |   34125000.00 |   22946000.00 |   20625000.00 |    9525120.00 |   12240900.00
+
+=== Validation Checks ===
+check                                            | entity_id |      expected |        actual | difference | status
+-------------------------------------------------+-----------+---------------+---------------+------------+-------
+Trial balance sums to zero (2024-12-31)          | US01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2024-12-31)          | UK01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2024-12-31)          | DE01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2024-12-31)          | FR01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2024-12-31)          | BR01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2024-12-31)          | JP01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2025-12-31)          | US01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2025-12-31)          | UK01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2025-12-31)          | DE01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2025-12-31)          | FR01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2025-12-31)          | BR01      |          0.00 |          0.00 |       0.00 | PASS  
+Trial balance sums to zero (2025-12-31)          | JP01      |          0.00 |          0.00 |       0.00 | PASS  
+Translated balance sheet balances (2024-12-31)   | US01      | 1546000000.00 | 1546000000.00 |       0.00 | PASS  
+Translated balance sheet balances (2024-12-31)   | UK01      |  278750000.00 |  278750000.00 |       0.00 | PASS  
+Translated balance sheet balances (2024-12-31)   | DE01      |  306800000.00 |  306800000.00 |       0.00 | PASS  
+Translated balance sheet balances (2024-12-31)   | FR01      |  169520000.00 |  169520000.00 |       0.00 | PASS  
+Translated balance sheet balances (2024-12-31)   | BR01      |  145600000.00 |  145600000.00 |       0.00 | PASS  
+Translated balance sheet balances (2024-12-31)   | JP01      |  188800000.00 |  188800000.00 |       0.00 | PASS  
+Translated balance sheet balances (2025-12-31)   | US01      | 1607640000.00 | 1607640000.00 |       0.00 | PASS  
+Translated balance sheet balances (2025-12-31)   | UK01      |  308870000.00 |  308870000.00 |       0.00 | PASS  
+Translated balance sheet balances (2025-12-31)   | DE01      |  358857600.00 |  358857600.00 |       0.00 | PASS  
+Translated balance sheet balances (2025-12-31)   | FR01      |  209380000.00 |  209380000.00 |       0.00 | PASS  
+Translated balance sheet balances (2025-12-31)   | BR01      |  163536987.30 |  163536987.30 |       0.00 | PASS  
+Translated balance sheet balances (2025-12-31)   | JP01      |  201025500.00 |  201025500.00 |       0.00 | PASS  
+2024-12-31 CTA matches opening translated equity | US01      |          0.00 |          0.00 |       0.00 | PASS  
+2024-12-31 CTA matches opening translated equity | UK01      |  -25000000.00 |  -25000000.00 |       0.00 | PASS  
+2024-12-31 CTA matches opening translated equity | DE01      |  -22160000.00 |  -22160000.00 |       0.00 | PASS  
+2024-12-31 CTA matches opening translated equity | FR01      |  -14480000.00 |  -14480000.00 |       0.00 | PASS  
+2024-12-31 CTA matches opening translated equity | BR01      |  -41000000.00 |  -41000000.00 |       0.00 | PASS  
+2024-12-31 CTA matches opening translated equity | JP01      |  -42240000.00 |  -42240000.00 |       0.00 | PASS  
+2025 dividends in TB match equity events (LC)    | US01      |   80000000.00 |   80000000.00 |       0.00 | PASS  
+2025 dividends in TB match equity events (LC)    | UK01      |   20000000.00 |   20000000.00 |       0.00 | PASS  
+2025 dividends in TB match equity events (LC)    | DE01      |          0.00 |          0.00 |       0.00 | PASS  
+2025 dividends in TB match equity events (LC)    | FR01      |          0.00 |          0.00 |       0.00 | PASS  
+2025 dividends in TB match equity events (LC)    | BR01      |          0.00 |          0.00 |       0.00 | PASS  
+2025 dividends in TB match equity events (LC)    | JP01      | 1600000000.00 | 1600000000.00 |       0.00 | PASS  
+

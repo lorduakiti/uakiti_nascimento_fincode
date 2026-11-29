@@ -1,0 +1,57 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (2024-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2024-12-31),JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (2025-12-31),JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),US01,1546000000.00,1546000000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),UK01,278750000.00,278750000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),DE01,306800000.00,306800000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),FR01,169520000.00,169520000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),BR01,145600000.00,145600000.00,0.00,PASS
+Translated balance sheet balances (2024-12-31),JP01,188800000.00,188800000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),US01,1607640000.00,1607640000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),UK01,308870000.00,308870000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),DE01,358857600.00,358857600.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),FR01,209380000.00,209380000.00,0.00,PASS
+Translated balance sheet balances (2025-12-31),BR01,163536987.30,163536987.30,0.00,PASS
+Translated balance sheet balances (2025-12-31),JP01,201025500.00,201025500.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,US01,0.00,0.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,UK01,-25000000.00,-25000000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,DE01,-22160000.00,-22160000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,FR01,-14480000.00,-14480000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,BR01,-41000000.00,-41000000.00,0.00,PASS
+2024-12-31 CTA matches opening translated equity,JP01,-42240000.00,-42240000.00,0.00,PASS
+2025 dividends in TB match equity events (LC),US01,80000000.00,80000000.00,0.00,PASS
+2025 dividends in TB match equity events (LC),UK01,20000000.00,20000000.00,0.00,PASS
+2025 dividends in TB match equity events (LC),DE01,0.00,0.00,0.00,PASS
+2025 dividends in TB match equity events (LC),FR01,0.00,0.00,0.00,PASS
+2025 dividends in TB match equity events (LC),BR01,0.00,0.00,0.00,PASS
+2025 dividends in TB match equity events (LC),JP01,1600000000.00,1600000000.00,0.00,PASS
+Elimination nets to zero: Intercompany loan (2024-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries (2024-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany loan (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany interest (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany sales of goods (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany dividends (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries (2025-12-31),GROUP,0.00,0.00,0.00,PASS
+IC loan receivable equals payable (2024-12-31),GROUP,50000000.00,50000000.00,0.00,PASS
+Investment in subsidiaries equals sub share capital (2024-12-31),GROUP,496000000.00,496000000.00,0.00,PASS
+IC loan receivable equals payable (2025-12-31),GROUP,50000000.00,50000000.00,0.00,PASS
+Investment in subsidiaries equals sub share capital (2025-12-31),GROUP,506200000.00,506200000.00,0.00,PASS
+IC interest income equals IC interest expense (2025),GROUP,4000000.00,4000000.00,0.00,PASS
+IC revenue equals IC purchases in COGS (2025),GROUP,110000000.00,110000000.00,0.00,PASS
+IC dividend income equals sub dividends to parent (2025),GROUP,38280000.00,38280000.00,0.00,PASS
+Consolidated balance sheet balances (2024-12-31),GROUP,2089470000.00,2089470000.00,0.00,PASS
+Consolidated balance sheet balances (2025-12-31),GROUP,2293110087.30,2293110087.30,0.00,PASS
+Equity roll-forward closing matches BS: Share capital,GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing matches BS: Retained earnings,GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing matches BS: Accumulated other comprehensive income,GROUP,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing matches BS: Total equity,GROUP,1289922587.30,1289922587.30,0.00,PASS
