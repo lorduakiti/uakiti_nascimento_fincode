@@ -1,0 +1,96 @@
+check,entity_id,expected,actual,difference,status
+TB sums to zero at 2024-12-31,US01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,US01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),US01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,US01,1546000000.0000,1546000000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,US01,1607640000.0000,1607640000.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,US01,0.0000,0.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,US01,416000000.0000,416000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,US01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,US01,80000000.0000,80000000.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,US01,919640000.0000,919640000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,UK01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,UK01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),UK01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,UK01,278750000.0000,278750000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,UK01,308870000.0000,308870000.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,UK01,-25000000.0000,-25000000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,UK01,108000000.0000,108000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,UK01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,UK01,20000000.0000,20000000.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,UK01,194250000.0000,194250000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,DE01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,DE01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),DE01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,DE01,306800000.0000,306800000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,DE01,358857600.0000,358857600.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,DE01,-22160000.0000,-22160000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,DE01,71000000.0000,71000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,DE01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,DE01,0.0000,0.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,DE01,191860000.0000,191860000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,FR01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,FR01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),FR01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,FR01,169520000.0000,169520000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,FR01,209380000.0000,209380000.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,FR01,-14480000.0000,-14480000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,FR01,78000000.0000,78000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,FR01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,FR01,0.0000,0.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,FR01,156750000.0000,156750000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,BR01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,BR01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),BR01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,BR01,145600000.0000,145600000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,BR01,163536987.3047,163536987.3047,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,BR01,-41000000.0000,-41000000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,BR01,62500000.0000,62500000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,BR01,60000000.0000,60000000.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,BR01,0.0000,0.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,BR01,580636718.7500,580636718.7500,0.0000,PASS
+TB sums to zero at 2024-12-31,JP01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,JP01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),JP01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,JP01,188800000.0000,188800000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,JP01,201025500.0000,201025500.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,JP01,-42240000.0000,-42240000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,JP01,8400000000.0000,8400000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,JP01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,JP01,1600000000.0000,1600000000.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,JP01,18627000000.0000,18627000000.0000,0.0000,PASS
+IC loan receivable (creditor) = IC balance file at 2024-12-31,US01,50000000.0000,50000000.0000,0.0000,PASS
+IC loan payable (debtor) = IC balance file at 2024-12-31,BR01,50000000.0000,50000000.0000,0.0000,PASS
+IC loan receivable (creditor) = IC balance file at 2025-12-31,US01,50000000.0000,50000000.0000,0.0000,PASS
+IC loan payable (debtor) = IC balance file at 2025-12-31,BR01,50000000.0000,50000000.0000,0.0000,PASS
+IC INTEREST recorded by seller = IC file (average rate),US01,4000000.0000,4000000.0000,0.0000,PASS
+IC SALE_OF_GOODS recorded by seller = IC file (average rate),US01,110000000.0000,110000000.0000,0.0000,PASS
+IC INTEREST recorded by buyer = -IC file (average rate),BR01,-4000000.0000,-4000000.0000,0.0000,PASS
+Dividend income (7300) = intercompany dividends paid (spot),US01,38280000.0000,38280000.0000,0.0000,PASS
+Increase in investment in subsidiaries = contributions paid (spot),US01,10200000.0000,10200000.0000,0.0000,PASS
+Investment in subsidiaries = subsidiaries' share capital at 2024-12-31,US01,496000000.0000,496000000.0000,0.0000,PASS
+Investment in subsidiaries = subsidiaries' share capital at 2025-12-31,US01,506200000.0000,506200000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,US01,550000000.0000,550000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,US01,560000000.0000,560000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,US01,-60000000.0000,-60000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,US01,70000000.0000,70000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,UK01,120000000.0000,120000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,UK01,125000000.0000,125000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,UK01,-15000000.0000,-15000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,UK01,20000000.0000,20000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,DE01,170000000.0000,170000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,DE01,178000000.0000,178000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,DE01,-22000000.0000,-22000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,DE01,30000000.0000,30000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,FR01,90000000.0000,90000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,FR01,93000000.0000,93000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,FR01,-12000000.0000,-12000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,FR01,15000000.0000,15000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,BR01,520000000.0000,520000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,BR01,550000000.0000,550000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,BR01,-60000000.0000,-60000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,BR01,90000000.0000,90000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,JP01,14000000000.0000,14000000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,JP01,14700000000.0000,14700000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,JP01,-1800000000.0000,-1800000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,JP01,2500000000.0000,2500000000.0000,0.0000,PASS

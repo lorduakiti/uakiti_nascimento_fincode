@@ -1,8 +1,8 @@
 {
-  "model_folder": "claude_code_haiku_5.5_medium",
+  "model_folder": "claude_code_cli_haiku_5.5_medium",
   "vendor": "Anthropic",
   "model_name": "Claude Haiku 5.5",
-  "interface": "Claude Code",
+  "interface": "Claude Code CLI",
   "provider": "Anthropic",
   "model_id": "claude-haiku-5-5",
   "reasoning": "medium",

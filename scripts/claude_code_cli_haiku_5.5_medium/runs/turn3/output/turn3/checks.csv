@@ -1,0 +1,188 @@
+check,entity_id,expected,actual,difference,status
+TB sums to zero at 2024-12-31,US01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,US01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),US01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,US01,1546000000.0000,1546000000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,US01,1607640000.0000,1607640000.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,US01,0.0000,0.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,US01,416000000.0000,416000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,US01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,US01,80000000.0000,80000000.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,US01,919640000.0000,919640000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,UK01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,UK01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),UK01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,UK01,278750000.0000,278750000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,UK01,308870000.0000,308870000.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,UK01,-25000000.0000,-25000000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,UK01,108000000.0000,108000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,UK01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,UK01,20000000.0000,20000000.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,UK01,194250000.0000,194250000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,DE01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,DE01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),DE01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,DE01,306800000.0000,306800000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,DE01,358857600.0000,358857600.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,DE01,-22160000.0000,-22160000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,DE01,71000000.0000,71000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,DE01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,DE01,0.0000,0.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,DE01,191860000.0000,191860000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,FR01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,FR01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),FR01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,FR01,169520000.0000,169520000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,FR01,209380000.0000,209380000.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,FR01,-14480000.0000,-14480000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,FR01,78000000.0000,78000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,FR01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,FR01,0.0000,0.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,FR01,156750000.0000,156750000.0000,0.0000,PASS
+TB sums to zero at 2024-12-31,BR01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,BR01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),BR01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,BR01,145600000.0000,145600000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,BR01,163536987.3047,163536987.3047,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,BR01,-41000000.0000,-41000000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,BR01,62500000.0000,62500000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,BR01,60000000.0000,60000000.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,BR01,0.0000,0.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,BR01,580636718.7500,580636718.7500,0.0000,PASS
+TB sums to zero at 2024-12-31,JP01,0.0000,0.0000,0.0000,PASS
+TB sums to zero at 2025-12-31,JP01,0.0000,0.0000,0.0000,PASS
+TB currency equals functional currency (mismatched rows),JP01,0.0000,0.0000,0.0000,PASS
+Translated balance sheet balances at 2024-12-31,JP01,188800000.0000,188800000.0000,0.0000,PASS
+Translated balance sheet balances at 2025-12-31,JP01,201025500.0000,201025500.0000,0.0000,PASS
+CTA at 2024-12-31 vs CTA in opening translated equity file,JP01,-42240000.0000,-42240000.0000,0.0000,PASS
+Retained earnings in TB (3100) unchanged from opening,JP01,8400000000.0000,8400000000.0000,0.0000,PASS
+Share capital movement in TB (3000) = equity contributions,JP01,0.0000,0.0000,0.0000,PASS
+Dividends declared in TB (3150) = dividend events,JP01,1600000000.0000,1600000000.0000,0.0000,PASS
+LC net assets: opening + NI + contributions - dividends = closing,JP01,18627000000.0000,18627000000.0000,0.0000,PASS
+IC loan receivable (creditor) = IC balance file at 2024-12-31,US01,50000000.0000,50000000.0000,0.0000,PASS
+IC loan payable (debtor) = IC balance file at 2024-12-31,BR01,50000000.0000,50000000.0000,0.0000,PASS
+IC loan receivable (creditor) = IC balance file at 2025-12-31,US01,50000000.0000,50000000.0000,0.0000,PASS
+IC loan payable (debtor) = IC balance file at 2025-12-31,BR01,50000000.0000,50000000.0000,0.0000,PASS
+IC INTEREST recorded by seller = IC file (average rate),US01,4000000.0000,4000000.0000,0.0000,PASS
+IC SALE_OF_GOODS recorded by seller = IC file (average rate),US01,110000000.0000,110000000.0000,0.0000,PASS
+IC INTEREST recorded by buyer = -IC file (average rate),BR01,-4000000.0000,-4000000.0000,0.0000,PASS
+Dividend income (7300) = intercompany dividends paid (spot),US01,38280000.0000,38280000.0000,0.0000,PASS
+Increase in investment in subsidiaries = contributions paid (spot),US01,10200000.0000,10200000.0000,0.0000,PASS
+Investment in subsidiaries = subsidiaries' share capital at 2024-12-31,US01,496000000.0000,496000000.0000,0.0000,PASS
+Investment in subsidiaries = subsidiaries' share capital at 2025-12-31,US01,506200000.0000,506200000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,US01,550000000.0000,550000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,US01,560000000.0000,560000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,US01,-60000000.0000,-60000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,US01,70000000.0000,70000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,UK01,120000000.0000,120000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,UK01,125000000.0000,125000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,UK01,-15000000.0000,-15000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,UK01,20000000.0000,20000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,DE01,170000000.0000,170000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,DE01,178000000.0000,178000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,DE01,-22000000.0000,-22000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,DE01,30000000.0000,30000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,FR01,90000000.0000,90000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,FR01,93000000.0000,93000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,FR01,-12000000.0000,-12000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,FR01,15000000.0000,15000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,BR01,520000000.0000,520000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,BR01,550000000.0000,550000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,BR01,-60000000.0000,-60000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,BR01,90000000.0000,90000000.0000,0.0000,PASS
+PP&E roll-forward opening net = TB at opening,JP01,14000000000.0000,14000000000.0000,0.0000,PASS
+PP&E roll-forward closing net = TB at closing,JP01,14700000000.0000,14700000000.0000,0.0000,PASS
+Depreciation expense (6100) = roll-forward depreciation,JP01,-1800000000.0000,-1800000000.0000,0.0000,PASS
+Additions in roll-forward = increase in gross PP&E in TB,JP01,2500000000.0000,2500000000.0000,0.0000,PASS
+Elimination entry '1 Intercompany loan' nets to zero at 2024-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Elimination entry '1 Intercompany loan' nets to zero at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Elimination entry '2 Intercompany interest' nets to zero at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Elimination entry '3 Intercompany sales of goods' nets to zero at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Elimination entry '4 Intercompany dividends' nets to zero at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Elimination entry '5 Investment in subsidiaries' nets to zero at 2024-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Elimination entry '5 Investment in subsidiaries' nets to zero at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Consolidated balance sheet balances at 2024-12-31,GROUP,2089470000.0000,2089470000.0000,0.0000,PASS
+Intercompany loan receivable is zero after elimination at 2024-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Intercompany loan payable is zero after elimination at 2024-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Investment in subsidiaries is zero after elimination at 2024-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Consolidated balance sheet balances at 2025-12-31,GROUP,2293110087.3047,2293110087.3047,0.0000,PASS
+Intercompany loan receivable is zero after elimination at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Intercompany loan payable is zero after elimination at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Investment in subsidiaries is zero after elimination at 2025-12-31,GROUP,0.0000,0.0000,0.0000,PASS
+Revenue - intercompany is zero after elimination,GROUP,0.0000,0.0000,0.0000,PASS
+Interest income - intercompany is zero after elimination,GROUP,0.0000,0.0000,0.0000,PASS
+Interest expense - intercompany is zero after elimination,GROUP,0.0000,0.0000,0.0000,PASS
+Dividend income - intercompany is zero after elimination,GROUP,0.0000,0.0000,0.0000,PASS
+Consolidated net income = entity net income - intragroup dividends,GROUP,244822020.0000,244822020.0000,0.0000,PASS
+Interest elimination = IC interest in IC transactions file,GROUP,4000000.0000,4000000.0000,0.0000,PASS
+Sales elimination = IC sales in IC transactions file,GROUP,110000000.0000,110000000.0000,0.0000,PASS
+Dividend elimination = intercompany dividend income (7300),GROUP,38280000.0000,38280000.0000,0.0000,PASS
+IC sales invoiced in buyer's functional currency (mismatched rows),GROUP,0.0000,0.0000,0.0000,PASS
+Equity roll-forward closing Share capital = consolidated balance sheet at 2025-12-31,GROUP,400000000.0000,400000000.0000,0.0000,PASS
+Equity roll-forward closing Retained earnings = consolidated balance sheet at 2025-12-31,GROUP,977822020.0000,977822020.0000,0.0000,PASS
+Equity roll-forward closing Accumulated other comprehensive income = consolidated balance sheet at 2025-12-31,GROUP,-87899432.6953,-87899432.6953,0.0000,PASS
+Equity roll-forward closing Total equity = consolidated balance sheet at 2025-12-31,GROUP,1289922587.3047,1289922587.3047,0.0000,PASS
+Consolidated dividends = dividends paid to external shareholders,GROUP,-80000000.0000,-80000000.0000,0.0000,PASS
+Operating + investing + financing + FX effect = net change in BS cash,GROUP,52978837.3047,52978837.3047,0.0000,PASS
+Cash at beginning + net change = consolidated balance-sheet cash,GROUP,385698837.3047,385698837.3047,0.0000,PASS
+Operating cash flow = entity operating cash flows - intragroup dividends,GROUP,353499060.0000,353499060.0000,0.0000,PASS
+Depreciation add-back = consolidated depreciation expense,GROUP,138790400.0000,138790400.0000,0.0000,PASS
+Dividends paid to shareholders = consolidated dividends declared,GROUP,-80000000.0000,-80000000.0000,0.0000,PASS
+Capital expenditures = PP&E additions (USD),GROUP,-176995600.0000,-176995600.0000,0.0000,PASS
+Entity cash flows (LC) reconcile to change in cash,US01,21440000.0000,21440000.0000,0.0000,PASS
+Entity translated cash = opening cash + translated flows + FX effect,US01,201440000.0000,201440000.0000,0.0000,PASS
+FX loss on IC loan = change in IC loan payable (LC),US01,0.0000,0.0000,0.0000,PASS
+Entity cash flows (LC) reconcile to change in cash,UK01,-2500000.0000,-2500000.0000,0.0000,PASS
+Entity translated cash = opening cash + translated flows + FX effect,UK01,50250000.0000,50250000.0000,0.0000,PASS
+FX loss on IC loan = change in IC loan payable (LC),UK01,0.0000,0.0000,0.0000,PASS
+Entity cash flows (LC) reconcile to change in cash,DE01,-2640000.0000,-2640000.0000,0.0000,PASS
+Entity translated cash = opening cash + translated flows + FX effect,DE01,31737600.0000,31737600.0000,0.0000,PASS
+FX loss on IC loan = change in IC loan payable (LC),DE01,0.0000,0.0000,0.0000,PASS
+Entity cash flows (LC) reconcile to change in cash,FR01,13500000.0000,13500000.0000,0.0000,PASS
+Entity translated cash = opening cash + translated flows + FX effect,FR01,36540000.0000,36540000.0000,0.0000,PASS
+FX loss on IC loan = change in IC loan payable (LC),FR01,0.0000,0.0000,0.0000,PASS
+Entity cash flows (LC) reconcile to change in cash,BR01,71636718.7500,71636718.7500,0.0000,PASS
+Entity translated cash = opening cash + translated flows + FX effect,BR01,25255737.3047,25255737.3047,0.0000,PASS
+FX loss on IC loan = change in IC loan payable (LC),BR01,7500000.0000,7500000.0000,0.0000,PASS
+Entity cash flows (LC) reconcile to change in cash,JP01,227000000.0000,227000000.0000,0.0000,PASS
+Entity translated cash = opening cash + translated flows + FX effect,JP01,40475500.0000,40475500.0000,0.0000,PASS
+FX loss on IC loan = change in IC loan payable (LC),JP01,0.0000,0.0000,0.0000,PASS
+PP&E roll-forward gross closing = TB closing gross (USD),US01,970000000.0000,970000000.0000,0.0000,PASS
+PP&E roll-forward accumulated depreciation closing = TB (USD),US01,-410000000.0000,-410000000.0000,0.0000,PASS
+PP&E net book value opening = balance sheet 2024-12-31,US01,550000000.0000,550000000.0000,0.0000,PASS
+PP&E net book value closing = balance sheet 2025-12-31,US01,560000000.0000,560000000.0000,0.0000,PASS
+PP&E depreciation (USD) = depreciation expense (IS),US01,-60000000.0000,-60000000.0000,0.0000,PASS
+PP&E disposals = 0 (none in 2025; not modelled),US01,0.0000,0.0000,0.0000,PASS
+PP&E roll-forward gross closing = TB closing gross (USD),UK01,268000000.0000,268000000.0000,0.0000,PASS
+PP&E roll-forward accumulated depreciation closing = TB (USD),UK01,-100500000.0000,-100500000.0000,0.0000,PASS
+PP&E net book value opening = balance sheet 2024-12-31,UK01,150000000.0000,150000000.0000,0.0000,PASS
+PP&E net book value closing = balance sheet 2025-12-31,UK01,167500000.0000,167500000.0000,0.0000,PASS
+PP&E depreciation (USD) = depreciation expense (IS),UK01,-19500000.0000,-19500000.0000,0.0000,PASS
+PP&E disposals = 0 (none in 2025; not modelled),UK01,0.0000,0.0000,0.0000,PASS
+PP&E roll-forward gross closing = TB closing gross (USD),DE01,336400000.0000,336400000.0000,0.0000,PASS
+PP&E roll-forward accumulated depreciation closing = TB (USD),DE01,-129920000.0000,-129920000.0000,0.0000,PASS
+PP&E net book value opening = balance sheet 2024-12-31,DE01,176800000.0000,176800000.0000,0.0000,PASS
+PP&E net book value closing = balance sheet 2025-12-31,DE01,206480000.0000,206480000.0000,0.0000,PASS
+PP&E depreciation (USD) = depreciation expense (IS),DE01,-24200000.0000,-24200000.0000,0.0000,PASS
+PP&E disposals = 0 (none in 2025; not modelled),DE01,0.0000,0.0000,0.0000,PASS
+PP&E roll-forward gross closing = TB closing gross (USD),FR01,179800000.0000,179800000.0000,0.0000,PASS
+PP&E roll-forward accumulated depreciation closing = TB (USD),FR01,-71920000.0000,-71920000.0000,0.0000,PASS
+PP&E net book value opening = balance sheet 2024-12-31,FR01,93600000.0000,93600000.0000,0.0000,PASS
+PP&E net book value closing = balance sheet 2025-12-31,FR01,107880000.0000,107880000.0000,0.0000,PASS
+PP&E depreciation (USD) = depreciation expense (IS),FR01,-13200000.0000,-13200000.0000,0.0000,PASS
+PP&E disposals = 0 (none in 2025; not modelled),FR01,0.0000,0.0000,0.0000,PASS
+PP&E roll-forward gross closing = TB closing gross (USD),BR01,123437500.0000,123437500.0000,0.0000,PASS
+PP&E roll-forward accumulated depreciation closing = TB (USD),BR01,-37500000.0000,-37500000.0000,0.0000,PASS
+PP&E net book value opening = balance sheet 2024-12-31,BR01,83200000.0000,83200000.0000,0.0000,PASS
+PP&E net book value closing = balance sheet 2025-12-31,BR01,85937500.0000,85937500.0000,0.0000,PASS
+PP&E depreciation (USD) = depreciation expense (IS),BR01,-9830400.0000,-9830400.0000,0.0000,PASS
+PP&E disposals = 0 (none in 2025; not modelled),BR01,0.0000,0.0000,0.0000,PASS
+PP&E roll-forward gross closing = TB closing gross (USD),JP01,159250000.0000,159250000.0000,0.0000,PASS
+PP&E roll-forward accumulated depreciation closing = TB (USD),JP01,-63700000.0000,-63700000.0000,0.0000,PASS
+PP&E net book value opening = balance sheet 2024-12-31,JP01,89600000.0000,89600000.0000,0.0000,PASS
+PP&E net book value closing = balance sheet 2025-12-31,JP01,95550000.0000,95550000.0000,0.0000,PASS
+PP&E depreciation (USD) = depreciation expense (IS),JP01,-12060000.0000,-12060000.0000,0.0000,PASS
+PP&E disposals = 0 (none in 2025; not modelled),JP01,0.0000,0.0000,0.0000,PASS
+Group PP&E net book value opening = consolidated balance sheet 2024-12-31,GROUP,1143200000.0000,1143200000.0000,0.0000,PASS
+Group PP&E net book value closing = consolidated balance sheet 2025-12-31,GROUP,1223347500.0000,1223347500.0000,0.0000,PASS
+Depreciation expense (group) = PP&E roll-forward depreciation,GROUP,-138790400.0000,-138790400.0000,0.0000,PASS
