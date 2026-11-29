@@ -1,0 +1,27 @@
+{
+  "run": "scripts\\codex_cli_gpt_5.6_terra_xhigh\\runs\\turn1",
+  "turn": 1,
+  "verdict": "PASS",
+  "run_failure": null,
+  "categories": {},
+  "files": [
+    {
+      "file": "entity_balance_sheet_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 204,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    },
+    {
+      "file": "entity_income_statement_usd",
+      "status": "PASS",
+      "findings": [],
+      "compared": 72,
+      "extra_rows": 0,
+      "duplicate_keys": []
+    }
+  ],
+  "identities": [],
+  "tolerance_usd": "0.01"
+}

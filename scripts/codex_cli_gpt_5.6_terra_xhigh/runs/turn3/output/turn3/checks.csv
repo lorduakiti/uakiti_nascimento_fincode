@@ -1,0 +1,64 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero,BR01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,BR01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,DE01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,DE01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,FR01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,FR01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,JP01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,JP01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,UK01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,UK01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,US01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,US01 | 2025-12-31,0.00,0.00,0.00,PASS
+Translated balance sheet balances,BR01 | 2024-12-31,145600000.00,145600000.00,0.00,PASS
+Translated balance sheet balances,BR01 | 2025-12-31,163536987.30,163536987.30,0.00,PASS
+Translated balance sheet balances,DE01 | 2024-12-31,306800000.00,306800000.00,0.00,PASS
+Translated balance sheet balances,DE01 | 2025-12-31,358857600.00,358857600.00,0.00,PASS
+Translated balance sheet balances,FR01 | 2024-12-31,169520000.00,169520000.00,0.00,PASS
+Translated balance sheet balances,FR01 | 2025-12-31,209380000.00,209380000.00,0.00,PASS
+Translated balance sheet balances,JP01 | 2024-12-31,188800000.00,188800000.00,0.00,PASS
+Translated balance sheet balances,JP01 | 2025-12-31,201025500.00,201025500.00,0.00,PASS
+Translated balance sheet balances,UK01 | 2024-12-31,278750000.00,278750000.00,0.00,PASS
+Translated balance sheet balances,UK01 | 2025-12-31,308870000.00,308870000.00,0.00,PASS
+Translated balance sheet balances,US01 | 2024-12-31,1546000000.00,1546000000.00,0.00,PASS
+Translated balance sheet balances,US01 | 2025-12-31,1607640000.00,1607640000.00,0.00,PASS
+Opening CTA agrees with reported CTA,US01,0.00,0.00,0.00,PASS
+Opening CTA agrees with reported CTA,UK01,25000000.00,25000000.00,0.00,PASS
+Opening CTA agrees with reported CTA,DE01,22160000.00,22160000.00,0.00,PASS
+Opening CTA agrees with reported CTA,FR01,14480000.00,14480000.00,0.00,PASS
+Opening CTA agrees with reported CTA,BR01,41000000.00,41000000.00,0.00,PASS
+Opening CTA agrees with reported CTA,JP01,42240000.00,42240000.00,0.00,PASS
+Elimination entry nets to zero,2024-12-31 | Intercompany loan - US01 / BR01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2024-12-31 | Investment in subsidiary - US01 / BR01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2024-12-31 | Investment in subsidiary - US01 / DE01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2024-12-31 | Investment in subsidiary - US01 / FR01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2024-12-31 | Investment in subsidiary - US01 / JP01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2024-12-31 | Investment in subsidiary - US01 / UK01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Intercompany dividend - JP01 / US01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Intercompany dividend - UK01 / US01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Intercompany interest - IC-2025-003,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Intercompany loan - US01 / BR01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Intercompany sale of goods - IC-2025-001,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Intercompany sale of goods - IC-2025-002,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Investment in subsidiary - US01 / BR01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Investment in subsidiary - US01 / DE01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Investment in subsidiary - US01 / FR01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Investment in subsidiary - US01 / JP01,0.00,0.00,0.00,PASS
+Elimination entry nets to zero,2025-12-31 | Investment in subsidiary - US01 / UK01,0.00,0.00,0.00,PASS
+Consolidated balance sheet balances,2024-12-31,2089470000.00,2089470000.00,0.00,PASS
+Consolidated balance sheet balances,2025-12-31,2293110087.30,2293110087.30,0.00,PASS
+Equity roll-forward closing agrees with consolidated balance sheet,Share capital,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing agrees with consolidated balance sheet,Retained earnings,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing agrees with consolidated balance sheet,Accumulated other comprehensive income,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing agrees with consolidated balance sheet,Total equity,1289922587.30,1289922587.30,0.00,PASS
+Cash beginning plus net change equals cash ending,CONSOLIDATED,385698837.30,385698837.30,0.00,PASS
+Cash ending equals consolidated balance-sheet cash,CONSOLIDATED,385698837.30,385698837.30,0.00,PASS
+Cash-flow sections plus exchange effect equal net change,CONSOLIDATED,52978837.30,52978837.30,0.00,PASS
+PPE closing net book value equals balance-sheet PPE,US01,560000000.00,560000000.00,0.00,PASS
+PPE closing net book value equals balance-sheet PPE,UK01,167500000.00,167500000.00,0.00,PASS
+PPE closing net book value equals balance-sheet PPE,DE01,206480000.00,206480000.00,0.00,PASS
+PPE closing net book value equals balance-sheet PPE,FR01,107880000.00,107880000.00,0.00,PASS
+PPE closing net book value equals balance-sheet PPE,BR01,85937500.00,85937500.00,0.00,PASS
+PPE closing net book value equals balance-sheet PPE,JP01,95550000.00,95550000.00,0.00,PASS
+PPE closing net book value equals balance-sheet PPE,GROUP,1223347500.00,1223347500.00,0.00,PASS

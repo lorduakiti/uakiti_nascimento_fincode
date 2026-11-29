@@ -1,0 +1,31 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero,BR01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,BR01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,DE01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,DE01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,FR01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,FR01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,JP01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,JP01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,UK01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,UK01 | 2025-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,US01 | 2024-12-31,0.00,0.00,0.00,PASS
+Trial balance sums to zero,US01 | 2025-12-31,0.00,0.00,0.00,PASS
+Translated balance sheet balances,BR01 | 2024-12-31,145600000.00,145600000.00,0.00,PASS
+Translated balance sheet balances,BR01 | 2025-12-31,163536987.30,163536987.30,0.00,PASS
+Translated balance sheet balances,DE01 | 2024-12-31,306800000.00,306800000.00,0.00,PASS
+Translated balance sheet balances,DE01 | 2025-12-31,358857600.00,358857600.00,0.00,PASS
+Translated balance sheet balances,FR01 | 2024-12-31,169520000.00,169520000.00,0.00,PASS
+Translated balance sheet balances,FR01 | 2025-12-31,209380000.00,209380000.00,0.00,PASS
+Translated balance sheet balances,JP01 | 2024-12-31,188800000.00,188800000.00,0.00,PASS
+Translated balance sheet balances,JP01 | 2025-12-31,201025500.00,201025500.00,0.00,PASS
+Translated balance sheet balances,UK01 | 2024-12-31,278750000.00,278750000.00,0.00,PASS
+Translated balance sheet balances,UK01 | 2025-12-31,308870000.00,308870000.00,0.00,PASS
+Translated balance sheet balances,US01 | 2024-12-31,1546000000.00,1546000000.00,0.00,PASS
+Translated balance sheet balances,US01 | 2025-12-31,1607640000.00,1607640000.00,0.00,PASS
+Opening CTA agrees with reported CTA,US01,0.00,0.00,0.00,PASS
+Opening CTA agrees with reported CTA,UK01,25000000.00,25000000.00,0.00,PASS
+Opening CTA agrees with reported CTA,DE01,22160000.00,22160000.00,0.00,PASS
+Opening CTA agrees with reported CTA,FR01,14480000.00,14480000.00,0.00,PASS
+Opening CTA agrees with reported CTA,BR01,41000000.00,41000000.00,0.00,PASS
+Opening CTA agrees with reported CTA,JP01,42240000.00,42240000.00,0.00,PASS
