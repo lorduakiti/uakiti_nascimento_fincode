@@ -1,0 +1,61 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (LC) 2024-12-31,US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,JP01,0.00,0.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,US01,1546000000.00,1546000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,UK01,278750000.00,278750000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,DE01,306800000.00,306800000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,FR01,169520000.00,169520000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,BR01,145600000.00,145600000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,JP01,188800000.00,188800000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,US01,1607640000.00,1607640000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,UK01,308870000.00,308870000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,DE01,358857600.00,358857600.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,FR01,209380000.00,209380000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,BR01,163536987.30,163536987.30,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,JP01,201025500.00,201025500.00,0.00,PASS
+CTA 2024-12-31 = CTA reported last year,US01,0.00,0.00,0.00,PASS
+CTA 2024-12-31 = CTA reported last year,UK01,-25000000.00,-25000000.00,0.00,PASS
+CTA 2024-12-31 = CTA reported last year,DE01,-22160000.00,-22160000.00,0.00,PASS
+CTA 2024-12-31 = CTA reported last year,FR01,-14480000.00,-14480000.00,0.00,PASS
+CTA 2024-12-31 = CTA reported last year,BR01,-41000000.00,-41000000.00,0.00,PASS
+CTA 2024-12-31 = CTA reported last year,JP01,-42240000.00,-42240000.00,0.00,PASS
+Share capital (LC) = opening + contributions,US01,400000000.00,400000000.00,0.00,PASS
+Share capital (LC) = opening + contributions,UK01,80000000.00,80000000.00,0.00,PASS
+Share capital (LC) = opening + contributions,DE01,100000000.00,100000000.00,0.00,PASS
+Share capital (LC) = opening + contributions,FR01,60000000.00,60000000.00,0.00,PASS
+Share capital (LC) = opening + contributions,BR01,460000000.00,460000000.00,0.00,PASS
+Share capital (LC) = opening + contributions,JP01,10000000000.00,10000000000.00,0.00,PASS
+Dividends declared (LC) = dividend events,US01,80000000.00,80000000.00,0.00,PASS
+Dividends declared (LC) = dividend events,UK01,20000000.00,20000000.00,0.00,PASS
+Dividends declared (LC) = dividend events,DE01,0.00,0.00,0.00,PASS
+Dividends declared (LC) = dividend events,FR01,0.00,0.00,0.00,PASS
+Dividends declared (LC) = dividend events,BR01,0.00,0.00,0.00,PASS
+Dividends declared (LC) = dividend events,JP01,1600000000.00,1600000000.00,0.00,PASS
+Retained earnings (LC) = 2024-12-31 balance,US01,416000000.00,416000000.00,0.00,PASS
+Retained earnings (LC) = 2024-12-31 balance,UK01,108000000.00,108000000.00,0.00,PASS
+Retained earnings (LC) = 2024-12-31 balance,DE01,71000000.00,71000000.00,0.00,PASS
+Retained earnings (LC) = 2024-12-31 balance,FR01,78000000.00,78000000.00,0.00,PASS
+Retained earnings (LC) = 2024-12-31 balance,BR01,62500000.00,62500000.00,0.00,PASS
+Retained earnings (LC) = 2024-12-31 balance,JP01,8400000000.00,8400000000.00,0.00,PASS
+Retained earnings (USD) = opening + NI - dividends,US01,519640000.00,519640000.00,0.00,PASS
+Retained earnings (USD) = opening + NI - dividends,UK01,146725000.00,146725000.00,0.00,PASS
+Retained earnings (USD) = opening + NI - dividends,DE01,102946000.00,102946000.00,0.00,PASS
+Retained earnings (USD) = opening + NI - dividends,FR01,112625000.00,112625000.00,0.00,PASS
+Retained earnings (USD) = opening + NI - dividends,BR01,24525120.00,24525120.00,0.00,PASS
+Retained earnings (USD) = opening + NI - dividends,JP01,71360900.00,71360900.00,0.00,PASS
+CTA (USD) 2025-12-31 = analytical roll-forward,US01,0.00,0.00,0.00,PASS
+CTA (USD) 2025-12-31 = analytical roll-forward,UK01,-6430000.00,-6430000.00,0.00,PASS
+CTA (USD) 2025-12-31 = analytical roll-forward,DE01,-388400.00,-388400.00,0.00,PASS
+CTA (USD) 2025-12-31 = analytical roll-forward,FR01,3205000.00,3205000.00,0.00,PASS
+CTA (USD) 2025-12-31 = analytical roll-forward,BR01,-44000632.70,-44000632.70,0.00,PASS
+CTA (USD) 2025-12-31 = analytical roll-forward,JP01,-40285400.00,-40285400.00,0.00,PASS

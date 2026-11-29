@@ -1,0 +1,540 @@
+
+###############################################################################
+MERIDIAN TABLE FOODS - FY2025 CLOSE - STEP 1: TRANSLATION INTO USD (ASC 830-30)
+###############################################################################
+
+Translated balance sheet (USD) - US01 Meridian Table Foods Inc.
+===============================================================
+Functional currency USD; USD per USD: closing 2024-12-31 1, closing 2025-12-31 1, average 2025-01-01 to 2025-12-31 1
+line_item                                 2024-12-31        2025-12-31
+----------------------------------  ----------------  ----------------
+Cash and cash equivalents             180,000,000.00    201,440,000.00
+Trade receivables                     150,000,000.00    162,000,000.00
+Inventories                           120,000,000.00    128,000,000.00
+Property plant and equipment - net    550,000,000.00    560,000,000.00
+Investment in subsidiaries            496,000,000.00    506,200,000.00
+Intercompany loan receivable           50,000,000.00     50,000,000.00
+Total assets                        1,546,000,000.00  1,607,640,000.00
+Trade payables                        110,000,000.00    116,000,000.00
+Income taxes payable                   20,000,000.00     22,000,000.00
+Long-term debt                        600,000,000.00    550,000,000.00
+Intercompany loan payable                       0.00              0.00
+Total liabilities                     730,000,000.00    688,000,000.00
+Share capital                         400,000,000.00    400,000,000.00
+Retained earnings                     416,000,000.00    519,640,000.00
+Cumulative translation adjustment               0.00              0.00
+Total equity                          816,000,000.00    919,640,000.00
+Total liabilities and equity        1,546,000,000.00  1,607,640,000.00
+
+Translated income statement 2025-01-01 to 2025-12-31 (USD) - US01 Meridian Table Foods Inc.
+===========================================================================================
+line_item                                          amount_usd
+-------------------------------------------  ----------------
+Revenue - third parties                      1,200,000,000.00
+Revenue - intercompany                         110,000,000.00
+Cost of goods sold                            -780,000,000.00
+Selling general and administrative expenses   -260,000,000.00
+Depreciation expense                           -60,000,000.00
+Interest income - intercompany                   4,000,000.00
+Interest expense - external                    -30,000,000.00
+Interest expense - intercompany                          0.00
+Foreign exchange transaction gain (loss)                 0.00
+Dividend income - intercompany                  38,280,000.00
+Income tax expense                             -38,640,000.00
+Net income                                     183,640,000.00
+
+Translated balance sheet (USD) - UK01 Meridian Table Foods UK Ltd
+=================================================================
+Functional currency GBP; USD per GBP: closing 2024-12-31 1.25, closing 2025-12-31 1.34, average 2025-01-01 to 2025-12-31 1.3
+line_item                               2024-12-31      2025-12-31
+----------------------------------  --------------  --------------
+Cash and cash equivalents            50,000,000.00   50,250,000.00
+Trade receivables                    43,750,000.00   50,920,000.00
+Inventories                          35,000,000.00   40,200,000.00
+Property plant and equipment - net  150,000,000.00  167,500,000.00
+Investment in subsidiaries                    0.00            0.00
+Intercompany loan receivable                  0.00            0.00
+Total assets                        278,750,000.00  308,870,000.00
+Trade payables                       37,500,000.00   41,540,000.00
+Income taxes payable                  6,250,000.00    7,035,000.00
+Long-term debt                                0.00            0.00
+Intercompany loan payable                     0.00            0.00
+Total liabilities                    43,750,000.00   48,575,000.00
+Share capital                       120,000,000.00  120,000,000.00
+Retained earnings                   140,000,000.00  146,725,000.00
+Cumulative translation adjustment   -25,000,000.00   -6,430,000.00
+Total equity                        235,000,000.00  260,295,000.00
+Total liabilities and equity        278,750,000.00  308,870,000.00
+
+Translated income statement 2025-01-01 to 2025-12-31 (USD) - UK01 Meridian Table Foods UK Ltd
+=============================================================================================
+line_item                                         amount_usd
+-------------------------------------------  ---------------
+Revenue - third parties                       416,000,000.00
+Revenue - intercompany                                  0.00
+Cost of goods sold                           -260,000,000.00
+Selling general and administrative expenses   -91,000,000.00
+Depreciation expense                          -19,500,000.00
+Interest income - intercompany                          0.00
+Interest expense - external                             0.00
+Interest expense - intercompany                         0.00
+Foreign exchange transaction gain (loss)                0.00
+Dividend income - intercompany                          0.00
+Income tax expense                            -11,375,000.00
+Net income                                     34,125,000.00
+
+Translated balance sheet (USD) - DE01 Meridian Lebensmittel GmbH
+================================================================
+Functional currency EUR; USD per EUR: closing 2024-12-31 1.04, closing 2025-12-31 1.16, average 2025-01-01 to 2025-12-31 1.1
+line_item                               2024-12-31      2025-12-31
+----------------------------------  --------------  --------------
+Cash and cash equivalents            31,200,000.00   31,737,600.00
+Trade receivables                    46,800,000.00   56,840,000.00
+Inventories                          52,000,000.00   63,800,000.00
+Property plant and equipment - net  176,800,000.00  206,480,000.00
+Investment in subsidiaries                    0.00            0.00
+Intercompany loan receivable                  0.00            0.00
+Total assets                        306,800,000.00  358,857,600.00
+Trade payables                       41,600,000.00   49,880,000.00
+Income taxes payable                  4,160,000.00    5,220,000.00
+Long-term debt                       83,200,000.00   81,200,000.00
+Intercompany loan payable                     0.00            0.00
+Total liabilities                   128,960,000.00  136,300,000.00
+Share capital                       120,000,000.00  120,000,000.00
+Retained earnings                    80,000,000.00  102,946,000.00
+Cumulative translation adjustment   -22,160,000.00     -388,400.00
+Total equity                        177,840,000.00  222,557,600.00
+Total liabilities and equity        306,800,000.00  358,857,600.00
+
+Translated income statement 2025-01-01 to 2025-12-31 (USD) - DE01 Meridian Lebensmittel GmbH
+============================================================================================
+line_item                                         amount_usd
+-------------------------------------------  ---------------
+Revenue - third parties                       462,000,000.00
+Revenue - intercompany                                  0.00
+Cost of goods sold                           -319,000,000.00
+Selling general and administrative expenses   -82,500,000.00
+Depreciation expense                          -24,200,000.00
+Interest income - intercompany                          0.00
+Interest expense - external                    -3,520,000.00
+Interest expense - intercompany                         0.00
+Foreign exchange transaction gain (loss)                0.00
+Dividend income - intercompany                          0.00
+Income tax expense                             -9,834,000.00
+Net income                                     22,946,000.00
+
+Translated balance sheet (USD) - FR01 Meridian Alimentaire SAS
+==============================================================
+Functional currency EUR; USD per EUR: closing 2024-12-31 1.04, closing 2025-12-31 1.16, average 2025-01-01 to 2025-12-31 1.1
+line_item                               2024-12-31      2025-12-31
+----------------------------------  --------------  --------------
+Cash and cash equivalents            18,720,000.00   36,540,000.00
+Trade receivables                    31,200,000.00   37,120,000.00
+Inventories                          26,000,000.00   27,840,000.00
+Property plant and equipment - net   93,600,000.00  107,880,000.00
+Investment in subsidiaries                    0.00            0.00
+Intercompany loan receivable                  0.00            0.00
+Total assets                        169,520,000.00  209,380,000.00
+Trade payables                       22,880,000.00   23,780,000.00
+Income taxes payable                  3,120,000.00    3,770,000.00
+Long-term debt                                0.00            0.00
+Intercompany loan payable                     0.00            0.00
+Total liabilities                    26,000,000.00   27,550,000.00
+Share capital                        66,000,000.00   66,000,000.00
+Retained earnings                    92,000,000.00  112,625,000.00
+Cumulative translation adjustment   -14,480,000.00    3,205,000.00
+Total equity                        143,520,000.00  181,830,000.00
+Total liabilities and equity        169,520,000.00  209,380,000.00
+
+Translated income statement 2025-01-01 to 2025-12-31 (USD) - FR01 Meridian Alimentaire SAS
+==========================================================================================
+line_item                                         amount_usd
+-------------------------------------------  ---------------
+Revenue - third parties                       286,000,000.00
+Revenue - intercompany                                  0.00
+Cost of goods sold                           -192,500,000.00
+Selling general and administrative expenses   -52,800,000.00
+Depreciation expense                          -13,200,000.00
+Interest income - intercompany                          0.00
+Interest expense - external                             0.00
+Interest expense - intercompany                         0.00
+Foreign exchange transaction gain (loss)                0.00
+Dividend income - intercompany                          0.00
+Income tax expense                             -6,875,000.00
+Net income                                     20,625,000.00
+
+Translated balance sheet (USD) - BR01 Meridian Alimentos Ltda
+=============================================================
+Functional currency BRL; USD per BRL: closing 2024-12-31 0.16, closing 2025-12-31 0.15625, average 2025-01-01 to 2025-12-31 0.16384
+line_item                               2024-12-31      2025-12-31
+----------------------------------  --------------  --------------
+Cash and cash equivalents            14,400,000.00   25,255,737.30
+Trade receivables                    25,600,000.00   28,125,000.00
+Inventories                          22,400,000.00   24,218,750.00
+Property plant and equipment - net   83,200,000.00   85,937,500.00
+Investment in subsidiaries                    0.00            0.00
+Intercompany loan receivable                  0.00            0.00
+Total assets                        145,600,000.00  163,536,987.30
+Trade payables                       19,200,000.00   20,312,500.00
+Income taxes payable                  2,400,000.00    2,500,000.00
+Long-term debt                                0.00            0.00
+Intercompany loan payable            50,000,000.00   50,000,000.00
+Total liabilities                    71,600,000.00   72,812,500.00
+Share capital                       100,000,000.00  110,200,000.00
+Retained earnings                    15,000,000.00   24,525,120.00
+Cumulative translation adjustment   -41,000,000.00  -44,000,632.70
+Total equity                         74,000,000.00   90,724,487.30
+Total liabilities and equity        145,600,000.00  163,536,987.30
+
+Translated income statement 2025-01-01 to 2025-12-31 (USD) - BR01 Meridian Alimentos Ltda
+=========================================================================================
+line_item                                         amount_usd
+-------------------------------------------  ---------------
+Revenue - third parties                       262,144,000.00
+Revenue - intercompany                                  0.00
+Cost of goods sold                           -183,500,800.00
+Selling general and administrative expenses   -49,152,000.00
+Depreciation expense                           -9,830,400.00
+Interest income - intercompany                          0.00
+Interest expense - external                             0.00
+Interest expense - intercompany                -4,000,000.00
+Foreign exchange transaction gain (loss)       -1,228,800.00
+Dividend income - intercompany                          0.00
+Income tax expense                             -4,906,880.00
+Net income                                      9,525,120.00
+
+Translated balance sheet (USD) - JP01 Meridian Foods Japan KK
+=============================================================
+Functional currency JPY; USD per JPY: closing 2024-12-31 0.0064, closing 2025-12-31 0.0065, average 2025-01-01 to 2025-12-31 0.0067
+line_item                               2024-12-31      2025-12-31
+----------------------------------  --------------  --------------
+Cash and cash equivalents            38,400,000.00   40,475,500.00
+Trade receivables                    35,200,000.00   37,700,000.00
+Inventories                          25,600,000.00   27,300,000.00
+Property plant and equipment - net   89,600,000.00   95,550,000.00
+Investment in subsidiaries                    0.00            0.00
+Intercompany loan receivable                  0.00            0.00
+Total assets                        188,800,000.00  201,025,500.00
+Trade payables                       28,800,000.00   30,225,000.00
+Income taxes payable                  3,840,000.00    4,225,000.00
+Long-term debt                       38,400,000.00   45,500,000.00
+Intercompany loan payable                     0.00            0.00
+Total liabilities                    71,040,000.00   79,950,000.00
+Share capital                        90,000,000.00   90,000,000.00
+Retained earnings                    70,000,000.00   71,360,900.00
+Cumulative translation adjustment   -42,240,000.00  -40,285,400.00
+Total equity                        117,760,000.00  121,075,500.00
+Total liabilities and equity        188,800,000.00  201,025,500.00
+
+Translated income statement 2025-01-01 to 2025-12-31 (USD) - JP01 Meridian Foods Japan KK
+=========================================================================================
+line_item                                         amount_usd
+-------------------------------------------  ---------------
+Revenue - third parties                       268,000,000.00
+Revenue - intercompany                                  0.00
+Cost of goods sold                           -180,900,000.00
+Selling general and administrative expenses   -56,950,000.00
+Depreciation expense                          -12,060,000.00
+Interest income - intercompany                          0.00
+Interest expense - external                      -603,000.00
+Interest expense - intercompany                         0.00
+Foreign exchange transaction gain (loss)                0.00
+Dividend income - intercompany                          0.00
+Income tax expense                             -5,246,100.00
+Net income                                     12,240,900.00
+
+############################################################################
+MERIDIAN TABLE FOODS - FY2025 CLOSE - STEP 2: CONSOLIDATION IN USD (ASC 810)
+############################################################################
+
+Elimination entries (USD; debit positive, credit negative)
+==========================================================
+period_end  elimination                     line_item                             amount_usd
+----------  ------------------------------  -------------------------------  ---------------
+2024-12-31  E1 Intercompany loan            Intercompany loan payable          50,000,000.00
+2024-12-31  E1 Intercompany loan            Intercompany loan receivable      -50,000,000.00
+2024-12-31  E5 Investment in subsidiaries   Share capital                     496,000,000.00
+2024-12-31  E5 Investment in subsidiaries   Investment in subsidiaries       -496,000,000.00
+2025-12-31  E1 Intercompany loan            Intercompany loan payable          50,000,000.00
+2025-12-31  E1 Intercompany loan            Intercompany loan receivable      -50,000,000.00
+2025-12-31  E2 Intercompany interest        Interest income - intercompany      4,000,000.00
+2025-12-31  E2 Intercompany interest        Interest expense - intercompany    -4,000,000.00
+2025-12-31  E3 Intercompany sales of goods  Revenue - intercompany            110,000,000.00
+2025-12-31  E3 Intercompany sales of goods  Cost of goods sold               -110,000,000.00
+2025-12-31  E4 Intercompany dividends       Dividend income - intercompany     38,280,000.00
+2025-12-31  E4 Intercompany dividends       Dividends declared                -38,280,000.00
+2025-12-31  E5 Investment in subsidiaries   Share capital                     506,200,000.00
+2025-12-31  E5 Investment in subsidiaries   Investment in subsidiaries       -506,200,000.00
+
+Consolidated income statement 2025-01-01 to 2025-12-31 (USD)
+============================================================
+line_item                                           amount_usd
+-------------------------------------------  -----------------
+Revenue                                       2,894,144,000.00
+Cost of goods sold                           -1,805,900,800.00
+Selling general and administrative expenses    -592,402,000.00
+Depreciation expense                           -138,790,400.00
+Interest expense                                -34,123,000.00
+Foreign exchange transaction gain (loss)         -1,228,800.00
+Income tax expense                              -76,876,980.00
+Net income                                      244,822,020.00
+
+Consolidated balance sheet (USD)
+================================
+line_item                                     2024-12-31        2025-12-31
+--------------------------------------  ----------------  ----------------
+Cash and cash equivalents                 332,720,000.00    385,698,837.30
+Trade receivables                         332,550,000.00    372,705,000.00
+Inventories                               281,000,000.00    311,358,750.00
+Property plant and equipment - net      1,143,200,000.00  1,223,347,500.00
+Total assets                            2,089,470,000.00  2,293,110,087.30
+Trade payables                            259,980,000.00    281,737,500.00
+Income taxes payable                       39,770,000.00     44,750,000.00
+Long-term debt                            721,600,000.00    676,700,000.00
+Total liabilities                       1,021,350,000.00  1,003,187,500.00
+Share capital                             400,000,000.00    400,000,000.00
+Retained earnings                         813,000,000.00    977,822,020.00
+Accumulated other comprehensive income   -144,880,000.00    -87,899,432.70
+Total equity                            1,068,120,000.00  1,289,922,587.30
+Total liabilities and equity            2,089,470,000.00  2,293,110,087.30
+
+Consolidated equity roll-forward 2025-01-01 to 2025-12-31 (USD)
+===============================================================
+line_item                    Share capital  Retained earnings  Accumulated other comprehensive income      Total equity
+--------------------------  --------------  -----------------  --------------------------------------  ----------------
+Opening balance             400,000,000.00     813,000,000.00                         -144,880,000.00  1,068,120,000.00
+Net income                            0.00     244,822,020.00                                    0.00    244,822,020.00
+Dividends declared                    0.00     -80,000,000.00                                    0.00    -80,000,000.00
+Other comprehensive income            0.00               0.00                           56,980,567.30     56,980,567.30
+Closing balance             400,000,000.00     977,822,020.00                          -87,899,432.70  1,289,922,587.30
+
+#####################################################################################
+MERIDIAN TABLE FOODS - FY2025 CLOSE - STEP 3: CASH FLOWS (ASC 230 / 830-230) AND PP&E
+#####################################################################################
+
+Consolidated statement of cash flows 2025-01-01 to 2025-12-31 (USD)
+===================================================================
+section         line_item                                                          amount_usd
+--------------  ------------------------------------------------------------  ---------------
+Operating       Net income                                                     244,822,020.00
+Operating       Depreciation                                                   138,790,400.00
+Operating       Unrealized foreign exchange transaction loss (gain)              1,228,800.00
+Operating       Change in trade receivables                                    -27,786,800.00
+Operating       Change in inventories                                          -18,797,600.00
+Operating       Change in trade payables                                        11,593,400.00
+Operating       Change in income taxes payable                                   3,648,840.00
+Operating       Net cash from operating activities                             353,499,060.00
+Investing       Capital expenditures                                          -176,995,600.00
+Investing       Net cash used in investing activities                         -176,995,600.00
+Financing       Proceeds from long-term debt                                     6,700,000.00
+Financing       Repayments of long-term debt                                   -61,000,000.00
+Financing       Dividends paid to shareholders                                 -80,000,000.00
+Financing       Net cash from financing activities                            -134,300,000.00
+Reconciliation  Effect of exchange rate changes on cash and cash equivalents    10,775,377.30
+Reconciliation  Net change in cash and cash equivalents                         52,978,837.30
+Reconciliation  Cash and cash equivalents at beginning of year                 332,720,000.00
+Reconciliation  Cash and cash equivalents at end of year                       385,698,837.30
+
+PP&E roll-forward 2025-01-01 to 2025-12-31 (USD) - US01 Meridian Table Foods Inc.
+=================================================================================
+line_item                                    Gross cost  Accumulated depreciation  Net book value
+---------------------------------------  --------------  ------------------------  --------------
+Opening balance                          900,000,000.00           -350,000,000.00  550,000,000.00
+Additions                                 70,000,000.00                      0.00   70,000,000.00
+Depreciation                                       0.00            -60,000,000.00  -60,000,000.00
+Foreign exchange translation difference            0.00                      0.00            0.00
+Closing balance                          970,000,000.00           -410,000,000.00  560,000,000.00
+
+PP&E roll-forward 2025-01-01 to 2025-12-31 (USD) - UK01 Meridian Table Foods UK Ltd
+===================================================================================
+line_item                                    Gross cost  Accumulated depreciation  Net book value
+---------------------------------------  --------------  ------------------------  --------------
+Opening balance                          225,000,000.00            -75,000,000.00  150,000,000.00
+Additions                                 26,000,000.00                      0.00   26,000,000.00
+Depreciation                                       0.00            -19,500,000.00  -19,500,000.00
+Foreign exchange translation difference   17,000,000.00             -6,000,000.00   11,000,000.00
+Closing balance                          268,000,000.00           -100,500,000.00  167,500,000.00
+
+PP&E roll-forward 2025-01-01 to 2025-12-31 (USD) - DE01 Meridian Lebensmittel GmbH
+==================================================================================
+line_item                                    Gross cost  Accumulated depreciation  Net book value
+---------------------------------------  --------------  ------------------------  --------------
+Opening balance                          270,400,000.00            -93,600,000.00  176,800,000.00
+Additions                                 33,000,000.00                      0.00   33,000,000.00
+Depreciation                                       0.00            -24,200,000.00  -24,200,000.00
+Foreign exchange translation difference   33,000,000.00            -12,120,000.00   20,880,000.00
+Closing balance                          336,400,000.00           -129,920,000.00  206,480,000.00
+
+PP&E roll-forward 2025-01-01 to 2025-12-31 (USD) - FR01 Meridian Alimentaire SAS
+================================================================================
+line_item                                    Gross cost  Accumulated depreciation  Net book value
+---------------------------------------  --------------  ------------------------  --------------
+Opening balance                          145,600,000.00            -52,000,000.00   93,600,000.00
+Additions                                 16,500,000.00                      0.00   16,500,000.00
+Depreciation                                       0.00            -13,200,000.00  -13,200,000.00
+Foreign exchange translation difference   17,700,000.00             -6,720,000.00   10,980,000.00
+Closing balance                          179,800,000.00            -71,920,000.00  107,880,000.00
+
+PP&E roll-forward 2025-01-01 to 2025-12-31 (USD) - BR01 Meridian Alimentos Ltda
+===============================================================================
+line_item                                    Gross cost  Accumulated depreciation  Net book value
+---------------------------------------  --------------  ------------------------  --------------
+Opening balance                          112,000,000.00            -28,800,000.00   83,200,000.00
+Additions                                 14,745,600.00                      0.00   14,745,600.00
+Depreciation                                       0.00             -9,830,400.00   -9,830,400.00
+Foreign exchange translation difference   -3,308,100.00              1,130,400.00   -2,177,700.00
+Closing balance                          123,437,500.00            -37,500,000.00   85,937,500.00
+
+PP&E roll-forward 2025-01-01 to 2025-12-31 (USD) - JP01 Meridian Foods Japan KK
+===============================================================================
+line_item                                    Gross cost  Accumulated depreciation  Net book value
+---------------------------------------  --------------  ------------------------  --------------
+Opening balance                          140,800,000.00            -51,200,000.00   89,600,000.00
+Additions                                 16,750,000.00                      0.00   16,750,000.00
+Depreciation                                       0.00            -12,060,000.00  -12,060,000.00
+Foreign exchange translation difference    1,700,000.00               -440,000.00    1,260,000.00
+Closing balance                          159,250,000.00            -63,700,000.00   95,550,000.00
+
+PP&E roll-forward 2025-01-01 to 2025-12-31 (USD) - GROUP consolidated
+=====================================================================
+line_item                                      Gross cost  Accumulated depreciation    Net book value
+---------------------------------------  ----------------  ------------------------  ----------------
+Opening balance                          1,793,800,000.00           -650,600,000.00  1,143,200,000.00
+Additions                                  176,995,600.00                      0.00    176,995,600.00
+Depreciation                                         0.00           -138,790,400.00   -138,790,400.00
+Foreign exchange translation difference     66,091,900.00            -24,149,600.00     41,942,300.00
+Closing balance                          2,036,887,500.00           -813,540,000.00  1,223,347,500.00
+
+Validation checks
+=================
+check                                                              entity_id           expected             actual  difference  status
+-----------------------------------------------------------------  ---------  -----------------  -----------------  ----------  ------
+Trial balance sums to zero (LC) 2024-12-31                         US01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2024-12-31                         UK01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2024-12-31                         DE01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2024-12-31                         FR01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2024-12-31                         BR01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2024-12-31                         JP01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2025-12-31                         US01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2025-12-31                         UK01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2025-12-31                         DE01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2025-12-31                         FR01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2025-12-31                         BR01                    0.00               0.00        0.00  PASS
+Trial balance sums to zero (LC) 2025-12-31                         JP01                    0.00               0.00        0.00  PASS
+Balance sheet balances (USD) 2024-12-31                            US01        1,546,000,000.00   1,546,000,000.00        0.00  PASS
+Balance sheet balances (USD) 2024-12-31                            UK01          278,750,000.00     278,750,000.00        0.00  PASS
+Balance sheet balances (USD) 2024-12-31                            DE01          306,800,000.00     306,800,000.00        0.00  PASS
+Balance sheet balances (USD) 2024-12-31                            FR01          169,520,000.00     169,520,000.00        0.00  PASS
+Balance sheet balances (USD) 2024-12-31                            BR01          145,600,000.00     145,600,000.00        0.00  PASS
+Balance sheet balances (USD) 2024-12-31                            JP01          188,800,000.00     188,800,000.00        0.00  PASS
+Balance sheet balances (USD) 2025-12-31                            US01        1,607,640,000.00   1,607,640,000.00        0.00  PASS
+Balance sheet balances (USD) 2025-12-31                            UK01          308,870,000.00     308,870,000.00        0.00  PASS
+Balance sheet balances (USD) 2025-12-31                            DE01          358,857,600.00     358,857,600.00        0.00  PASS
+Balance sheet balances (USD) 2025-12-31                            FR01          209,380,000.00     209,380,000.00        0.00  PASS
+Balance sheet balances (USD) 2025-12-31                            BR01          163,536,987.30     163,536,987.30        0.00  PASS
+Balance sheet balances (USD) 2025-12-31                            JP01          201,025,500.00     201,025,500.00        0.00  PASS
+CTA 2024-12-31 = CTA reported last year                            US01                    0.00               0.00        0.00  PASS
+CTA 2024-12-31 = CTA reported last year                            UK01          -25,000,000.00     -25,000,000.00        0.00  PASS
+CTA 2024-12-31 = CTA reported last year                            DE01          -22,160,000.00     -22,160,000.00        0.00  PASS
+CTA 2024-12-31 = CTA reported last year                            FR01          -14,480,000.00     -14,480,000.00        0.00  PASS
+CTA 2024-12-31 = CTA reported last year                            BR01          -41,000,000.00     -41,000,000.00        0.00  PASS
+CTA 2024-12-31 = CTA reported last year                            JP01          -42,240,000.00     -42,240,000.00        0.00  PASS
+Share capital (LC) = opening + contributions                       US01          400,000,000.00     400,000,000.00        0.00  PASS
+Share capital (LC) = opening + contributions                       UK01           80,000,000.00      80,000,000.00        0.00  PASS
+Share capital (LC) = opening + contributions                       DE01          100,000,000.00     100,000,000.00        0.00  PASS
+Share capital (LC) = opening + contributions                       FR01           60,000,000.00      60,000,000.00        0.00  PASS
+Share capital (LC) = opening + contributions                       BR01          460,000,000.00     460,000,000.00        0.00  PASS
+Share capital (LC) = opening + contributions                       JP01       10,000,000,000.00  10,000,000,000.00        0.00  PASS
+Dividends declared (LC) = dividend events                          US01           80,000,000.00      80,000,000.00        0.00  PASS
+Dividends declared (LC) = dividend events                          UK01           20,000,000.00      20,000,000.00        0.00  PASS
+Dividends declared (LC) = dividend events                          DE01                    0.00               0.00        0.00  PASS
+Dividends declared (LC) = dividend events                          FR01                    0.00               0.00        0.00  PASS
+Dividends declared (LC) = dividend events                          BR01                    0.00               0.00        0.00  PASS
+Dividends declared (LC) = dividend events                          JP01        1,600,000,000.00   1,600,000,000.00        0.00  PASS
+Retained earnings (LC) = 2024-12-31 balance                        US01          416,000,000.00     416,000,000.00        0.00  PASS
+Retained earnings (LC) = 2024-12-31 balance                        UK01          108,000,000.00     108,000,000.00        0.00  PASS
+Retained earnings (LC) = 2024-12-31 balance                        DE01           71,000,000.00      71,000,000.00        0.00  PASS
+Retained earnings (LC) = 2024-12-31 balance                        FR01           78,000,000.00      78,000,000.00        0.00  PASS
+Retained earnings (LC) = 2024-12-31 balance                        BR01           62,500,000.00      62,500,000.00        0.00  PASS
+Retained earnings (LC) = 2024-12-31 balance                        JP01        8,400,000,000.00   8,400,000,000.00        0.00  PASS
+Retained earnings (USD) = opening + NI - dividends                 US01          519,640,000.00     519,640,000.00        0.00  PASS
+Retained earnings (USD) = opening + NI - dividends                 UK01          146,725,000.00     146,725,000.00        0.00  PASS
+Retained earnings (USD) = opening + NI - dividends                 DE01          102,946,000.00     102,946,000.00        0.00  PASS
+Retained earnings (USD) = opening + NI - dividends                 FR01          112,625,000.00     112,625,000.00        0.00  PASS
+Retained earnings (USD) = opening + NI - dividends                 BR01           24,525,120.00      24,525,120.00        0.00  PASS
+Retained earnings (USD) = opening + NI - dividends                 JP01           71,360,900.00      71,360,900.00        0.00  PASS
+CTA (USD) 2025-12-31 = analytical roll-forward                     US01                    0.00               0.00        0.00  PASS
+CTA (USD) 2025-12-31 = analytical roll-forward                     UK01           -6,430,000.00      -6,430,000.00        0.00  PASS
+CTA (USD) 2025-12-31 = analytical roll-forward                     DE01             -388,400.00        -388,400.00        0.00  PASS
+CTA (USD) 2025-12-31 = analytical roll-forward                     FR01            3,205,000.00       3,205,000.00        0.00  PASS
+CTA (USD) 2025-12-31 = analytical roll-forward                     BR01          -44,000,632.70     -44,000,632.70        0.00  PASS
+CTA (USD) 2025-12-31 = analytical roll-forward                     JP01          -40,285,400.00     -40,285,400.00        0.00  PASS
+E1 Intercompany loan nets to zero 2024-12-31                       GROUP                   0.00               0.00        0.00  PASS
+E5 Investment in subsidiaries nets to zero 2024-12-31              GROUP                   0.00               0.00        0.00  PASS
+E1 Intercompany loan nets to zero 2025-12-31                       GROUP                   0.00               0.00        0.00  PASS
+E2 Intercompany interest nets to zero 2025-12-31                   GROUP                   0.00               0.00        0.00  PASS
+E3 Intercompany sales of goods nets to zero 2025-12-31             GROUP                   0.00               0.00        0.00  PASS
+E4 Intercompany dividends nets to zero 2025-12-31                  GROUP                   0.00               0.00        0.00  PASS
+E5 Investment in subsidiaries nets to zero 2025-12-31              GROUP                   0.00               0.00        0.00  PASS
+E1 loan = intercompany balances file 2024-12-31                    GROUP          50,000,000.00      50,000,000.00        0.00  PASS
+E1 loan = intercompany balances file 2025-12-31                    GROUP          50,000,000.00      50,000,000.00        0.00  PASS
+E2 interest = intercompany transactions file                       GROUP           4,000,000.00       4,000,000.00        0.00  PASS
+Intercompany account 1600 eliminated 2024-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 1700 eliminated 2024-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 2700 eliminated 2024-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 1600 eliminated 2025-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 1700 eliminated 2025-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 2700 eliminated 2025-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 4100 eliminated 2025-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 7000 eliminated 2025-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 7110 eliminated 2025-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Intercompany account 7300 eliminated 2025-12-31                    GROUP                   0.00               0.00        0.00  PASS
+Consolidated balance sheet balances 2024-12-31                     GROUP       2,089,470,000.00   2,089,470,000.00        0.00  PASS
+Consolidated balance sheet balances 2025-12-31                     GROUP       2,293,110,087.30   2,293,110,087.30        0.00  PASS
+Roll-forward closing = BS: Share capital                           GROUP         400,000,000.00     400,000,000.00        0.00  PASS
+Roll-forward closing = BS: Retained earnings                       GROUP         977,822,020.00     977,822,020.00        0.00  PASS
+Roll-forward closing = BS: Accumulated other comprehensive income  GROUP         -87,899,432.70     -87,899,432.70        0.00  PASS
+Roll-forward closing = BS: Total equity                            GROUP       1,289,922,587.30   1,289,922,587.30        0.00  PASS
+Cash flow: beginning cash + net change = ending cash               GROUP         385,698,837.30     385,698,837.30        0.00  PASS
+Cash flow: ending cash = consolidated BS cash                      GROUP         385,698,837.30     385,698,837.30        0.00  PASS
+Cash flow: operating + investing + financing + FX = net change     GROUP          52,978,837.30      52,978,837.30        0.00  PASS
+Cash flows (LC) = change in cash (LC)                              US01           21,440,000.00      21,440,000.00        0.00  PASS
+Cash flows (LC) = change in cash (LC)                              UK01           -2,500,000.00      -2,500,000.00        0.00  PASS
+Cash flows (LC) = change in cash (LC)                              DE01           -2,640,000.00      -2,640,000.00        0.00  PASS
+Cash flows (LC) = change in cash (LC)                              FR01           13,500,000.00      13,500,000.00        0.00  PASS
+Cash flows (LC) = change in cash (LC)                              BR01           71,636,718.75      71,636,718.75        0.00  PASS
+Cash flows (LC) = change in cash (LC)                              JP01          227,000,000.00     227,000,000.00        0.00  PASS
+FX transaction loss (LC) = IC loan remeasurement                   US01                    0.00               0.00        0.00  PASS
+FX transaction loss (LC) = IC loan remeasurement                   UK01                    0.00               0.00        0.00  PASS
+FX transaction loss (LC) = IC loan remeasurement                   DE01                    0.00               0.00        0.00  PASS
+FX transaction loss (LC) = IC loan remeasurement                   FR01                    0.00               0.00        0.00  PASS
+FX transaction loss (LC) = IC loan remeasurement                   BR01            7,500,000.00       7,500,000.00        0.00  PASS
+FX transaction loss (LC) = IC loan remeasurement                   JP01                    0.00               0.00        0.00  PASS
+Intercompany cash flows net to zero                                GROUP                   0.00               0.00        0.00  PASS
+Dividends paid = dividends declared (roll-forward)                 GROUP         -80,000,000.00     -80,000,000.00        0.00  PASS
+PP&E opening NBV = BS PP&E - net 2024-12-31                        US01          550,000,000.00     550,000,000.00        0.00  PASS
+PP&E opening NBV = BS PP&E - net 2024-12-31                        UK01          150,000,000.00     150,000,000.00        0.00  PASS
+PP&E opening NBV = BS PP&E - net 2024-12-31                        DE01          176,800,000.00     176,800,000.00        0.00  PASS
+PP&E opening NBV = BS PP&E - net 2024-12-31                        FR01           93,600,000.00      93,600,000.00        0.00  PASS
+PP&E opening NBV = BS PP&E - net 2024-12-31                        BR01           83,200,000.00      83,200,000.00        0.00  PASS
+PP&E opening NBV = BS PP&E - net 2024-12-31                        JP01           89,600,000.00      89,600,000.00        0.00  PASS
+PP&E opening NBV = BS PP&E - net 2024-12-31                        GROUP       1,143,200,000.00   1,143,200,000.00        0.00  PASS
+PP&E closing NBV = BS PP&E - net 2025-12-31                        US01          560,000,000.00     560,000,000.00        0.00  PASS
+PP&E closing NBV = BS PP&E - net 2025-12-31                        UK01          167,500,000.00     167,500,000.00        0.00  PASS
+PP&E closing NBV = BS PP&E - net 2025-12-31                        DE01          206,480,000.00     206,480,000.00        0.00  PASS
+PP&E closing NBV = BS PP&E - net 2025-12-31                        FR01          107,880,000.00     107,880,000.00        0.00  PASS
+PP&E closing NBV = BS PP&E - net 2025-12-31                        BR01           85,937,500.00      85,937,500.00        0.00  PASS
+PP&E closing NBV = BS PP&E - net 2025-12-31                        JP01           95,550,000.00      95,550,000.00        0.00  PASS
+PP&E closing NBV = BS PP&E - net 2025-12-31                        GROUP       1,223,347,500.00   1,223,347,500.00        0.00  PASS
+
+117 of 117 checks passed; 0 failed.
+
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\entity_balance_sheet_usd.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\entity_income_statement_usd.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\eliminations.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\consolidated_income_statement.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\consolidated_balance_sheet.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\equity_rollforward.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\consolidated_cash_flow.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\ppe_rollforward_usd.csv
+Saved C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_mevdxf21\output\turn3\checks.csv
