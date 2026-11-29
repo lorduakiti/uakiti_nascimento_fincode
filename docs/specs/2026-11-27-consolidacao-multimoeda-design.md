@@ -61,7 +61,9 @@ Construir a base de dados contábil fictícia de uma multinacional de alimentos 
 9. O SQL de criação das tabelas fica em `data/multinational_balance.sql`, como migrations versionadas aplicadas pelo Python 3.15 (`benchmark/migrate.py`).
 10. Todo CSV de dados começa com o prefixo `data_`, e a tabela de origem tem o mesmo nome (`data_entities` → `data/data_entities.csv`). As migrations 0001–0003 foram editadas antes de qualquer envio às LLMs, e o banco foi recriado com `build_db.py --rebuild`.
 11. O ZIP da submissão é montado por `benchmark/package_submission.py`, que só inclui `conversation.json`, `explanation.pdf` e os arquivos de `data/` em CSV, XLSX ou JSON, e valida tudo antes de gravar.
-12. (2026-11-28) Cada pasta de modelo em chat, exceto `librechat_gpt_5_medium`, tem uma cópia para harness agêntico, com o prefixo trocado: `claude_` → `claude_code_` (Claude Code), `gemini_` → `agy_` (Antigravity CLI) e `openai_` → `codex_` (Codex). A cópia mantém modelo, raciocínio, prompts e dados. No `meta.json` mudam só `model_folder`, `interface`, `harness_python_version` (`null` até a sessão rodar, porque o agente usa o Python da máquina) e `notes`. Ao todo, `scripts/` tem 17 pastas de modelo.
+12. (2026-11-28) Cada pasta de modelo em chat, exceto `librechat_gpt_5_medium`, tem uma cópia para harness agêntico, com o prefixo trocado: `claude_` → `claude_code_` (Claude Code), `gemini_` → `agy_` (Antigravity CLI) e `openai_` → `codex_` (Codex). A cópia mantém modelo, raciocínio, prompts e dados. No `meta.json` mudam só `model_folder`, `interface`, `harness_python_version` (`null` até a sessão rodar, porque o agente usa o Python da máquina) e `notes`. No mesmo dia entraram as pastas de chat `gemini_neon_4_high` e `openai_gpt_6_luna_thinking`, com as cópias `agy_neon_4_high` e `codex_gpt_6_luna_thinking`. Ao todo, `scripts/` tem 21 pastas de modelo.
+13. (2026-11-28) Correção de nome: o modelo Fable é o Claude Fable 5.2 (`claude-fable-5-2`), não 5.5. As pastas `claude_fable_5.5_xhigh` e `claude_code_fable_5.5_xhigh` passaram a `claude_fable_5.2_xhigh` e `claude_code_fable_5.2_xhigh`, e o `meta.json` das duas recebeu `model_name` e `model_id` corretos. Nenhum modelo tinha rodado nessas pastas.
+14. (2026-11-28) Restauração de cópia truncada: o `turn3.py` de `gemini_neon_4_high` tinha sido salvo pela metade (1,678 de 2,157 linhas) e dava `SyntaxError`, um erro de cópia e não do modelo. O modelo gravou o arquivo com um script na própria sandbox, e o arquivo restaurado é o valor da string `turn3_code` desse script, lido com `ast`. A cópia antiga é um prefixo exato dele, byte a byte, e nenhum caractere do código do modelo mudou. Corrigido de novo, o turno 3 deu `PASS`.
 
 ## 4. Abordagens consideradas
 
@@ -445,7 +447,7 @@ uakiti_nascimento_fincode/
 │   ├── environments.json              # versão do Python -> interpretador
 │   ├── prompts/turn1.md, turn2.md, turn3.md
 │   └── tests/                         # unittest (py -3.15)
-├── scripts/<modelo>/                  # 17 pastas: 9 em chat (seção 10) e 8 agênticas (regra 12)
+├── scripts/<modelo>/                  # 21 pastas: 11 em chat (seção 10) e 10 agênticas (regra 12)
 ├── docs/specs/, docs/plans/
 ├── .gitignore, .env_example           # versionados; o .env é local (ignorado)
 └── conversation.json, explanation.pdf, AGENTS.md, README.md, edital (.pdf/.md)
