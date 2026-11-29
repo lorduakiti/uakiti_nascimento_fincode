@@ -1,0 +1,66 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sum 2024-12-31 (USD),US01,0.00,0.00,0.00,PASS
+Balance sheet balances 2024-12-31 (USD),US01,1546000000.00,1546000000.00,0.00,PASS
+"Reported CTA 2024-12-31 (USD, debit positive)",US01,0.00,0.00,0.00,PASS
+Trial balance sum 2025-12-31 (USD),US01,0.00,0.00,0.00,PASS
+Balance sheet balances 2025-12-31 (USD),US01,1607640000.00,1607640000.00,0.00,PASS
+Trial balance sum 2024-12-31 (GBP),UK01,0.00,0.00,0.00,PASS
+Balance sheet balances 2024-12-31 (USD),UK01,278750000.00,278750000.00,0.00,PASS
+"Reported CTA 2024-12-31 (USD, debit positive)",UK01,25000000.00,25000000.00,0.00,PASS
+Trial balance sum 2025-12-31 (GBP),UK01,0.00,0.00,0.00,PASS
+Balance sheet balances 2025-12-31 (USD),UK01,308870000.00,308870000.00,0.00,PASS
+Trial balance sum 2024-12-31 (EUR),DE01,0.00,0.00,0.00,PASS
+Balance sheet balances 2024-12-31 (USD),DE01,306800000.00,306800000.00,0.00,PASS
+"Reported CTA 2024-12-31 (USD, debit positive)",DE01,22160000.00,22160000.00,0.00,PASS
+Trial balance sum 2025-12-31 (EUR),DE01,0.00,0.00,0.00,PASS
+Balance sheet balances 2025-12-31 (USD),DE01,358857600.00,358857600.00,0.00,PASS
+Trial balance sum 2024-12-31 (EUR),FR01,0.00,0.00,0.00,PASS
+Balance sheet balances 2024-12-31 (USD),FR01,169520000.00,169520000.00,0.00,PASS
+"Reported CTA 2024-12-31 (USD, debit positive)",FR01,14480000.00,14480000.00,0.00,PASS
+Trial balance sum 2025-12-31 (EUR),FR01,0.00,0.00,0.00,PASS
+Balance sheet balances 2025-12-31 (USD),FR01,209380000.00,209380000.00,0.00,PASS
+Trial balance sum 2024-12-31 (BRL),BR01,0.00,0.00,0.00,PASS
+Balance sheet balances 2024-12-31 (USD),BR01,145600000.00,145600000.00,0.00,PASS
+"Reported CTA 2024-12-31 (USD, debit positive)",BR01,41000000.00,41000000.00,0.00,PASS
+Trial balance sum 2025-12-31 (BRL),BR01,0.00,0.00,0.00,PASS
+Balance sheet balances 2025-12-31 (USD),BR01,163536987.3046875,163536987.3046875,0.00,PASS
+Trial balance sum 2024-12-31 (JPY),JP01,0.00,0.00,0.00,PASS
+Balance sheet balances 2024-12-31 (USD),JP01,188800000.00,188800000.00,0.00,PASS
+"Reported CTA 2024-12-31 (USD, debit positive)",JP01,42240000.00,42240000.00,0.00,PASS
+Trial balance sum 2025-12-31 (JPY),JP01,0.00,0.00,0.00,PASS
+Balance sheet balances 2025-12-31 (USD),JP01,201025500.00,201025500.00,0.00,PASS
+"Elimination nets to zero 2024-12-31: Intercompany loan: US01 to BR01 (USD, due 2028-12-31)",GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2024-12-31: Investment in subsidiaries: US01 in UK01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2024-12-31: Investment in subsidiaries: US01 in DE01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2024-12-31: Investment in subsidiaries: US01 in FR01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2024-12-31: Investment in subsidiaries: US01 in BR01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2024-12-31: Investment in subsidiaries: US01 in JP01,GROUP,0.00,0.00,0.00,PASS
+"Elimination nets to zero 2025-12-31: Intercompany loan: US01 to BR01 (USD, due 2028-12-31)",GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany sales of goods: IC-2025-001 (US01 to DE01),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany sales of goods: IC-2025-002 (US01 to FR01),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany interest: IC-2025-003 (US01 to BR01),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany dividend: EV-2025-001 (UK01 to US01),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany dividend: EV-2025-003 (JP01 to US01),GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Investment in subsidiaries: US01 in UK01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Investment in subsidiaries: US01 in DE01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Investment in subsidiaries: US01 in FR01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Investment in subsidiaries: US01 in BR01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Investment in subsidiaries: US01 in JP01,GROUP,0.00,0.00,0.00,PASS
+Balance sheet balances 2024-12-31 (USD),GROUP,2089470000.00,2089470000.00,0.00,PASS
+Residual after elimination 2024-12-31: account 1600,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2024-12-31: account 1700,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2024-12-31: account 2700,GROUP,0.00,0.00,0.00,PASS
+Balance sheet balances 2025-12-31 (USD),GROUP,2293110087.3046875,2293110087.3046875,0.00,PASS
+Residual after elimination 2025-12-31: account 1600,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2025-12-31: account 1700,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2025-12-31: account 2700,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2025-12-31: account 4100,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2025-12-31: account 7000,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2025-12-31: account 7110,GROUP,0.00,0.00,0.00,PASS
+Residual after elimination 2025-12-31: account 7300,GROUP,0.00,0.00,0.00,PASS
+Consolidated IS covers all income accounts,GROUP,244822020.00,244822020.00,0.00,PASS
+Dividends remaining equal external dividends,GROUP,80000000.00,80000000.00,0.00,PASS
+Equity roll-forward closing balance: Share capital,GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing balance: Retained earnings,GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing balance: Accumulated other comprehensive income,GROUP,-87899432.6953125,-87899432.6953125,0.00,PASS
+Equity roll-forward closing balance: Total equity,GROUP,1289922587.3046875,1289922587.3046875,0.00,PASS

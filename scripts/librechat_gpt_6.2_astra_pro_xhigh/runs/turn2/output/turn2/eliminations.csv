@@ -1,0 +1,35 @@
+period_end,elimination,line_item,amount_usd
+2024-12-31,"Intercompany loan: US01 to BR01 (USD, due 2028-12-31)",Intercompany loan payable,50000000.00
+2024-12-31,"Intercompany loan: US01 to BR01 (USD, due 2028-12-31)",Intercompany loan receivable,-50000000.00
+2024-12-31,Investment in subsidiaries: US01 in UK01,Share capital,120000000.00
+2024-12-31,Investment in subsidiaries: US01 in UK01,Investment in subsidiaries,-120000000.00
+2024-12-31,Investment in subsidiaries: US01 in DE01,Share capital,120000000.00
+2024-12-31,Investment in subsidiaries: US01 in DE01,Investment in subsidiaries,-120000000.00
+2024-12-31,Investment in subsidiaries: US01 in FR01,Share capital,66000000.00
+2024-12-31,Investment in subsidiaries: US01 in FR01,Investment in subsidiaries,-66000000.00
+2024-12-31,Investment in subsidiaries: US01 in BR01,Share capital,100000000.00
+2024-12-31,Investment in subsidiaries: US01 in BR01,Investment in subsidiaries,-100000000.00
+2024-12-31,Investment in subsidiaries: US01 in JP01,Share capital,90000000.00
+2024-12-31,Investment in subsidiaries: US01 in JP01,Investment in subsidiaries,-90000000.00
+2025-12-31,"Intercompany loan: US01 to BR01 (USD, due 2028-12-31)",Intercompany loan payable,50000000.00
+2025-12-31,"Intercompany loan: US01 to BR01 (USD, due 2028-12-31)",Intercompany loan receivable,-50000000.00
+2025-12-31,Intercompany sales of goods: IC-2025-001 (US01 to DE01),Revenue - intercompany,66000000.00
+2025-12-31,Intercompany sales of goods: IC-2025-001 (US01 to DE01),Cost of goods sold,-66000000.00
+2025-12-31,Intercompany sales of goods: IC-2025-002 (US01 to FR01),Revenue - intercompany,44000000.00
+2025-12-31,Intercompany sales of goods: IC-2025-002 (US01 to FR01),Cost of goods sold,-44000000.00
+2025-12-31,Intercompany interest: IC-2025-003 (US01 to BR01),Interest income - intercompany,4000000.00
+2025-12-31,Intercompany interest: IC-2025-003 (US01 to BR01),Interest expense - intercompany,-4000000.00
+2025-12-31,Intercompany dividend: EV-2025-001 (UK01 to US01),Dividend income - intercompany,27400000.00
+2025-12-31,Intercompany dividend: EV-2025-001 (UK01 to US01),Dividends declared,-27400000.00
+2025-12-31,Intercompany dividend: EV-2025-003 (JP01 to US01),Dividend income - intercompany,10880000.00
+2025-12-31,Intercompany dividend: EV-2025-003 (JP01 to US01),Dividends declared,-10880000.00
+2025-12-31,Investment in subsidiaries: US01 in UK01,Share capital,120000000.00
+2025-12-31,Investment in subsidiaries: US01 in UK01,Investment in subsidiaries,-120000000.00
+2025-12-31,Investment in subsidiaries: US01 in DE01,Share capital,120000000.00
+2025-12-31,Investment in subsidiaries: US01 in DE01,Investment in subsidiaries,-120000000.00
+2025-12-31,Investment in subsidiaries: US01 in FR01,Share capital,66000000.00
+2025-12-31,Investment in subsidiaries: US01 in FR01,Investment in subsidiaries,-66000000.00
+2025-12-31,Investment in subsidiaries: US01 in BR01,Share capital,110200000.00
+2025-12-31,Investment in subsidiaries: US01 in BR01,Investment in subsidiaries,-110200000.00
+2025-12-31,Investment in subsidiaries: US01 in JP01,Share capital,90000000.00
+2025-12-31,Investment in subsidiaries: US01 in JP01,Investment in subsidiaries,-90000000.00
