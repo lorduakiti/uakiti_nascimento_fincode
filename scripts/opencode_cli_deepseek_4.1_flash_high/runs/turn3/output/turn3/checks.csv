@@ -1,0 +1,177 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (2024-12-31),US01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),US01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),US01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),US01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),JP01,0.000000,0.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,US01,0.000000,0.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,UK01,-25000000.000000,-25000000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,DE01,-22160000.000000,-22160000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,FR01,-14480000.000000,-14480000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,BR01,-41000000.000000,-41000000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,JP01,-42240000.000000,-42240000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,US01,560000000.000000,560000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,UK01,125000000.000000,125000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,DE01,178000000.000000,178000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,FR01,93000000.000000,93000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,BR01,550000000.000000,550000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,JP01,14700000000.000000,14700000000.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,US01,80000000.000000,80000000.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,UK01,20000000.000000,20000000.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,DE01,0.000000,0.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,FR01,0.000000,0.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,BR01,0.000000,0.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,JP01,1600000000.000000,1600000000.000000,0.000000,PASS
+Intercompany loan receivable equals payable in USD,US01/BR01,50000000.000000,50000000.000000,0.000000,PASS
+Intercompany loan receivable equals payable in USD,US01/BR01,50000000.000000,50000000.000000,0.000000,PASS
+Intercompany sales revenue agrees to transactions,US01,110000000.000000,110000000.000000,0.000000,PASS
+Intercompany interest income agrees to transactions,US01,4000000.000000,4000000.000000,0.000000,PASS
+Dividend income agrees to subsidiary dividends,US01,38280000.000000,38280000.000000,0.000000,PASS
+Elimination entry nets to zero: Intercompany loan (US01 to BR01) (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (UK01) (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (DE01) (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (FR01) (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (BR01) (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (JP01) (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Intercompany loan (US01 to BR01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Intercompany interest (US01 to BR01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Intercompany sales of goods (US01 to DE01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Intercompany sales of goods (US01 to FR01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Intercompany dividend (UK01 to US01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Intercompany dividend (JP01 to US01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (UK01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (DE01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (FR01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (BR01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Elimination entry nets to zero: Investment in subsidiaries (JP01) (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Consolidated balance sheet balances (2024-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Consolidated balance sheet balances (2025-12-31),GROUP,0.000000,0.000000,0.000000,PASS
+Equity rollforward closing agrees to consolidated balance sheet: Share capital,GROUP,400000000.000000,400000000.000000,0.000000,PASS
+Equity rollforward closing agrees to consolidated balance sheet: Retained earnings,GROUP,977822020.000000,977822020.000000,0.000000,PASS
+Equity rollforward closing agrees to consolidated balance sheet: Accumulated other comprehensive income,GROUP,-87899432.695312,-87899432.695312,0.000000,PASS
+Equity rollforward closing agrees to consolidated balance sheet: Total equity,GROUP,1289922587.304688,1289922587.304688,0.000000,PASS
+Equity rollforward opening agrees to consolidated balance sheet: Share capital,GROUP,400000000.000000,400000000.000000,0.000000,PASS
+Equity rollforward opening agrees to consolidated balance sheet: Retained earnings,GROUP,813000000.000000,813000000.000000,0.000000,PASS
+Equity rollforward opening agrees to consolidated balance sheet: Accumulated other comprehensive income,GROUP,-144880000.000000,-144880000.000000,0.000000,PASS
+Equity rollforward opening agrees to consolidated balance sheet: Total equity,GROUP,1068120000.000000,1068120000.000000,0.000000,PASS
+Consolidated net income agrees to income statement lines,GROUP,244822020.000000,244822020.000000,0.000000,PASS
+Consolidated total assets agrees to entity assets less eliminations (2024-12-31),GROUP,2089470000.000000,2089470000.000000,0.000000,PASS
+Consolidated total liabilities agrees to entity liabilities less eliminations (2024-12-31),GROUP,1021350000.000000,1021350000.000000,0.000000,PASS
+Consolidated share capital agrees to entity share capital less subsidiaries (2024-12-31),GROUP,400000000.000000,400000000.000000,0.000000,PASS
+Eliminated investment agrees to parent investment (2024-12-31),GROUP,496000000.000000,496000000.000000,0.000000,PASS
+Eliminated intercompany loan agrees to parent receivable (2024-12-31),GROUP,50000000.000000,50000000.000000,0.000000,PASS
+Consolidated total assets agrees to entity assets less eliminations (2025-12-31),GROUP,2293110087.304688,2293110087.304688,0.000000,PASS
+Consolidated total liabilities agrees to entity liabilities less eliminations (2025-12-31),GROUP,1003187500.000000,1003187500.000000,0.000000,PASS
+Consolidated share capital agrees to entity share capital less subsidiaries (2025-12-31),GROUP,400000000.000000,400000000.000000,0.000000,PASS
+Eliminated investment agrees to parent investment (2025-12-31),GROUP,506200000.000000,506200000.000000,0.000000,PASS
+Eliminated intercompany loan agrees to parent receivable (2025-12-31),GROUP,50000000.000000,50000000.000000,0.000000,PASS
+Eliminated intercompany revenue agrees to parent revenue,GROUP,110000000.000000,110000000.000000,0.000000,PASS
+Eliminated intercompany interest agrees to parent interest income,GROUP,4000000.000000,4000000.000000,0.000000,PASS
+Eliminated intercompany dividends agree to parent dividend income,GROUP,38280000.000000,38280000.000000,0.000000,PASS
+Consolidated retained earnings rollforward,GROUP,977822020.000000,977822020.000000,0.000000,PASS
+Consolidated retained earnings agrees to sum of entity retained earnings,GROUP,977822020.000000,977822020.000000,0.000000,PASS
+Consolidated net income agrees to entity net income less intercompany dividends,GROUP,244822020.000000,244822020.000000,0.000000,PASS
+Consolidated revenue agrees to entity revenue less intercompany revenue,GROUP,2894144000.000000,2894144000.000000,0.000000,PASS
+Consolidated cost of goods sold agrees to entity cost of goods sold plus elimination,GROUP,-1805900800.000000,-1805900800.000000,0.000000,PASS
+Consolidated AOCI agrees to sum of entity CTAs (2024-12-31),GROUP,-144880000.000000,-144880000.000000,0.000000,PASS
+Consolidated AOCI agrees to sum of entity CTAs (2025-12-31),GROUP,-87899432.695312,-87899432.695312,0.000000,PASS
+PPE rollforward foots: Gross cost,US01,970000000.000000,970000000.000000,0.000000,PASS
+PPE rollforward foots: Accumulated depreciation,US01,-410000000.000000,-410000000.000000,0.000000,PASS
+PPE rollforward foots: Net book value,US01,560000000.000000,560000000.000000,0.000000,PASS
+PPE rollforward foots: Gross cost,UK01,268000000.000000,268000000.000000,0.000000,PASS
+PPE rollforward foots: Accumulated depreciation,UK01,-100500000.000000,-100500000.000000,0.000000,PASS
+PPE rollforward foots: Net book value,UK01,167500000.000000,167500000.000000,0.000000,PASS
+PPE rollforward foots: Gross cost,DE01,336400000.000000,336400000.000000,0.000000,PASS
+PPE rollforward foots: Accumulated depreciation,DE01,-129920000.000000,-129920000.000000,0.000000,PASS
+PPE rollforward foots: Net book value,DE01,206480000.000000,206480000.000000,0.000000,PASS
+PPE rollforward foots: Gross cost,FR01,179800000.000000,179800000.000000,0.000000,PASS
+PPE rollforward foots: Accumulated depreciation,FR01,-71920000.000000,-71920000.000000,0.000000,PASS
+PPE rollforward foots: Net book value,FR01,107880000.000000,107880000.000000,0.000000,PASS
+PPE rollforward foots: Gross cost,BR01,123437500.000000,123437500.000000,0.000000,PASS
+PPE rollforward foots: Accumulated depreciation,BR01,-37500000.000000,-37500000.000000,0.000000,PASS
+PPE rollforward foots: Net book value,BR01,85937500.000000,85937500.000000,0.000000,PASS
+PPE rollforward foots: Gross cost,JP01,159250000.000000,159250000.000000,0.000000,PASS
+PPE rollforward foots: Accumulated depreciation,JP01,-63700000.000000,-63700000.000000,0.000000,PASS
+PPE rollforward foots: Net book value,JP01,95550000.000000,95550000.000000,0.000000,PASS
+PPE rollforward foots: Gross cost,GROUP,2036887500.000000,2036887500.000000,0.000000,PASS
+PPE rollforward foots: Accumulated depreciation,GROUP,-813540000.000000,-813540000.000000,0.000000,PASS
+PPE rollforward foots: Net book value,GROUP,1223347500.000000,1223347500.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Opening balance,US01,550000000.000000,550000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Additions,US01,70000000.000000,70000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Depreciation,US01,-60000000.000000,-60000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference,US01,0.000000,0.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Closing balance,US01,560000000.000000,560000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Opening balance,UK01,150000000.000000,150000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Additions,UK01,26000000.000000,26000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Depreciation,UK01,-19500000.000000,-19500000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference,UK01,11000000.000000,11000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Closing balance,UK01,167500000.000000,167500000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Opening balance,DE01,176800000.000000,176800000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Additions,DE01,33000000.000000,33000000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Depreciation,DE01,-24200000.000000,-24200000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference,DE01,20880000.000000,20880000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Closing balance,DE01,206480000.000000,206480000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Opening balance,FR01,93600000.000000,93600000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Additions,FR01,16500000.000000,16500000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Depreciation,FR01,-13200000.000000,-13200000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference,FR01,10980000.000000,10980000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Closing balance,FR01,107880000.000000,107880000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Opening balance,BR01,83200000.000000,83200000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Additions,BR01,14745600.000000,14745600.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Depreciation,BR01,-9830400.000000,-9830400.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference,BR01,-2177700.000000,-2177700.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Closing balance,BR01,85937500.000000,85937500.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Opening balance,JP01,89600000.000000,89600000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Additions,JP01,16750000.000000,16750000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Depreciation,JP01,-12060000.000000,-12060000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference,JP01,1260000.000000,1260000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Closing balance,JP01,95550000.000000,95550000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Opening balance,GROUP,1143200000.000000,1143200000.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Additions,GROUP,176995600.000000,176995600.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Depreciation,GROUP,-138790400.000000,-138790400.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference,GROUP,41942300.000000,41942300.000000,0.000000,PASS
+PPE net book value equals gross cost plus accumulated depreciation: Closing balance,GROUP,1223347500.000000,1223347500.000000,0.000000,PASS
+PPE net book value agrees to consolidated balance sheet (2024-12-31),GROUP,1143200000.000000,1143200000.000000,0.000000,PASS
+PPE net book value agrees to consolidated balance sheet (2025-12-31),GROUP,1223347500.000000,1223347500.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2024-12-31),US01,550000000.000000,550000000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2025-12-31),US01,560000000.000000,560000000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2024-12-31),UK01,150000000.000000,150000000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2025-12-31),UK01,167500000.000000,167500000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2024-12-31),DE01,176800000.000000,176800000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2025-12-31),DE01,206480000.000000,206480000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2024-12-31),FR01,93600000.000000,93600000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2025-12-31),FR01,107880000.000000,107880000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2024-12-31),BR01,83200000.000000,83200000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2025-12-31),BR01,85937500.000000,85937500.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2024-12-31),JP01,89600000.000000,89600000.000000,0.000000,PASS
+PPE net book value agrees to entity balance sheet (2025-12-31),JP01,95550000.000000,95550000.000000,0.000000,PASS
+PPE depreciation agrees to consolidated income statement,GROUP,-138790400.000000,-138790400.000000,0.000000,PASS
+Cash flow section foots: Operating,GROUP,341064970.000000,341064970.000000,0.000000,PASS
+Cash flow section foots: Investing,GROUP,-176995600.000000,-176995600.000000,0.000000,PASS
+Cash flow section foots: Financing,GROUP,-134300000.000000,-134300000.000000,0.000000,PASS
+"Operating, investing and financing cash flows plus exchange effect equal net change",GROUP,52978837.304688,52978837.304688,0.000000,PASS
+Beginning cash plus net change equals ending cash,GROUP,385698837.304688,385698837.304688,0.000000,PASS
+Cash flow ending cash agrees to consolidated balance sheet,GROUP,385698837.304688,385698837.304688,0.000000,PASS
+Cash flow beginning cash agrees to consolidated balance sheet,GROUP,332720000.000000,332720000.000000,0.000000,PASS
+Cash flow net income agrees to consolidated income statement,GROUP,244822020.000000,244822020.000000,0.000000,PASS
+Cash flow dividends paid agrees to external dividends,GROUP,-80000000.000000,-80000000.000000,0.000000,PASS
+Cash flow capital expenditures agrees to PPE additions,GROUP,-176995600.000000,-176995600.000000,0.000000,PASS

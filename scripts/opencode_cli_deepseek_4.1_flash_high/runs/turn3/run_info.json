@@ -1,0 +1,23 @@
+{
+  "model_folder": "opencode_cli_deepseek_4.1_flash_high",
+  "turn": 3,
+  "script": "turn3.py",
+  "script_sha256": "0abe81fac9903c7be1dbdf6652ed95f3dc19cc4c662f55a6b8f3f3447b73a3b3",
+  "started_utc": "2026-11-29T08:13:16+00:00",
+  "duration_seconds": 1.1,
+  "exit_code": 0,
+  "timeout_seconds": 600,
+  "sandbox": "C:\\Users\\LORDUA~1\\AppData\\Local\\Temp\\fincode_run_xtdzm6l0",
+  "environment": {
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "python_path": "C:\\Users\\lorduakiti\\.venvs\\fincode-py3.13.15\\Scripts\\python.exe",
+  "python_version": "3.13.15",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "inputs_modified": [],
+  "files_outside_output": [],
+  "meta_test_python_version": "3.13.15"
+}

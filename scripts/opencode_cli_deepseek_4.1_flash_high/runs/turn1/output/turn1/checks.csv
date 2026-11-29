@@ -1,0 +1,48 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (2024-12-31),US01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),US01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2024-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Trial balance sums to zero (2025-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),US01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),US01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),UK01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),DE01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),FR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),BR01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2024-12-31),JP01,0.000000,0.000000,0.000000,PASS
+Translated balance sheet balances (2025-12-31),JP01,0.000000,0.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,US01,0.000000,0.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,UK01,-25000000.000000,-25000000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,DE01,-22160000.000000,-22160000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,FR01,-14480000.000000,-14480000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,BR01,-41000000.000000,-41000000.000000,0.000000,PASS
+2024 CTA agrees to opening translated equity,JP01,-42240000.000000,-42240000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,US01,560000000.000000,560000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,UK01,125000000.000000,125000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,DE01,178000000.000000,178000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,FR01,93000000.000000,93000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,BR01,550000000.000000,550000000.000000,0.000000,PASS
+PPE rollforward closing agrees to trial balance,JP01,14700000000.000000,14700000000.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,US01,80000000.000000,80000000.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,UK01,20000000.000000,20000000.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,DE01,0.000000,0.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,FR01,0.000000,0.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,BR01,0.000000,0.000000,0.000000,PASS
+Dividends agree between trial balance and equity events,JP01,1600000000.000000,1600000000.000000,0.000000,PASS
+Intercompany loan receivable equals payable in USD,US01/BR01,50000000.000000,50000000.000000,0.000000,PASS
+Intercompany loan receivable equals payable in USD,US01/BR01,50000000.000000,50000000.000000,0.000000,PASS
+Intercompany sales revenue agrees to transactions,US01,110000000.000000,110000000.000000,0.000000,PASS
+Intercompany interest income agrees to transactions,US01,4000000.000000,4000000.000000,0.000000,PASS
+Dividend income agrees to subsidiary dividends,US01,38280000.000000,38280000.000000,0.000000,PASS

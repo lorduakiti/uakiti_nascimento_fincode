@@ -1,0 +1,21 @@
+component,line_item,amount_usd
+Share capital,Opening balance,400000000.000000
+Share capital,Net income,0.000000
+Share capital,Dividends declared,0.000000
+Share capital,Other comprehensive income,0.000000
+Share capital,Closing balance,400000000.000000
+Retained earnings,Opening balance,813000000.000000
+Retained earnings,Net income,244822020.000000
+Retained earnings,Dividends declared,-80000000.000000
+Retained earnings,Other comprehensive income,0.000000
+Retained earnings,Closing balance,977822020.000000
+Accumulated other comprehensive income,Opening balance,-144880000.000000
+Accumulated other comprehensive income,Net income,0.000000
+Accumulated other comprehensive income,Dividends declared,0.000000
+Accumulated other comprehensive income,Other comprehensive income,56980567.304688
+Accumulated other comprehensive income,Closing balance,-87899432.695312
+Total equity,Opening balance,1068120000.000000
+Total equity,Net income,244822020.000000
+Total equity,Dividends declared,-80000000.000000
+Total equity,Other comprehensive income,56980567.304688
+Total equity,Closing balance,1289922587.304688

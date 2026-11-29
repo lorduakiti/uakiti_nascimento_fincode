@@ -1,0 +1,395 @@
+
+========================================================================================================================
+TRANSLATION RATES USED (USD PER ONE UNIT OF CURRENCY)
+========================================================================================================================
+currency  closing_2024  average_2025  closing_2025
+     USD      1.000000      1.000000      1.000000
+     GBP      1.250000      1.300000      1.340000
+     EUR      1.040000      1.100000      1.160000
+     BRL      0.160000      0.163840      0.156250
+     JPY      0.006400      0.006700      0.006500
+
+========================================================================================================================
+TRANSLATED ENTITY BALANCE SHEET AT 2024-12-31 (USD)
+========================================================================================================================
+entity_id                                      US01           UK01           DE01           FR01           BR01           JP01
+line_item                                                                                                                     
+Cash and cash equivalents            180,000,000.00  50,000,000.00  31,200,000.00  18,720,000.00  14,400,000.00  38,400,000.00
+Trade receivables                    150,000,000.00  43,750,000.00  46,800,000.00  31,200,000.00  25,600,000.00  35,200,000.00
+Inventories                          120,000,000.00  35,000,000.00  52,000,000.00  26,000,000.00  22,400,000.00  25,600,000.00
+Property plant and equipment - net   550,000,000.00 150,000,000.00 176,800,000.00  93,600,000.00  83,200,000.00  89,600,000.00
+Investment in subsidiaries           496,000,000.00           0.00           0.00           0.00           0.00           0.00
+Intercompany loan receivable          50,000,000.00           0.00           0.00           0.00           0.00           0.00
+Total assets                       1,546,000,000.00 278,750,000.00 306,800,000.00 169,520,000.00 145,600,000.00 188,800,000.00
+Trade payables                       110,000,000.00  37,500,000.00  41,600,000.00  22,880,000.00  19,200,000.00  28,800,000.00
+Income taxes payable                  20,000,000.00   6,250,000.00   4,160,000.00   3,120,000.00   2,400,000.00   3,840,000.00
+Long-term debt                       600,000,000.00           0.00  83,200,000.00           0.00           0.00  38,400,000.00
+Intercompany loan payable                      0.00           0.00           0.00           0.00  50,000,000.00           0.00
+Total liabilities                    730,000,000.00  43,750,000.00 128,960,000.00  26,000,000.00  71,600,000.00  71,040,000.00
+Share capital                        400,000,000.00 120,000,000.00 120,000,000.00  66,000,000.00 100,000,000.00  90,000,000.00
+Retained earnings                    416,000,000.00 140,000,000.00  80,000,000.00  92,000,000.00  15,000,000.00  70,000,000.00
+Cumulative translation adjustment              0.00 -25,000,000.00 -22,160,000.00 -14,480,000.00 -41,000,000.00 -42,240,000.00
+Total equity                         816,000,000.00 235,000,000.00 177,840,000.00 143,520,000.00  74,000,000.00 117,760,000.00
+Total liabilities and equity       1,546,000,000.00 278,750,000.00 306,800,000.00 169,520,000.00 145,600,000.00 188,800,000.00
+
+========================================================================================================================
+TRANSLATED ENTITY BALANCE SHEET AT 2025-12-31 AFTER CLOSING (USD)
+========================================================================================================================
+entity_id                                      US01           UK01           DE01           FR01           BR01           JP01
+line_item                                                                                                                     
+Cash and cash equivalents            201,440,000.00  50,250,000.00  31,737,600.00  36,540,000.00  25,255,737.30  40,475,500.00
+Trade receivables                    162,000,000.00  50,920,000.00  56,840,000.00  37,120,000.00  28,125,000.00  37,700,000.00
+Inventories                          128,000,000.00  40,200,000.00  63,800,000.00  27,840,000.00  24,218,750.00  27,300,000.00
+Property plant and equipment - net   560,000,000.00 167,500,000.00 206,480,000.00 107,880,000.00  85,937,500.00  95,550,000.00
+Investment in subsidiaries           506,200,000.00           0.00           0.00           0.00           0.00           0.00
+Intercompany loan receivable          50,000,000.00           0.00           0.00           0.00           0.00           0.00
+Total assets                       1,607,640,000.00 308,870,000.00 358,857,600.00 209,380,000.00 163,536,987.30 201,025,500.00
+Trade payables                       116,000,000.00  41,540,000.00  49,880,000.00  23,780,000.00  20,312,500.00  30,225,000.00
+Income taxes payable                  22,000,000.00   7,035,000.00   5,220,000.00   3,770,000.00   2,500,000.00   4,225,000.00
+Long-term debt                       550,000,000.00           0.00  81,200,000.00           0.00           0.00  45,500,000.00
+Intercompany loan payable                      0.00           0.00           0.00           0.00  50,000,000.00           0.00
+Total liabilities                    688,000,000.00  48,575,000.00 136,300,000.00  27,550,000.00  72,812,500.00  79,950,000.00
+Share capital                        400,000,000.00 120,000,000.00 120,000,000.00  66,000,000.00 110,200,000.00  90,000,000.00
+Retained earnings                    519,640,000.00 146,725,000.00 102,946,000.00 112,625,000.00  24,525,120.00  71,360,900.00
+Cumulative translation adjustment              0.00  -6,430,000.00    -388,400.00   3,205,000.00 -44,000,632.70 -40,285,400.00
+Total equity                         919,640,000.00 260,295,000.00 222,557,600.00 181,830,000.00  90,724,487.30 121,075,500.00
+Total liabilities and equity       1,607,640,000.00 308,870,000.00 358,857,600.00 209,380,000.00 163,536,987.30 201,025,500.00
+
+========================================================================================================================
+TRANSLATED ENTITY INCOME STATEMENT FOR FY2025 (USD)
+========================================================================================================================
+entity_id                                               US01            UK01            DE01            FR01            BR01            JP01
+line_item                                                                                                                                   
+Revenue - third parties                     1,200,000,000.00  416,000,000.00  462,000,000.00  286,000,000.00  262,144,000.00  268,000,000.00
+Revenue - intercompany                        110,000,000.00            0.00            0.00            0.00            0.00            0.00
+Cost of goods sold                           -780,000,000.00 -260,000,000.00 -319,000,000.00 -192,500,000.00 -183,500,800.00 -180,900,000.00
+Selling general and administrative expenses  -260,000,000.00  -91,000,000.00  -82,500,000.00  -52,800,000.00  -49,152,000.00  -56,950,000.00
+Depreciation expense                          -60,000,000.00  -19,500,000.00  -24,200,000.00  -13,200,000.00   -9,830,400.00  -12,060,000.00
+Interest income - intercompany                  4,000,000.00            0.00            0.00            0.00            0.00            0.00
+Interest expense - external                   -30,000,000.00            0.00   -3,520,000.00            0.00            0.00     -603,000.00
+Interest expense - intercompany                         0.00            0.00            0.00            0.00   -4,000,000.00            0.00
+Foreign exchange transaction gain (loss)                0.00            0.00            0.00            0.00   -1,228,800.00            0.00
+Dividend income - intercompany                 38,280,000.00            0.00            0.00            0.00            0.00            0.00
+Income tax expense                            -38,640,000.00  -11,375,000.00   -9,834,000.00   -6,875,000.00   -4,906,880.00   -5,246,100.00
+Net income                                    183,640,000.00   34,125,000.00   22,946,000.00   20,625,000.00    9,525,120.00   12,240,900.00
+
+========================================================================================================================
+INTERCOMPANY ELIMINATIONS (JOURNAL SIGNS: DEBIT POSITIVE, CREDIT NEGATIVE)
+========================================================================================================================
+period_end                                elimination                       line_item      amount_usd
+2024-12-31           Intercompany loan (US01 to BR01)    Intercompany loan receivable  -50,000,000.00
+2024-12-31           Intercompany loan (US01 to BR01)       Intercompany loan payable   50,000,000.00
+2024-12-31          Investment in subsidiaries (UK01)      Investment in subsidiaries -120,000,000.00
+2024-12-31          Investment in subsidiaries (UK01)                   Share capital  120,000,000.00
+2024-12-31          Investment in subsidiaries (DE01)      Investment in subsidiaries -120,000,000.00
+2024-12-31          Investment in subsidiaries (DE01)                   Share capital  120,000,000.00
+2024-12-31          Investment in subsidiaries (FR01)      Investment in subsidiaries  -66,000,000.00
+2024-12-31          Investment in subsidiaries (FR01)                   Share capital   66,000,000.00
+2024-12-31          Investment in subsidiaries (BR01)      Investment in subsidiaries -100,000,000.00
+2024-12-31          Investment in subsidiaries (BR01)                   Share capital  100,000,000.00
+2024-12-31          Investment in subsidiaries (JP01)      Investment in subsidiaries  -90,000,000.00
+2024-12-31          Investment in subsidiaries (JP01)                   Share capital   90,000,000.00
+2025-12-31           Intercompany loan (US01 to BR01)    Intercompany loan receivable  -50,000,000.00
+2025-12-31           Intercompany loan (US01 to BR01)       Intercompany loan payable   50,000,000.00
+2025-12-31       Intercompany interest (US01 to BR01)  Interest income - intercompany    4,000,000.00
+2025-12-31       Intercompany interest (US01 to BR01) Interest expense - intercompany   -4,000,000.00
+2025-12-31 Intercompany sales of goods (US01 to DE01)          Revenue - intercompany   66,000,000.00
+2025-12-31 Intercompany sales of goods (US01 to DE01)              Cost of goods sold  -66,000,000.00
+2025-12-31 Intercompany sales of goods (US01 to FR01)          Revenue - intercompany   44,000,000.00
+2025-12-31 Intercompany sales of goods (US01 to FR01)              Cost of goods sold  -44,000,000.00
+2025-12-31       Intercompany dividend (UK01 to US01)  Dividend income - intercompany   27,400,000.00
+2025-12-31       Intercompany dividend (UK01 to US01)              Dividends declared  -27,400,000.00
+2025-12-31       Intercompany dividend (JP01 to US01)  Dividend income - intercompany   10,880,000.00
+2025-12-31       Intercompany dividend (JP01 to US01)              Dividends declared  -10,880,000.00
+2025-12-31          Investment in subsidiaries (UK01)      Investment in subsidiaries -120,000,000.00
+2025-12-31          Investment in subsidiaries (UK01)                   Share capital  120,000,000.00
+2025-12-31          Investment in subsidiaries (DE01)      Investment in subsidiaries -120,000,000.00
+2025-12-31          Investment in subsidiaries (DE01)                   Share capital  120,000,000.00
+2025-12-31          Investment in subsidiaries (FR01)      Investment in subsidiaries  -66,000,000.00
+2025-12-31          Investment in subsidiaries (FR01)                   Share capital   66,000,000.00
+2025-12-31          Investment in subsidiaries (BR01)      Investment in subsidiaries -110,200,000.00
+2025-12-31          Investment in subsidiaries (BR01)                   Share capital  110,200,000.00
+2025-12-31          Investment in subsidiaries (JP01)      Investment in subsidiaries  -90,000,000.00
+2025-12-31          Investment in subsidiaries (JP01)                   Share capital   90,000,000.00
+
+========================================================================================================================
+CONSOLIDATED INCOME STATEMENT FOR FY2025 (USD)
+========================================================================================================================
+                                  line_item        amount_usd
+                                    Revenue  2,894,144,000.00
+                         Cost of goods sold -1,805,900,800.00
+Selling general and administrative expenses   -592,402,000.00
+                       Depreciation expense   -138,790,400.00
+                           Interest expense    -34,123,000.00
+   Foreign exchange transaction gain (loss)     -1,228,800.00
+                         Income tax expense    -76,876,980.00
+                                 Net income    244,822,020.00
+
+========================================================================================================================
+CONSOLIDATED BALANCE SHEET (USD)
+========================================================================================================================
+period_end                                   2024-12-31       2025-12-31
+line_item                                                               
+Cash and cash equivalents                332,720,000.00   385,698,837.30
+Trade receivables                        332,550,000.00   372,705,000.00
+Inventories                              281,000,000.00   311,358,750.00
+Property plant and equipment - net     1,143,200,000.00 1,223,347,500.00
+Total assets                           2,089,470,000.00 2,293,110,087.30
+Trade payables                           259,980,000.00   281,737,500.00
+Income taxes payable                      39,770,000.00    44,750,000.00
+Long-term debt                           721,600,000.00   676,700,000.00
+Total liabilities                      1,021,350,000.00 1,003,187,500.00
+Share capital                            400,000,000.00   400,000,000.00
+Retained earnings                        813,000,000.00   977,822,020.00
+Accumulated other comprehensive income  -144,880,000.00   -87,899,432.70
+Total equity                           1,068,120,000.00 1,289,922,587.30
+Total liabilities and equity           2,089,470,000.00 2,293,110,087.30
+
+========================================================================================================================
+CONSOLIDATED EQUITY ROLLFORWARD FOR FY2025 (USD)
+========================================================================================================================
+line_item                               Opening balance     Net income  Dividends declared  Other comprehensive income  Closing balance
+component                                                                                                                              
+Share capital                            400,000,000.00           0.00                0.00                        0.00   400,000,000.00
+Retained earnings                        813,000,000.00 244,822,020.00      -80,000,000.00                        0.00   977,822,020.00
+Accumulated other comprehensive income  -144,880,000.00           0.00                0.00               56,980,567.30   -87,899,432.70
+Total equity                           1,068,120,000.00 244,822,020.00      -80,000,000.00               56,980,567.30 1,289,922,587.30
+
+========================================================================================================================
+CONSOLIDATED STATEMENT OF CASH FLOWS FOR FY2025 (USD)
+========================================================================================================================
+       section                                                    line_item      amount_usd
+     Operating                                                   Net income  244,822,020.00
+     Operating                                         Depreciation expense  138,790,400.00
+     Operating                 Foreign exchange transaction loss (non-cash)    1,228,800.00
+     Operating                                  Change in trade receivables  -40,155,000.00
+     Operating                                        Change in inventories  -30,358,750.00
+     Operating                                     Change in trade payables   21,757,500.00
+     Operating                               Change in income taxes payable    4,980,000.00
+     Operating                           Net cash from operating activities  341,064,970.00
+     Investing                                         Capital expenditures -176,995,600.00
+     Investing                        Net cash used in investing activities -176,995,600.00
+     Financing                                     Proceeds from borrowings    6,700,000.00
+     Financing                                 Repayments of long-term debt  -61,000,000.00
+     Financing                               Dividends paid to shareholders  -80,000,000.00
+     Financing                           Net cash from financing activities -134,300,000.00
+Reconciliation Effect of exchange rate changes on cash and cash equivalents   23,209,467.30
+Reconciliation                      Net change in cash and cash equivalents   52,978,837.30
+Reconciliation               Cash and cash equivalents at beginning of year  332,720,000.00
+Reconciliation                     Cash and cash equivalents at end of year  385,698,837.30
+
+========================================================================================================================
+PPE ROLLFORWARD - GROSS COST (USD)
+========================================================================================================================
+entity_id                                         US01           UK01           DE01           FR01           BR01           JP01            GROUP
+line_item                                                                                                                                         
+Opening balance                         900,000,000.00 225,000,000.00 270,400,000.00 145,600,000.00 112,000,000.00 140,800,000.00 1,793,800,000.00
+Additions                                70,000,000.00  26,000,000.00  33,000,000.00  16,500,000.00  14,745,600.00  16,750,000.00   176,995,600.00
+Depreciation                                      0.00           0.00           0.00           0.00           0.00           0.00             0.00
+Foreign exchange translation difference           0.00  17,000,000.00  33,000,000.00  17,700,000.00  -3,308,100.00   1,700,000.00    66,091,900.00
+Closing balance                         970,000,000.00 268,000,000.00 336,400,000.00 179,800,000.00 123,437,500.00 159,250,000.00 2,036,887,500.00
+
+========================================================================================================================
+PPE ROLLFORWARD - ACCUMULATED DEPRECIATION (USD)
+========================================================================================================================
+entity_id                                          US01            UK01            DE01           FR01           BR01           JP01           GROUP
+line_item                                                                                                                                           
+Opening balance                         -350,000,000.00  -75,000,000.00  -93,600,000.00 -52,000,000.00 -28,800,000.00 -51,200,000.00 -650,600,000.00
+Additions                                          0.00            0.00            0.00           0.00           0.00           0.00            0.00
+Depreciation                             -60,000,000.00  -19,500,000.00  -24,200,000.00 -13,200,000.00  -9,830,400.00 -12,060,000.00 -138,790,400.00
+Foreign exchange translation difference            0.00   -6,000,000.00  -12,120,000.00  -6,720,000.00   1,130,400.00    -440,000.00  -24,149,600.00
+Closing balance                         -410,000,000.00 -100,500,000.00 -129,920,000.00 -71,920,000.00 -37,500,000.00 -63,700,000.00 -813,540,000.00
+
+========================================================================================================================
+PPE ROLLFORWARD - NET BOOK VALUE (USD)
+========================================================================================================================
+entity_id                                         US01           UK01           DE01           FR01          BR01           JP01            GROUP
+line_item                                                                                                                                        
+Opening balance                         550,000,000.00 150,000,000.00 176,800,000.00  93,600,000.00 83,200,000.00  89,600,000.00 1,143,200,000.00
+Additions                                70,000,000.00  26,000,000.00  33,000,000.00  16,500,000.00 14,745,600.00  16,750,000.00   176,995,600.00
+Depreciation                            -60,000,000.00 -19,500,000.00 -24,200,000.00 -13,200,000.00 -9,830,400.00 -12,060,000.00  -138,790,400.00
+Foreign exchange translation difference           0.00  11,000,000.00  20,880,000.00  10,980,000.00 -2,177,700.00   1,260,000.00    41,942,300.00
+Closing balance                         560,000,000.00 167,500,000.00 206,480,000.00 107,880,000.00 85,937,500.00  95,550,000.00 1,223,347,500.00
+
+========================================================================================================================
+VALIDATION CHECKS
+========================================================================================================================
+                                                                                                      check entity_id          expected            actual difference status
+                                                                    Trial balance sums to zero (2024-12-31)      US01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2025-12-31)      US01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2024-12-31)      UK01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2025-12-31)      UK01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2024-12-31)      DE01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2025-12-31)      DE01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2024-12-31)      FR01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2025-12-31)      FR01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2024-12-31)      BR01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2025-12-31)      BR01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2024-12-31)      JP01              0.00              0.00       0.00   PASS
+                                                                    Trial balance sums to zero (2025-12-31)      JP01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2024-12-31)      US01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2025-12-31)      US01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2024-12-31)      UK01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2025-12-31)      UK01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2024-12-31)      DE01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2025-12-31)      DE01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2024-12-31)      FR01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2025-12-31)      FR01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2024-12-31)      BR01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2025-12-31)      BR01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2024-12-31)      JP01              0.00              0.00       0.00   PASS
+                                                             Translated balance sheet balances (2025-12-31)      JP01              0.00              0.00       0.00   PASS
+                                                               2024 CTA agrees to opening translated equity      US01              0.00              0.00       0.00   PASS
+                                                               2024 CTA agrees to opening translated equity      UK01    -25,000,000.00    -25,000,000.00       0.00   PASS
+                                                               2024 CTA agrees to opening translated equity      DE01    -22,160,000.00    -22,160,000.00       0.00   PASS
+                                                               2024 CTA agrees to opening translated equity      FR01    -14,480,000.00    -14,480,000.00       0.00   PASS
+                                                               2024 CTA agrees to opening translated equity      BR01    -41,000,000.00    -41,000,000.00       0.00   PASS
+                                                               2024 CTA agrees to opening translated equity      JP01    -42,240,000.00    -42,240,000.00       0.00   PASS
+                                                            PPE rollforward closing agrees to trial balance      US01    560,000,000.00    560,000,000.00       0.00   PASS
+                                                            PPE rollforward closing agrees to trial balance      UK01    125,000,000.00    125,000,000.00       0.00   PASS
+                                                            PPE rollforward closing agrees to trial balance      DE01    178,000,000.00    178,000,000.00       0.00   PASS
+                                                            PPE rollforward closing agrees to trial balance      FR01     93,000,000.00     93,000,000.00       0.00   PASS
+                                                            PPE rollforward closing agrees to trial balance      BR01    550,000,000.00    550,000,000.00       0.00   PASS
+                                                            PPE rollforward closing agrees to trial balance      JP01 14,700,000,000.00 14,700,000,000.00       0.00   PASS
+                                                    Dividends agree between trial balance and equity events      US01     80,000,000.00     80,000,000.00       0.00   PASS
+                                                    Dividends agree between trial balance and equity events      UK01     20,000,000.00     20,000,000.00       0.00   PASS
+                                                    Dividends agree between trial balance and equity events      DE01              0.00              0.00       0.00   PASS
+                                                    Dividends agree between trial balance and equity events      FR01              0.00              0.00       0.00   PASS
+                                                    Dividends agree between trial balance and equity events      BR01              0.00              0.00       0.00   PASS
+                                                    Dividends agree between trial balance and equity events      JP01  1,600,000,000.00  1,600,000,000.00       0.00   PASS
+                                                         Intercompany loan receivable equals payable in USD US01/BR01     50,000,000.00     50,000,000.00       0.00   PASS
+                                                         Intercompany loan receivable equals payable in USD US01/BR01     50,000,000.00     50,000,000.00       0.00   PASS
+                                                          Intercompany sales revenue agrees to transactions      US01    110,000,000.00    110,000,000.00       0.00   PASS
+                                                        Intercompany interest income agrees to transactions      US01      4,000,000.00      4,000,000.00       0.00   PASS
+                                                             Dividend income agrees to subsidiary dividends      US01     38,280,000.00     38,280,000.00       0.00   PASS
+                              Elimination entry nets to zero: Intercompany loan (US01 to BR01) (2024-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (UK01) (2024-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (DE01) (2024-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (FR01) (2024-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (BR01) (2024-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (JP01) (2024-12-31)     GROUP              0.00              0.00       0.00   PASS
+                              Elimination entry nets to zero: Intercompany loan (US01 to BR01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                          Elimination entry nets to zero: Intercompany interest (US01 to BR01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                    Elimination entry nets to zero: Intercompany sales of goods (US01 to DE01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                    Elimination entry nets to zero: Intercompany sales of goods (US01 to FR01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                          Elimination entry nets to zero: Intercompany dividend (UK01 to US01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                          Elimination entry nets to zero: Intercompany dividend (JP01 to US01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (UK01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (DE01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (FR01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (BR01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Elimination entry nets to zero: Investment in subsidiaries (JP01) (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                                                           Consolidated balance sheet balances (2024-12-31)     GROUP              0.00              0.00       0.00   PASS
+                                                           Consolidated balance sheet balances (2025-12-31)     GROUP              0.00              0.00       0.00   PASS
+                             Equity rollforward closing agrees to consolidated balance sheet: Share capital     GROUP    400,000,000.00    400,000,000.00       0.00   PASS
+                         Equity rollforward closing agrees to consolidated balance sheet: Retained earnings     GROUP    977,822,020.00    977,822,020.00       0.00   PASS
+    Equity rollforward closing agrees to consolidated balance sheet: Accumulated other comprehensive income     GROUP    -87,899,432.70    -87,899,432.70       0.00   PASS
+                              Equity rollforward closing agrees to consolidated balance sheet: Total equity     GROUP  1,289,922,587.30  1,289,922,587.30       0.00   PASS
+                             Equity rollforward opening agrees to consolidated balance sheet: Share capital     GROUP    400,000,000.00    400,000,000.00       0.00   PASS
+                         Equity rollforward opening agrees to consolidated balance sheet: Retained earnings     GROUP    813,000,000.00    813,000,000.00       0.00   PASS
+    Equity rollforward opening agrees to consolidated balance sheet: Accumulated other comprehensive income     GROUP   -144,880,000.00   -144,880,000.00       0.00   PASS
+                              Equity rollforward opening agrees to consolidated balance sheet: Total equity     GROUP  1,068,120,000.00  1,068,120,000.00       0.00   PASS
+                                                   Consolidated net income agrees to income statement lines     GROUP    244,822,020.00    244,822,020.00       0.00   PASS
+                           Consolidated total assets agrees to entity assets less eliminations (2024-12-31)     GROUP  2,089,470,000.00  2,089,470,000.00       0.00   PASS
+                 Consolidated total liabilities agrees to entity liabilities less eliminations (2024-12-31)     GROUP  1,021,350,000.00  1,021,350,000.00       0.00   PASS
+                   Consolidated share capital agrees to entity share capital less subsidiaries (2024-12-31)     GROUP    400,000,000.00    400,000,000.00       0.00   PASS
+                                             Eliminated investment agrees to parent investment (2024-12-31)     GROUP    496,000,000.00    496,000,000.00       0.00   PASS
+                                      Eliminated intercompany loan agrees to parent receivable (2024-12-31)     GROUP     50,000,000.00     50,000,000.00       0.00   PASS
+                           Consolidated total assets agrees to entity assets less eliminations (2025-12-31)     GROUP  2,293,110,087.30  2,293,110,087.30       0.00   PASS
+                 Consolidated total liabilities agrees to entity liabilities less eliminations (2025-12-31)     GROUP  1,003,187,500.00  1,003,187,500.00       0.00   PASS
+                   Consolidated share capital agrees to entity share capital less subsidiaries (2025-12-31)     GROUP    400,000,000.00    400,000,000.00       0.00   PASS
+                                             Eliminated investment agrees to parent investment (2025-12-31)     GROUP    506,200,000.00    506,200,000.00       0.00   PASS
+                                      Eliminated intercompany loan agrees to parent receivable (2025-12-31)     GROUP     50,000,000.00     50,000,000.00       0.00   PASS
+                                                   Eliminated intercompany revenue agrees to parent revenue     GROUP    110,000,000.00    110,000,000.00       0.00   PASS
+                                          Eliminated intercompany interest agrees to parent interest income     GROUP      4,000,000.00      4,000,000.00       0.00   PASS
+                                          Eliminated intercompany dividends agree to parent dividend income     GROUP     38,280,000.00     38,280,000.00       0.00   PASS
+                                                                 Consolidated retained earnings rollforward     GROUP    977,822,020.00    977,822,020.00       0.00   PASS
+                                   Consolidated retained earnings agrees to sum of entity retained earnings     GROUP    977,822,020.00    977,822,020.00       0.00   PASS
+                            Consolidated net income agrees to entity net income less intercompany dividends     GROUP    244,822,020.00    244,822,020.00       0.00   PASS
+                                    Consolidated revenue agrees to entity revenue less intercompany revenue     GROUP  2,894,144,000.00  2,894,144,000.00       0.00   PASS
+                       Consolidated cost of goods sold agrees to entity cost of goods sold plus elimination     GROUP -1,805,900,800.00 -1,805,900,800.00       0.00   PASS
+                                                Consolidated AOCI agrees to sum of entity CTAs (2024-12-31)     GROUP   -144,880,000.00   -144,880,000.00       0.00   PASS
+                                                Consolidated AOCI agrees to sum of entity CTAs (2025-12-31)     GROUP    -87,899,432.70    -87,899,432.70       0.00   PASS
+                                                                          PPE rollforward foots: Gross cost      US01    970,000,000.00    970,000,000.00       0.00   PASS
+                                                            PPE rollforward foots: Accumulated depreciation      US01   -410,000,000.00   -410,000,000.00       0.00   PASS
+                                                                      PPE rollforward foots: Net book value      US01    560,000,000.00    560,000,000.00       0.00   PASS
+                                                                          PPE rollforward foots: Gross cost      UK01    268,000,000.00    268,000,000.00       0.00   PASS
+                                                            PPE rollforward foots: Accumulated depreciation      UK01   -100,500,000.00   -100,500,000.00       0.00   PASS
+                                                                      PPE rollforward foots: Net book value      UK01    167,500,000.00    167,500,000.00       0.00   PASS
+                                                                          PPE rollforward foots: Gross cost      DE01    336,400,000.00    336,400,000.00       0.00   PASS
+                                                            PPE rollforward foots: Accumulated depreciation      DE01   -129,920,000.00   -129,920,000.00       0.00   PASS
+                                                                      PPE rollforward foots: Net book value      DE01    206,480,000.00    206,480,000.00       0.00   PASS
+                                                                          PPE rollforward foots: Gross cost      FR01    179,800,000.00    179,800,000.00       0.00   PASS
+                                                            PPE rollforward foots: Accumulated depreciation      FR01    -71,920,000.00    -71,920,000.00       0.00   PASS
+                                                                      PPE rollforward foots: Net book value      FR01    107,880,000.00    107,880,000.00       0.00   PASS
+                                                                          PPE rollforward foots: Gross cost      BR01    123,437,500.00    123,437,500.00       0.00   PASS
+                                                            PPE rollforward foots: Accumulated depreciation      BR01    -37,500,000.00    -37,500,000.00       0.00   PASS
+                                                                      PPE rollforward foots: Net book value      BR01     85,937,500.00     85,937,500.00       0.00   PASS
+                                                                          PPE rollforward foots: Gross cost      JP01    159,250,000.00    159,250,000.00       0.00   PASS
+                                                            PPE rollforward foots: Accumulated depreciation      JP01    -63,700,000.00    -63,700,000.00       0.00   PASS
+                                                                      PPE rollforward foots: Net book value      JP01     95,550,000.00     95,550,000.00       0.00   PASS
+                                                                          PPE rollforward foots: Gross cost     GROUP  2,036,887,500.00  2,036,887,500.00       0.00   PASS
+                                                            PPE rollforward foots: Accumulated depreciation     GROUP   -813,540,000.00   -813,540,000.00       0.00   PASS
+                                                                      PPE rollforward foots: Net book value     GROUP  1,223,347,500.00  1,223,347,500.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Opening balance      US01    550,000,000.00    550,000,000.00       0.00   PASS
+                              PPE net book value equals gross cost plus accumulated depreciation: Additions      US01     70,000,000.00     70,000,000.00       0.00   PASS
+                           PPE net book value equals gross cost plus accumulated depreciation: Depreciation      US01    -60,000,000.00    -60,000,000.00       0.00   PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference      US01              0.00              0.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Closing balance      US01    560,000,000.00    560,000,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Opening balance      UK01    150,000,000.00    150,000,000.00       0.00   PASS
+                              PPE net book value equals gross cost plus accumulated depreciation: Additions      UK01     26,000,000.00     26,000,000.00       0.00   PASS
+                           PPE net book value equals gross cost plus accumulated depreciation: Depreciation      UK01    -19,500,000.00    -19,500,000.00       0.00   PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference      UK01     11,000,000.00     11,000,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Closing balance      UK01    167,500,000.00    167,500,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Opening balance      DE01    176,800,000.00    176,800,000.00       0.00   PASS
+                              PPE net book value equals gross cost plus accumulated depreciation: Additions      DE01     33,000,000.00     33,000,000.00       0.00   PASS
+                           PPE net book value equals gross cost plus accumulated depreciation: Depreciation      DE01    -24,200,000.00    -24,200,000.00       0.00   PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference      DE01     20,880,000.00     20,880,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Closing balance      DE01    206,480,000.00    206,480,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Opening balance      FR01     93,600,000.00     93,600,000.00       0.00   PASS
+                              PPE net book value equals gross cost plus accumulated depreciation: Additions      FR01     16,500,000.00     16,500,000.00       0.00   PASS
+                           PPE net book value equals gross cost plus accumulated depreciation: Depreciation      FR01    -13,200,000.00    -13,200,000.00       0.00   PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference      FR01     10,980,000.00     10,980,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Closing balance      FR01    107,880,000.00    107,880,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Opening balance      BR01     83,200,000.00     83,200,000.00       0.00   PASS
+                              PPE net book value equals gross cost plus accumulated depreciation: Additions      BR01     14,745,600.00     14,745,600.00       0.00   PASS
+                           PPE net book value equals gross cost plus accumulated depreciation: Depreciation      BR01     -9,830,400.00     -9,830,400.00       0.00   PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference      BR01     -2,177,700.00     -2,177,700.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Closing balance      BR01     85,937,500.00     85,937,500.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Opening balance      JP01     89,600,000.00     89,600,000.00       0.00   PASS
+                              PPE net book value equals gross cost plus accumulated depreciation: Additions      JP01     16,750,000.00     16,750,000.00       0.00   PASS
+                           PPE net book value equals gross cost plus accumulated depreciation: Depreciation      JP01    -12,060,000.00    -12,060,000.00       0.00   PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference      JP01      1,260,000.00      1,260,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Closing balance      JP01     95,550,000.00     95,550,000.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Opening balance     GROUP  1,143,200,000.00  1,143,200,000.00       0.00   PASS
+                              PPE net book value equals gross cost plus accumulated depreciation: Additions     GROUP    176,995,600.00    176,995,600.00       0.00   PASS
+                           PPE net book value equals gross cost plus accumulated depreciation: Depreciation     GROUP   -138,790,400.00   -138,790,400.00       0.00   PASS
+PPE net book value equals gross cost plus accumulated depreciation: Foreign exchange translation difference     GROUP     41,942,300.00     41,942,300.00       0.00   PASS
+                        PPE net book value equals gross cost plus accumulated depreciation: Closing balance     GROUP  1,223,347,500.00  1,223,347,500.00       0.00   PASS
+                                       PPE net book value agrees to consolidated balance sheet (2024-12-31)     GROUP  1,143,200,000.00  1,143,200,000.00       0.00   PASS
+                                       PPE net book value agrees to consolidated balance sheet (2025-12-31)     GROUP  1,223,347,500.00  1,223,347,500.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2024-12-31)      US01    550,000,000.00    550,000,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2025-12-31)      US01    560,000,000.00    560,000,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2024-12-31)      UK01    150,000,000.00    150,000,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2025-12-31)      UK01    167,500,000.00    167,500,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2024-12-31)      DE01    176,800,000.00    176,800,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2025-12-31)      DE01    206,480,000.00    206,480,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2024-12-31)      FR01     93,600,000.00     93,600,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2025-12-31)      FR01    107,880,000.00    107,880,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2024-12-31)      BR01     83,200,000.00     83,200,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2025-12-31)      BR01     85,937,500.00     85,937,500.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2024-12-31)      JP01     89,600,000.00     89,600,000.00       0.00   PASS
+                                             PPE net book value agrees to entity balance sheet (2025-12-31)      JP01     95,550,000.00     95,550,000.00       0.00   PASS
+                                                   PPE depreciation agrees to consolidated income statement     GROUP   -138,790,400.00   -138,790,400.00       0.00   PASS
+                                                                         Cash flow section foots: Operating     GROUP    341,064,970.00    341,064,970.00       0.00   PASS
+                                                                         Cash flow section foots: Investing     GROUP   -176,995,600.00   -176,995,600.00       0.00   PASS
+                                                                         Cash flow section foots: Financing     GROUP   -134,300,000.00   -134,300,000.00       0.00   PASS
+                        Operating, investing and financing cash flows plus exchange effect equal net change     GROUP     52,978,837.30     52,978,837.30       0.00   PASS
+                                                          Beginning cash plus net change equals ending cash     GROUP    385,698,837.30    385,698,837.30       0.00   PASS
+                                                 Cash flow ending cash agrees to consolidated balance sheet     GROUP    385,698,837.30    385,698,837.30       0.00   PASS
+                                              Cash flow beginning cash agrees to consolidated balance sheet     GROUP    332,720,000.00    332,720,000.00       0.00   PASS
+                                               Cash flow net income agrees to consolidated income statement     GROUP    244,822,020.00    244,822,020.00       0.00   PASS
+                                                      Cash flow dividends paid agrees to external dividends     GROUP    -80,000,000.00    -80,000,000.00       0.00   PASS
+                                                     Cash flow capital expenditures agrees to PPE additions     GROUP   -176,995,600.00   -176,995,600.00       0.00   PASS
+
+Output written to output\turn3

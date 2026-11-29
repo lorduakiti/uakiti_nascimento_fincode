@@ -1,0 +1,35 @@
+period_end,elimination,line_item,amount_usd
+2024-12-31,Intercompany loan (US01 to BR01),Intercompany loan receivable,-50000000.000000
+2024-12-31,Intercompany loan (US01 to BR01),Intercompany loan payable,50000000.000000
+2024-12-31,Investment in subsidiaries (UK01),Investment in subsidiaries,-120000000.000000
+2024-12-31,Investment in subsidiaries (UK01),Share capital,120000000.000000
+2024-12-31,Investment in subsidiaries (DE01),Investment in subsidiaries,-120000000.000000
+2024-12-31,Investment in subsidiaries (DE01),Share capital,120000000.000000
+2024-12-31,Investment in subsidiaries (FR01),Investment in subsidiaries,-66000000.000000
+2024-12-31,Investment in subsidiaries (FR01),Share capital,66000000.000000
+2024-12-31,Investment in subsidiaries (BR01),Investment in subsidiaries,-100000000.000000
+2024-12-31,Investment in subsidiaries (BR01),Share capital,100000000.000000
+2024-12-31,Investment in subsidiaries (JP01),Investment in subsidiaries,-90000000.000000
+2024-12-31,Investment in subsidiaries (JP01),Share capital,90000000.000000
+2025-12-31,Intercompany loan (US01 to BR01),Intercompany loan receivable,-50000000.000000
+2025-12-31,Intercompany loan (US01 to BR01),Intercompany loan payable,50000000.000000
+2025-12-31,Intercompany interest (US01 to BR01),Interest income - intercompany,4000000.000000
+2025-12-31,Intercompany interest (US01 to BR01),Interest expense - intercompany,-4000000.000000
+2025-12-31,Intercompany sales of goods (US01 to DE01),Revenue - intercompany,66000000.000000
+2025-12-31,Intercompany sales of goods (US01 to DE01),Cost of goods sold,-66000000.000000
+2025-12-31,Intercompany sales of goods (US01 to FR01),Revenue - intercompany,44000000.000000
+2025-12-31,Intercompany sales of goods (US01 to FR01),Cost of goods sold,-44000000.000000
+2025-12-31,Intercompany dividend (UK01 to US01),Dividend income - intercompany,27400000.000000
+2025-12-31,Intercompany dividend (UK01 to US01),Dividends declared,-27400000.000000
+2025-12-31,Intercompany dividend (JP01 to US01),Dividend income - intercompany,10880000.000000
+2025-12-31,Intercompany dividend (JP01 to US01),Dividends declared,-10880000.000000
+2025-12-31,Investment in subsidiaries (UK01),Investment in subsidiaries,-120000000.000000
+2025-12-31,Investment in subsidiaries (UK01),Share capital,120000000.000000
+2025-12-31,Investment in subsidiaries (DE01),Investment in subsidiaries,-120000000.000000
+2025-12-31,Investment in subsidiaries (DE01),Share capital,120000000.000000
+2025-12-31,Investment in subsidiaries (FR01),Investment in subsidiaries,-66000000.000000
+2025-12-31,Investment in subsidiaries (FR01),Share capital,66000000.000000
+2025-12-31,Investment in subsidiaries (BR01),Investment in subsidiaries,-110200000.000000
+2025-12-31,Investment in subsidiaries (BR01),Share capital,110200000.000000
+2025-12-31,Investment in subsidiaries (JP01),Investment in subsidiaries,-90000000.000000
+2025-12-31,Investment in subsidiaries (JP01),Share capital,90000000.000000

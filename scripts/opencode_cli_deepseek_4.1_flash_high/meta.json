@@ -1,0 +1,20 @@
+{
+  "model_folder": "opencode_cli_deepseek_4.1_flash_high",
+  "vendor": "DeepSeek",
+  "model_name": "DeepSeek V4.1 Flash",
+  "interface": "OpenCode CLI",
+  "provider": "OpenRouter",
+  "model_id": "deepseek/deepseek-v4.1-flash",
+  "reasoning": "high",
+  "harness_python_version": "3.15.0",
+  "test_python_version": "3.13.15",
+  "libraries": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "conversation_date": null,
+  "prompt_version": "v1",
+  "data_version": "v1",
+  "official_submission": false,
+  "notes": "Agentic harness (OpenCode CLI, agent build); there is no chat folder for this model. The agent writes and runs the code on the local machine: start it in a clean folder outside this repository that holds only data/data_*.csv. Model, model_id, provider and effort come from the agent's README.md, section 9: DeepSeek V4.1 Flash, deepseek/deepseek-v4.1-flash, OpenRouter, variant high. The agent validated the scripts on Python 3.15, and on this machine 3.15.0 is the only Python 3.15 and the default python (harness_python_version said 3.15.15, a version that does not exist). test_python_version is 3.13.15, as in every folder. Fill in conversation_date."
+}
