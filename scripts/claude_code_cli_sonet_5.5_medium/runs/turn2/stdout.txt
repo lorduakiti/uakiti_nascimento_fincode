@@ -1,0 +1,204 @@
+
+Translated balance sheet at 2024-12-31 (USD)
+============================================
+                                               US01           UK01           DE01           FR01           BR01           JP01
+Cash and cash equivalents            180,000,000.00  50,000,000.00  31,200,000.00  18,720,000.00  14,400,000.00  38,400,000.00
+Trade receivables                    150,000,000.00  43,750,000.00  46,800,000.00  31,200,000.00  25,600,000.00  35,200,000.00
+Inventories                          120,000,000.00  35,000,000.00  52,000,000.00  26,000,000.00  22,400,000.00  25,600,000.00
+Property plant and equipment - net   550,000,000.00 150,000,000.00 176,800,000.00  93,600,000.00  83,200,000.00  89,600,000.00
+Investment in subsidiaries           496,000,000.00           0.00           0.00           0.00           0.00           0.00
+Intercompany loan receivable          50,000,000.00           0.00           0.00           0.00           0.00           0.00
+Total assets                       1,546,000,000.00 278,750,000.00 306,800,000.00 169,520,000.00 145,600,000.00 188,800,000.00
+Trade payables                       110,000,000.00  37,500,000.00  41,600,000.00  22,880,000.00  19,200,000.00  28,800,000.00
+Income taxes payable                  20,000,000.00   6,250,000.00   4,160,000.00   3,120,000.00   2,400,000.00   3,840,000.00
+Long-term debt                       600,000,000.00           0.00  83,200,000.00           0.00           0.00  38,400,000.00
+Intercompany loan payable                      0.00           0.00           0.00           0.00  50,000,000.00           0.00
+Total liabilities                    730,000,000.00  43,750,000.00 128,960,000.00  26,000,000.00  71,600,000.00  71,040,000.00
+Share capital                        400,000,000.00 120,000,000.00 120,000,000.00  66,000,000.00 100,000,000.00  90,000,000.00
+Retained earnings                    416,000,000.00 140,000,000.00  80,000,000.00  92,000,000.00  15,000,000.00  70,000,000.00
+Cumulative translation adjustment              0.00 -25,000,000.00 -22,160,000.00 -14,480,000.00 -41,000,000.00 -42,240,000.00
+Total equity                         816,000,000.00 235,000,000.00 177,840,000.00 143,520,000.00  74,000,000.00 117,760,000.00
+Total liabilities and equity       1,546,000,000.00 278,750,000.00 306,800,000.00 169,520,000.00 145,600,000.00 188,800,000.00
+
+Translated balance sheet at 2025-12-31 (USD)
+============================================
+                                               US01           UK01           DE01           FR01           BR01           JP01
+Cash and cash equivalents            201,440,000.00  50,250,000.00  31,737,600.00  36,540,000.00  25,255,737.30  40,475,500.00
+Trade receivables                    162,000,000.00  50,920,000.00  56,840,000.00  37,120,000.00  28,125,000.00  37,700,000.00
+Inventories                          128,000,000.00  40,200,000.00  63,800,000.00  27,840,000.00  24,218,750.00  27,300,000.00
+Property plant and equipment - net   560,000,000.00 167,500,000.00 206,480,000.00 107,880,000.00  85,937,500.00  95,550,000.00
+Investment in subsidiaries           506,200,000.00           0.00           0.00           0.00           0.00           0.00
+Intercompany loan receivable          50,000,000.00           0.00           0.00           0.00           0.00           0.00
+Total assets                       1,607,640,000.00 308,870,000.00 358,857,600.00 209,380,000.00 163,536,987.30 201,025,500.00
+Trade payables                       116,000,000.00  41,540,000.00  49,880,000.00  23,780,000.00  20,312,500.00  30,225,000.00
+Income taxes payable                  22,000,000.00   7,035,000.00   5,220,000.00   3,770,000.00   2,500,000.00   4,225,000.00
+Long-term debt                       550,000,000.00           0.00  81,200,000.00           0.00           0.00  45,500,000.00
+Intercompany loan payable                      0.00           0.00           0.00           0.00  50,000,000.00           0.00
+Total liabilities                    688,000,000.00  48,575,000.00 136,300,000.00  27,550,000.00  72,812,500.00  79,950,000.00
+Share capital                        400,000,000.00 120,000,000.00 120,000,000.00  66,000,000.00 110,200,000.00  90,000,000.00
+Retained earnings                    519,640,000.00 146,725,000.00 102,946,000.00 112,625,000.00  24,525,120.00  71,360,900.00
+Cumulative translation adjustment              0.00  -6,430,000.00    -388,400.00   3,205,000.00 -44,000,632.70 -40,285,400.00
+Total equity                         919,640,000.00 260,295,000.00 222,557,600.00 181,830,000.00  90,724,487.30 121,075,500.00
+Total liabilities and equity       1,607,640,000.00 308,870,000.00 358,857,600.00 209,380,000.00 163,536,987.30 201,025,500.00
+
+Translated income statement 2025 (USD; income positive, expense negative)
+=========================================================================
+                                                        US01            UK01            DE01            FR01            BR01            JP01
+Revenue - third parties                     1,200,000,000.00  416,000,000.00  462,000,000.00  286,000,000.00  262,144,000.00  268,000,000.00
+Revenue - intercompany                        110,000,000.00            0.00            0.00            0.00            0.00            0.00
+Cost of goods sold                           -780,000,000.00 -260,000,000.00 -319,000,000.00 -192,500,000.00 -183,500,800.00 -180,900,000.00
+Selling general and administrative expenses  -260,000,000.00  -91,000,000.00  -82,500,000.00  -52,800,000.00  -49,152,000.00  -56,950,000.00
+Depreciation expense                          -60,000,000.00  -19,500,000.00  -24,200,000.00  -13,200,000.00   -9,830,400.00  -12,060,000.00
+Interest income - intercompany                  4,000,000.00            0.00            0.00            0.00            0.00            0.00
+Interest expense - external                   -30,000,000.00            0.00   -3,520,000.00            0.00            0.00     -603,000.00
+Interest expense - intercompany                         0.00            0.00            0.00            0.00   -4,000,000.00            0.00
+Foreign exchange transaction gain (loss)                0.00            0.00            0.00            0.00   -1,228,800.00            0.00
+Dividend income - intercompany                 38,280,000.00            0.00            0.00            0.00            0.00            0.00
+Income tax expense                            -38,640,000.00  -11,375,000.00   -9,834,000.00   -6,875,000.00   -4,906,880.00   -5,246,100.00
+Net income                                    183,640,000.00   34,125,000.00   22,946,000.00   20,625,000.00    9,525,120.00   12,240,900.00
+
+Eliminations (USD; signed adjustment to the presented line)
+===========================================================
+period_end                 elimination                       line_item      amount_usd
+2024-12-31           Intercompany loan    Intercompany loan receivable  -50,000,000.00
+2024-12-31           Intercompany loan       Intercompany loan payable  -50,000,000.00
+2024-12-31  Investment in subsidiaries      Investment in subsidiaries -496,000,000.00
+2024-12-31  Investment in subsidiaries                   Share capital -496,000,000.00
+2025-12-31           Intercompany loan    Intercompany loan receivable  -50,000,000.00
+2025-12-31           Intercompany loan       Intercompany loan payable  -50,000,000.00
+2025-12-31  Investment in subsidiaries      Investment in subsidiaries -506,200,000.00
+2025-12-31  Investment in subsidiaries                   Share capital -506,200,000.00
+2025-12-31       Intercompany interest  Interest income - intercompany   -4,000,000.00
+2025-12-31       Intercompany interest Interest expense - intercompany    4,000,000.00
+2025-12-31 Intercompany sales of goods          Revenue - intercompany -110,000,000.00
+2025-12-31 Intercompany sales of goods              Cost of goods sold  110,000,000.00
+2025-12-31      Intercompany dividends  Dividend income - intercompany  -38,280,000.00
+2025-12-31      Intercompany dividends              Dividends declared   38,280,000.00
+
+Consolidated income statement 2025 (USD; income positive, expense negative)
+===========================================================================
+                                  line_item        amount_usd
+                                    Revenue  2,894,144,000.00
+                         Cost of goods sold -1,805,900,800.00
+Selling general and administrative expenses   -592,402,000.00
+                       Depreciation expense   -138,790,400.00
+                           Interest expense    -34,123,000.00
+   Foreign exchange transaction gain (loss)     -1,228,800.00
+                         Income tax expense    -76,876,980.00
+                                 Net income    244,822,020.00
+
+Consolidated balance sheet (USD)
+================================
+                                             2024-12-31       2025-12-31
+Cash and cash equivalents                332,720,000.00   385,698,837.30
+Trade receivables                        332,550,000.00   372,705,000.00
+Inventories                              281,000,000.00   311,358,750.00
+Property plant and equipment - net     1,143,200,000.00 1,223,347,500.00
+Total assets                           2,089,470,000.00 2,293,110,087.30
+Trade payables                           259,980,000.00   281,737,500.00
+Income taxes payable                      39,770,000.00    44,750,000.00
+Long-term debt                           721,600,000.00   676,700,000.00
+Total liabilities                      1,021,350,000.00 1,003,187,500.00
+Share capital                            400,000,000.00   400,000,000.00
+Retained earnings                        813,000,000.00   977,822,020.00
+Accumulated other comprehensive income  -144,880,000.00   -87,899,432.70
+Total equity                           1,068,120,000.00 1,289,922,587.30
+Total liabilities and equity           2,089,470,000.00 2,293,110,087.30
+
+Consolidated equity roll-forward 2025 (USD)
+===========================================
+                            Share capital  Retained earnings  Accumulated other comprehensive income     Total equity
+Opening balance            400,000,000.00     813,000,000.00                         -144,880,000.00 1,068,120,000.00
+Net income                           0.00     244,822,020.00                                    0.00   244,822,020.00
+Dividends declared                   0.00     -80,000,000.00                                    0.00   -80,000,000.00
+Other comprehensive income           0.00               0.00                           56,980,567.30    56,980,567.30
+Closing balance            400,000,000.00     977,822,020.00                          -87,899,432.70 1,289,922,587.30
+
+Validation checks
+=================
+                                                                                              check entity_id          expected            actual  difference status
+                                                         Trial balance sums to zero (LC) 2024-12-31      US01              0.00              0.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2025-12-31      US01              0.00              0.00        0.00   PASS
+                                             Dividends declared account equals dividend events (LC)      US01     80,000,000.00     80,000,000.00        0.00   PASS
+                                           Share capital movement equals capital contributions (LC)      US01              0.00              0.00        0.00   PASS
+                                            Opening retained earnings 2025 equals 2024 closing (LC)      US01   -416,000,000.00   -416,000,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2024-12-31      US01  1,546,000,000.00  1,546,000,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2025-12-31      US01  1,607,640,000.00  1,607,640,000.00        0.00   PASS
+                                                   CTA equals reported opening CTA (USD) 2024-12-31      US01              0.00              0.00        0.00   PASS
+                                               CTA equals independent roll-forward (USD) 2025-12-31      US01              0.00              0.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2024-12-31      UK01              0.00              0.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2025-12-31      UK01              0.00              0.00        0.00   PASS
+                                             Dividends declared account equals dividend events (LC)      UK01     20,000,000.00     20,000,000.00        0.00   PASS
+                                           Share capital movement equals capital contributions (LC)      UK01              0.00              0.00        0.00   PASS
+                                            Opening retained earnings 2025 equals 2024 closing (LC)      UK01   -108,000,000.00   -108,000,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2024-12-31      UK01    278,750,000.00    278,750,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2025-12-31      UK01    308,870,000.00    308,870,000.00        0.00   PASS
+                                                   CTA equals reported opening CTA (USD) 2024-12-31      UK01    -25,000,000.00    -25,000,000.00        0.00   PASS
+                                               CTA equals independent roll-forward (USD) 2025-12-31      UK01     -6,430,000.00     -6,430,000.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2024-12-31      DE01              0.00              0.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2025-12-31      DE01              0.00              0.00        0.00   PASS
+                                             Dividends declared account equals dividend events (LC)      DE01              0.00              0.00        0.00   PASS
+                                           Share capital movement equals capital contributions (LC)      DE01              0.00              0.00        0.00   PASS
+                                            Opening retained earnings 2025 equals 2024 closing (LC)      DE01    -71,000,000.00    -71,000,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2024-12-31      DE01    306,800,000.00    306,800,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2025-12-31      DE01    358,857,600.00    358,857,600.00        0.00   PASS
+                                                   CTA equals reported opening CTA (USD) 2024-12-31      DE01    -22,160,000.00    -22,160,000.00        0.00   PASS
+                                               CTA equals independent roll-forward (USD) 2025-12-31      DE01       -388,400.00       -388,400.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2024-12-31      FR01              0.00              0.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2025-12-31      FR01              0.00              0.00        0.00   PASS
+                                             Dividends declared account equals dividend events (LC)      FR01              0.00              0.00        0.00   PASS
+                                           Share capital movement equals capital contributions (LC)      FR01              0.00              0.00        0.00   PASS
+                                            Opening retained earnings 2025 equals 2024 closing (LC)      FR01    -78,000,000.00    -78,000,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2024-12-31      FR01    169,520,000.00    169,520,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2025-12-31      FR01    209,380,000.00    209,380,000.00        0.00   PASS
+                                                   CTA equals reported opening CTA (USD) 2024-12-31      FR01    -14,480,000.00    -14,480,000.00        0.00   PASS
+                                               CTA equals independent roll-forward (USD) 2025-12-31      FR01      3,205,000.00      3,205,000.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2024-12-31      BR01              0.00              0.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2025-12-31      BR01              0.00              0.00        0.00   PASS
+                                             Dividends declared account equals dividend events (LC)      BR01              0.00              0.00        0.00   PASS
+                                           Share capital movement equals capital contributions (LC)      BR01     60,000,000.00     60,000,000.00        0.00   PASS
+                                            Opening retained earnings 2025 equals 2024 closing (LC)      BR01    -62,500,000.00    -62,500,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2024-12-31      BR01    145,600,000.00    145,600,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2025-12-31      BR01    163,536,987.30    163,536,987.30        0.00   PASS
+                                                   CTA equals reported opening CTA (USD) 2024-12-31      BR01    -41,000,000.00    -41,000,000.00        0.00   PASS
+                                               CTA equals independent roll-forward (USD) 2025-12-31      BR01    -44,000,632.70    -44,000,632.70        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2024-12-31      JP01              0.00              0.00        0.00   PASS
+                                                         Trial balance sums to zero (LC) 2025-12-31      JP01              0.00              0.00        0.00   PASS
+                                             Dividends declared account equals dividend events (LC)      JP01  1,600,000,000.00  1,600,000,000.00        0.00   PASS
+                                           Share capital movement equals capital contributions (LC)      JP01              0.00              0.00        0.00   PASS
+                                            Opening retained earnings 2025 equals 2024 closing (LC)      JP01 -8,400,000,000.00 -8,400,000,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2024-12-31      JP01    188,800,000.00    188,800,000.00        0.00   PASS
+                                                            Balance sheet balances (USD) 2025-12-31      JP01    201,025,500.00    201,025,500.00        0.00   PASS
+                                                   CTA equals reported opening CTA (USD) 2024-12-31      JP01    -42,240,000.00    -42,240,000.00        0.00   PASS
+                                               CTA equals independent roll-forward (USD) 2025-12-31      JP01    -40,285,400.00    -40,285,400.00        0.00   PASS
+                                             Elimination nets to zero: Intercompany loan 2024-12-31     GROUP              0.00              0.00        0.00   PASS
+                                    Elimination nets to zero: Investment in subsidiaries 2024-12-31     GROUP              0.00              0.00        0.00   PASS
+                                             Elimination nets to zero: Intercompany loan 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                                    Elimination nets to zero: Investment in subsidiaries 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                                         Elimination nets to zero: Intercompany interest 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                                   Elimination nets to zero: Intercompany sales of goods 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                                        Elimination nets to zero: Intercompany dividends 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                                     Intercompany loan file equals eliminated receivable 2024-12-31     GROUP     50,000,000.00     50,000,000.00        0.00   PASS
+                                     Intercompany loan file equals eliminated receivable 2025-12-31     GROUP     50,000,000.00     50,000,000.00        0.00   PASS
+                                      Intercompany interest file equals parent interest income 2025     GROUP      4,000,000.00      4,000,000.00        0.00   PASS
+                              Nothing left after elimination: Investment in subsidiaries 2024-12-31     GROUP              0.00              0.00        0.00   PASS
+                            Nothing left after elimination: Intercompany loan receivable 2024-12-31     GROUP              0.00              0.00        0.00   PASS
+                               Nothing left after elimination: Intercompany loan payable 2024-12-31     GROUP              0.00              0.00        0.00   PASS
+                              Nothing left after elimination: Investment in subsidiaries 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                            Nothing left after elimination: Intercompany loan receivable 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                               Nothing left after elimination: Intercompany loan payable 2025-12-31     GROUP              0.00              0.00        0.00   PASS
+                                        Nothing left after elimination: Revenue - intercompany 2025     GROUP              0.00              0.00        0.00   PASS
+                                Nothing left after elimination: Interest income - intercompany 2025     GROUP              0.00              0.00        0.00   PASS
+                               Nothing left after elimination: Interest expense - intercompany 2025     GROUP              0.00              0.00        0.00   PASS
+                                Nothing left after elimination: Dividend income - intercompany 2025     GROUP              0.00              0.00        0.00   PASS
+                                               Consolidated balance sheet balances (USD) 2024-12-31     GROUP  2,089,470,000.00  2,089,470,000.00        0.00   PASS
+                                               Consolidated balance sheet balances (USD) 2025-12-31     GROUP  2,293,110,087.30  2,293,110,087.30        0.00   PASS
+                       Consolidated net income equals entity total less intercompany dividends 2025     GROUP    244,822,020.00    244,822,020.00        0.00   PASS
+                         Equity roll-forward closing equals balance sheet: Share capital 2025-12-31     GROUP    400,000,000.00    400,000,000.00        0.00   PASS
+                     Equity roll-forward closing equals balance sheet: Retained earnings 2025-12-31     GROUP    977,822,020.00    977,822,020.00        0.00   PASS
+Equity roll-forward closing equals balance sheet: Accumulated other comprehensive income 2025-12-31     GROUP    -87,899,432.70    -87,899,432.70        0.00   PASS
+                          Equity roll-forward closing equals balance sheet: Total equity 2025-12-31     GROUP  1,289,922,587.30  1,289,922,587.30        0.00   PASS
+
+81 of 81 checks PASS, 0 FAIL.
+
+Saved 7 files to C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_58qbkunm\output\turn2

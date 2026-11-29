@@ -1,0 +1,23 @@
+{
+  "model_folder": "claude_code_cli_sonet_5.5_medium",
+  "turn": 1,
+  "script": "turn1.py",
+  "script_sha256": "107fe73484ef7cd70cd87bfa948e60561c24034fac47bc5281ba60211a3d0551",
+  "started_utc": "2026-11-29T08:30:34+00:00",
+  "duration_seconds": 0.786,
+  "exit_code": 0,
+  "timeout_seconds": 600,
+  "sandbox": "C:\\Users\\LORDUA~1\\AppData\\Local\\Temp\\fincode_run_ftem0s5s",
+  "environment": {
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "python_path": "C:\\Users\\lorduakiti\\.venvs\\fincode-py3.13.15\\Scripts\\python.exe",
+  "python_version": "3.13.15",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "inputs_modified": [],
+  "files_outside_output": [],
+  "meta_test_python_version": "3.13.15"
+}

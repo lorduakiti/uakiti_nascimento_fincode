@@ -1,0 +1,82 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (LC) 2024-12-31,US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,US01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),US01,80000000.00,80000000.00,0.00,PASS
+Share capital movement equals capital contributions (LC),US01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),US01,-416000000.00,-416000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,US01,1546000000.00,1546000000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,US01,1607640000.00,1607640000.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,US01,0.00,0.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,UK01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),UK01,20000000.00,20000000.00,0.00,PASS
+Share capital movement equals capital contributions (LC),UK01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),UK01,-108000000.00,-108000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,UK01,278750000.00,278750000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,UK01,308870000.00,308870000.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,UK01,-25000000.00,-25000000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,UK01,-6430000.00,-6430000.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,DE01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),DE01,0.00,0.00,0.00,PASS
+Share capital movement equals capital contributions (LC),DE01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),DE01,-71000000.00,-71000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,DE01,306800000.00,306800000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,DE01,358857600.00,358857600.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,DE01,-22160000.00,-22160000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,DE01,-388400.00,-388400.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,FR01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),FR01,0.00,0.00,0.00,PASS
+Share capital movement equals capital contributions (LC),FR01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),FR01,-78000000.00,-78000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,FR01,169520000.00,169520000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,FR01,209380000.00,209380000.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,FR01,-14480000.00,-14480000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,FR01,3205000.00,3205000.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,BR01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),BR01,0.00,0.00,0.00,PASS
+Share capital movement equals capital contributions (LC),BR01,60000000.00,60000000.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),BR01,-62500000.00,-62500000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,BR01,145600000.00,145600000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,BR01,163536987.30,163536987.30,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,BR01,-41000000.00,-41000000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,BR01,-44000632.70,-44000632.70,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,JP01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),JP01,1600000000.00,1600000000.00,0.00,PASS
+Share capital movement equals capital contributions (LC),JP01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),JP01,-8400000000.00,-8400000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,JP01,188800000.00,188800000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,JP01,201025500.00,201025500.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,JP01,-42240000.00,-42240000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,JP01,-40285400.00,-40285400.00,0.00,PASS
+Elimination nets to zero: Intercompany loan 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany loan 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany interest 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany sales of goods 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany dividends 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany loan file equals eliminated receivable 2024-12-31,GROUP,50000000.00,50000000.00,0.00,PASS
+Intercompany loan file equals eliminated receivable 2025-12-31,GROUP,50000000.00,50000000.00,0.00,PASS
+Intercompany interest file equals parent interest income 2025,GROUP,4000000.00,4000000.00,0.00,PASS
+Nothing left after elimination: Investment in subsidiaries 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan receivable 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan payable 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Investment in subsidiaries 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan receivable 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan payable 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Revenue - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Interest income - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Interest expense - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Dividend income - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Consolidated balance sheet balances (USD) 2024-12-31,GROUP,2089470000.00,2089470000.00,0.00,PASS
+Consolidated balance sheet balances (USD) 2025-12-31,GROUP,2293110087.30,2293110087.30,0.00,PASS
+Consolidated net income equals entity total less intercompany dividends 2025,GROUP,244822020.00,244822020.00,0.00,PASS
+Equity roll-forward closing equals balance sheet: Share capital 2025-12-31,GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing equals balance sheet: Retained earnings 2025-12-31,GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing equals balance sheet: Accumulated other comprehensive income 2025-12-31,GROUP,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing equals balance sheet: Total equity 2025-12-31,GROUP,1289922587.30,1289922587.30,0.00,PASS

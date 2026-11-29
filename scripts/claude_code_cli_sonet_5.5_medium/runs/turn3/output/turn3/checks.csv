@@ -1,0 +1,169 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero (LC) 2024-12-31,US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,US01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),US01,80000000.00,80000000.00,0.00,PASS
+Share capital movement equals capital contributions (LC),US01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),US01,-416000000.00,-416000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,US01,1546000000.00,1546000000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,US01,1607640000.00,1607640000.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,US01,0.00,0.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,UK01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),UK01,20000000.00,20000000.00,0.00,PASS
+Share capital movement equals capital contributions (LC),UK01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),UK01,-108000000.00,-108000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,UK01,278750000.00,278750000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,UK01,308870000.00,308870000.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,UK01,-25000000.00,-25000000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,UK01,-6430000.00,-6430000.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,DE01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),DE01,0.00,0.00,0.00,PASS
+Share capital movement equals capital contributions (LC),DE01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),DE01,-71000000.00,-71000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,DE01,306800000.00,306800000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,DE01,358857600.00,358857600.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,DE01,-22160000.00,-22160000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,DE01,-388400.00,-388400.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,FR01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),FR01,0.00,0.00,0.00,PASS
+Share capital movement equals capital contributions (LC),FR01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),FR01,-78000000.00,-78000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,FR01,169520000.00,169520000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,FR01,209380000.00,209380000.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,FR01,-14480000.00,-14480000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,FR01,3205000.00,3205000.00,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,BR01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),BR01,0.00,0.00,0.00,PASS
+Share capital movement equals capital contributions (LC),BR01,60000000.00,60000000.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),BR01,-62500000.00,-62500000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,BR01,145600000.00,145600000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,BR01,163536987.30,163536987.30,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,BR01,-41000000.00,-41000000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,BR01,-44000632.70,-44000632.70,0.00,PASS
+Trial balance sums to zero (LC) 2024-12-31,JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero (LC) 2025-12-31,JP01,0.00,0.00,0.00,PASS
+Dividends declared account equals dividend events (LC),JP01,1600000000.00,1600000000.00,0.00,PASS
+Share capital movement equals capital contributions (LC),JP01,0.00,0.00,0.00,PASS
+Opening retained earnings 2025 equals 2024 closing (LC),JP01,-8400000000.00,-8400000000.00,0.00,PASS
+Balance sheet balances (USD) 2024-12-31,JP01,188800000.00,188800000.00,0.00,PASS
+Balance sheet balances (USD) 2025-12-31,JP01,201025500.00,201025500.00,0.00,PASS
+CTA equals reported opening CTA (USD) 2024-12-31,JP01,-42240000.00,-42240000.00,0.00,PASS
+CTA equals independent roll-forward (USD) 2025-12-31,JP01,-40285400.00,-40285400.00,0.00,PASS
+Elimination nets to zero: Intercompany loan 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany loan 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Investment in subsidiaries 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany interest 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany sales of goods 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero: Intercompany dividends 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany loan file equals eliminated receivable 2024-12-31,GROUP,50000000.00,50000000.00,0.00,PASS
+Intercompany loan file equals eliminated receivable 2025-12-31,GROUP,50000000.00,50000000.00,0.00,PASS
+Intercompany interest file equals parent interest income 2025,GROUP,4000000.00,4000000.00,0.00,PASS
+Nothing left after elimination: Investment in subsidiaries 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan receivable 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan payable 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Investment in subsidiaries 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan receivable 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Intercompany loan payable 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Revenue - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Interest income - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Interest expense - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Nothing left after elimination: Dividend income - intercompany 2025,GROUP,0.00,0.00,0.00,PASS
+Consolidated balance sheet balances (USD) 2024-12-31,GROUP,2089470000.00,2089470000.00,0.00,PASS
+Consolidated balance sheet balances (USD) 2025-12-31,GROUP,2293110087.30,2293110087.30,0.00,PASS
+Consolidated net income equals entity total less intercompany dividends 2025,GROUP,244822020.00,244822020.00,0.00,PASS
+Equity roll-forward closing equals balance sheet: Share capital 2025-12-31,GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing equals balance sheet: Retained earnings 2025-12-31,GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing equals balance sheet: Accumulated other comprehensive income 2025-12-31,GROUP,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing equals balance sheet: Total equity 2025-12-31,GROUP,1289922587.30,1289922587.30,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Gross cost 2025-12-31,US01,970000000.00,970000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2024-12-31,US01,900000000.00,900000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2025-12-31,US01,970000000.00,970000000.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Accumulated depreciation 2025-12-31,US01,-410000000.00,-410000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2024-12-31,US01,-350000000.00,-350000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2025-12-31,US01,-410000000.00,-410000000.00,0.00,PASS
+Depreciation expense equals PP&E sub-ledger (LC) 2025,US01,60000000.00,60000000.00,0.00,PASS
+Cash flows explain cash movement (LC) 2025,US01,21440000.00,21440000.00,0.00,PASS
+Loan remeasurement equals exchange loss in income statement (LC) 2025,US01,0.00,0.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Gross cost 2025-12-31,UK01,200000000.00,200000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2024-12-31,UK01,180000000.00,180000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2025-12-31,UK01,200000000.00,200000000.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Accumulated depreciation 2025-12-31,UK01,-75000000.00,-75000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2024-12-31,UK01,-60000000.00,-60000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2025-12-31,UK01,-75000000.00,-75000000.00,0.00,PASS
+Depreciation expense equals PP&E sub-ledger (LC) 2025,UK01,15000000.00,15000000.00,0.00,PASS
+Cash flows explain cash movement (LC) 2025,UK01,-2500000.00,-2500000.00,0.00,PASS
+Loan remeasurement equals exchange loss in income statement (LC) 2025,UK01,0.00,0.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Gross cost 2025-12-31,DE01,290000000.00,290000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2024-12-31,DE01,260000000.00,260000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2025-12-31,DE01,290000000.00,290000000.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Accumulated depreciation 2025-12-31,DE01,-112000000.00,-112000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2024-12-31,DE01,-90000000.00,-90000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2025-12-31,DE01,-112000000.00,-112000000.00,0.00,PASS
+Depreciation expense equals PP&E sub-ledger (LC) 2025,DE01,22000000.00,22000000.00,0.00,PASS
+Cash flows explain cash movement (LC) 2025,DE01,-2640000.00,-2640000.00,0.00,PASS
+Loan remeasurement equals exchange loss in income statement (LC) 2025,DE01,0.00,0.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Gross cost 2025-12-31,FR01,155000000.00,155000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2024-12-31,FR01,140000000.00,140000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2025-12-31,FR01,155000000.00,155000000.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Accumulated depreciation 2025-12-31,FR01,-62000000.00,-62000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2024-12-31,FR01,-50000000.00,-50000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2025-12-31,FR01,-62000000.00,-62000000.00,0.00,PASS
+Depreciation expense equals PP&E sub-ledger (LC) 2025,FR01,12000000.00,12000000.00,0.00,PASS
+Cash flows explain cash movement (LC) 2025,FR01,13500000.00,13500000.00,0.00,PASS
+Loan remeasurement equals exchange loss in income statement (LC) 2025,FR01,0.00,0.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Gross cost 2025-12-31,BR01,790000000.00,790000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2024-12-31,BR01,700000000.00,700000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2025-12-31,BR01,790000000.00,790000000.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Accumulated depreciation 2025-12-31,BR01,-240000000.00,-240000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2024-12-31,BR01,-180000000.00,-180000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2025-12-31,BR01,-240000000.00,-240000000.00,0.00,PASS
+Depreciation expense equals PP&E sub-ledger (LC) 2025,BR01,60000000.00,60000000.00,0.00,PASS
+Cash flows explain cash movement (LC) 2025,BR01,71636718.75,71636718.75,0.00,PASS
+Loan remeasurement equals exchange loss in income statement (LC) 2025,BR01,7500000.00,7500000.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Gross cost 2025-12-31,JP01,24500000000.00,24500000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2024-12-31,JP01,22000000000.00,22000000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Gross cost 2025-12-31,JP01,24500000000.00,24500000000.00,0.00,PASS
+PP&E sub-ledger rolls forward (LC): Accumulated depreciation 2025-12-31,JP01,-9800000000.00,-9800000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2024-12-31,JP01,-8000000000.00,-8000000000.00,0.00,PASS
+PP&E sub-ledger equals trial balance (LC): Accumulated depreciation 2025-12-31,JP01,-9800000000.00,-9800000000.00,0.00,PASS
+Depreciation expense equals PP&E sub-ledger (LC) 2025,JP01,1800000000.00,1800000000.00,0.00,PASS
+Cash flows explain cash movement (LC) 2025,JP01,227000000.00,227000000.00,0.00,PASS
+Loan remeasurement equals exchange loss in income statement (LC) 2025,JP01,0.00,0.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2024-12-31,US01,550000000.00,550000000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2025-12-31,US01,560000000.00,560000000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2024-12-31,UK01,150000000.00,150000000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2025-12-31,UK01,167500000.00,167500000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2024-12-31,DE01,176800000.00,176800000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2025-12-31,DE01,206480000.00,206480000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2024-12-31,FR01,93600000.00,93600000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2025-12-31,FR01,107880000.00,107880000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2024-12-31,BR01,83200000.00,83200000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2025-12-31,BR01,85937500.00,85937500.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2024-12-31,JP01,89600000.00,89600000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2025-12-31,JP01,95550000.00,95550000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2024-12-31,GROUP,1143200000.00,1143200000.00,0.00,PASS
+Net book value equals PP&E - net on balance sheet 2025-12-31,GROUP,1223347500.00,1223347500.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Gross cost,US01,970000000.00,970000000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Accumulated depreciation,US01,-410000000.00,-410000000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Gross cost,UK01,268000000.00,268000000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Accumulated depreciation,UK01,-100500000.00,-100500000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Gross cost,DE01,336400000.00,336400000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Accumulated depreciation,DE01,-129920000.00,-129920000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Gross cost,FR01,179800000.00,179800000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Accumulated depreciation,FR01,-71920000.00,-71920000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Gross cost,BR01,123437500.00,123437500.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Accumulated depreciation,BR01,-37500000.00,-37500000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Gross cost,JP01,159250000.00,159250000.00,0.00,PASS
+PP&E closing balance equals trial balance at closing rate: Accumulated depreciation,JP01,-63700000.00,-63700000.00,0.00,PASS
+Cash at beginning of year + net change = cash at end of year 2025,GROUP,385698837.30,385698837.30,0.00,PASS
+Cash at end of year equals consolidated balance-sheet cash 2025,GROUP,385698837.30,385698837.30,0.00,PASS
+Operating + investing + financing + exchange effect = net change in cash 2025,GROUP,52978837.30,52978837.30,0.00,PASS
+Intercompany dividends received and paid net to zero 2025,GROUP,0.00,0.00,0.00,PASS
+Intercompany capital contributions paid and received net to zero 2025,GROUP,0.00,0.00,0.00,PASS
+Capital expenditures equal PP&E additions 2025,GROUP,-176995600.00,-176995600.00,0.00,PASS
+Depreciation add-back equals PP&E roll-forward depreciation 2025,GROUP,138790400.00,138790400.00,0.00,PASS
