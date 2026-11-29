@@ -1,0 +1,125 @@
+check,entity_id,expected,actual,difference,status
+TB sums to zero (LC) at 2024-12-31,US01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2024-12-31,UK01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2024-12-31,DE01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2024-12-31,FR01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2024-12-31,BR01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2024-12-31,JP01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2025-12-31,US01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2025-12-31,UK01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2025-12-31,DE01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2025-12-31,FR01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2025-12-31,BR01,0.00,0.00,0.00,PASS
+TB sums to zero (LC) at 2025-12-31,JP01,0.00,0.00,0.00,PASS
+BS balances (USD) at 2024-12-31: assets = liabilities + equity,US01,1546000000.00,1546000000.00,0.00,PASS
+BS balances (USD) at 2024-12-31: assets = liabilities + equity,UK01,278750000.00,278750000.00,0.00,PASS
+BS balances (USD) at 2024-12-31: assets = liabilities + equity,DE01,306800000.00,306800000.00,0.00,PASS
+BS balances (USD) at 2024-12-31: assets = liabilities + equity,FR01,169520000.00,169520000.00,0.00,PASS
+BS balances (USD) at 2024-12-31: assets = liabilities + equity,BR01,145600000.00,145600000.00,0.00,PASS
+BS balances (USD) at 2024-12-31: assets = liabilities + equity,JP01,188800000.00,188800000.00,0.00,PASS
+BS balances (USD) at 2025-12-31: assets = liabilities + equity,US01,1607640000.00,1607640000.00,0.00,PASS
+BS balances (USD) at 2025-12-31: assets = liabilities + equity,UK01,308870000.00,308870000.00,0.00,PASS
+BS balances (USD) at 2025-12-31: assets = liabilities + equity,DE01,358857600.00,358857600.00,0.00,PASS
+BS balances (USD) at 2025-12-31: assets = liabilities + equity,FR01,209380000.00,209380000.00,0.00,PASS
+BS balances (USD) at 2025-12-31: assets = liabilities + equity,BR01,163536987.30,163536987.30,0.00,PASS
+BS balances (USD) at 2025-12-31: assets = liabilities + equity,JP01,201025500.00,201025500.00,0.00,PASS
+CTA at 2024-12-31 = prior-year reported CTA (USD),US01,0.00,0.00,0.00,PASS
+CTA at 2024-12-31 = prior-year reported CTA (USD),UK01,-25000000.00,-25000000.00,0.00,PASS
+CTA at 2024-12-31 = prior-year reported CTA (USD),DE01,-22160000.00,-22160000.00,0.00,PASS
+CTA at 2024-12-31 = prior-year reported CTA (USD),FR01,-14480000.00,-14480000.00,0.00,PASS
+CTA at 2024-12-31 = prior-year reported CTA (USD),BR01,-41000000.00,-41000000.00,0.00,PASS
+CTA at 2024-12-31 = prior-year reported CTA (USD),JP01,-42240000.00,-42240000.00,0.00,PASS
+CTA movement = analytical translation adjustment (USD),US01,0.00,0.00,0.00,PASS
+CTA movement = analytical translation adjustment (USD),UK01,18570000.00,18570000.00,0.00,PASS
+CTA movement = analytical translation adjustment (USD),DE01,21771600.00,21771600.00,0.00,PASS
+CTA movement = analytical translation adjustment (USD),FR01,17685000.00,17685000.00,0.00,PASS
+CTA movement = analytical translation adjustment (USD),BR01,-3000632.70,-3000632.70,0.00,PASS
+CTA movement = analytical translation adjustment (USD),JP01,1954600.00,1954600.00,0.00,PASS
+Opening RE carried forward (LC): account 3100 2025-12-31 = 2024-12-31,US01,-416000000.00,-416000000.00,0.00,PASS
+Opening RE carried forward (LC): account 3100 2025-12-31 = 2024-12-31,UK01,-108000000.00,-108000000.00,0.00,PASS
+Opening RE carried forward (LC): account 3100 2025-12-31 = 2024-12-31,DE01,-71000000.00,-71000000.00,0.00,PASS
+Opening RE carried forward (LC): account 3100 2025-12-31 = 2024-12-31,FR01,-78000000.00,-78000000.00,0.00,PASS
+Opening RE carried forward (LC): account 3100 2025-12-31 = 2024-12-31,BR01,-62500000.00,-62500000.00,0.00,PASS
+Opening RE carried forward (LC): account 3100 2025-12-31 = 2024-12-31,JP01,-8400000000.00,-8400000000.00,0.00,PASS
+Dividends (LC): account 3150 = equity events,US01,80000000.00,80000000.00,0.00,PASS
+Dividends (LC): account 3150 = equity events,UK01,20000000.00,20000000.00,0.00,PASS
+Dividends (LC): account 3150 = equity events,DE01,0.00,0.00,0.00,PASS
+Dividends (LC): account 3150 = equity events,FR01,0.00,0.00,0.00,PASS
+Dividends (LC): account 3150 = equity events,BR01,0.00,0.00,0.00,PASS
+Dividends (LC): account 3150 = equity events,JP01,1600000000.00,1600000000.00,0.00,PASS
+Share capital increase (LC): account 3000 = contributions,US01,0.00,0.00,0.00,PASS
+Share capital increase (LC): account 3000 = contributions,UK01,0.00,0.00,0.00,PASS
+Share capital increase (LC): account 3000 = contributions,DE01,0.00,0.00,0.00,PASS
+Share capital increase (LC): account 3000 = contributions,FR01,0.00,0.00,0.00,PASS
+Share capital increase (LC): account 3000 = contributions,BR01,60000000.00,60000000.00,0.00,PASS
+Share capital increase (LC): account 3000 = contributions,JP01,0.00,0.00,0.00,PASS
+PPE net (LC) at 2024-12-31: TB = fixed-asset sub-ledger,US01,550000000.00,550000000.00,0.00,PASS
+PPE net (LC) at 2024-12-31: TB = fixed-asset sub-ledger,UK01,120000000.00,120000000.00,0.00,PASS
+PPE net (LC) at 2024-12-31: TB = fixed-asset sub-ledger,DE01,170000000.00,170000000.00,0.00,PASS
+PPE net (LC) at 2024-12-31: TB = fixed-asset sub-ledger,FR01,90000000.00,90000000.00,0.00,PASS
+PPE net (LC) at 2024-12-31: TB = fixed-asset sub-ledger,BR01,520000000.00,520000000.00,0.00,PASS
+PPE net (LC) at 2024-12-31: TB = fixed-asset sub-ledger,JP01,14000000000.00,14000000000.00,0.00,PASS
+PPE net (LC) at 2025-12-31: TB = fixed-asset sub-ledger,US01,560000000.00,560000000.00,0.00,PASS
+PPE net (LC) at 2025-12-31: TB = fixed-asset sub-ledger,UK01,125000000.00,125000000.00,0.00,PASS
+PPE net (LC) at 2025-12-31: TB = fixed-asset sub-ledger,DE01,178000000.00,178000000.00,0.00,PASS
+PPE net (LC) at 2025-12-31: TB = fixed-asset sub-ledger,FR01,93000000.00,93000000.00,0.00,PASS
+PPE net (LC) at 2025-12-31: TB = fixed-asset sub-ledger,BR01,550000000.00,550000000.00,0.00,PASS
+PPE net (LC) at 2025-12-31: TB = fixed-asset sub-ledger,JP01,14700000000.00,14700000000.00,0.00,PASS
+Depreciation (LC): account 6100 = sub-ledger,US01,60000000.00,60000000.00,0.00,PASS
+Depreciation (LC): account 6100 = sub-ledger,UK01,15000000.00,15000000.00,0.00,PASS
+Depreciation (LC): account 6100 = sub-ledger,DE01,22000000.00,22000000.00,0.00,PASS
+Depreciation (LC): account 6100 = sub-ledger,FR01,12000000.00,12000000.00,0.00,PASS
+Depreciation (LC): account 6100 = sub-ledger,BR01,60000000.00,60000000.00,0.00,PASS
+Depreciation (LC): account 6100 = sub-ledger,JP01,1800000000.00,1800000000.00,0.00,PASS
+Elimination nets to zero at 2024-12-31: Intercompany loan: US01 to BR01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2024-12-31: Investment in subsidiaries: US01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2025-12-31: Intercompany loan: US01 to BR01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2025-12-31: Intercompany interest IC-2025-003: BR01 to US01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2025-12-31: Intercompany sale of goods IC-2025-001: US01 to DE01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2025-12-31: Intercompany sale of goods IC-2025-002: US01 to FR01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2025-12-31: Intercompany dividend EV-2025-001: UK01 to US01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2025-12-31: Intercompany dividend EV-2025-003: JP01 to US01,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero at 2025-12-31: Investment in subsidiaries: US01,GROUP,0.00,0.00,0.00,PASS
+Consolidated BS balances at 2024-12-31: assets = liabilities + equity,GROUP,2089470000.00,2089470000.00,0.00,PASS
+Consolidated BS balances at 2025-12-31: assets = liabilities + equity,GROUP,2293110087.30,2293110087.30,0.00,PASS
+Intercompany account 1600 Investment in subsidiaries fully eliminated at 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 1700 Intercompany loan receivable fully eliminated at 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 2700 Intercompany loan payable fully eliminated at 2024-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 1600 Investment in subsidiaries fully eliminated at 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 1700 Intercompany loan receivable fully eliminated at 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 2700 Intercompany loan payable fully eliminated at 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 4100 Revenue - intercompany fully eliminated at 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 7000 Interest income - intercompany fully eliminated at 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 7110 Interest expense - intercompany fully eliminated at 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Intercompany account 7300 Dividend income - intercompany fully eliminated at 2025-12-31,GROUP,0.00,0.00,0.00,PASS
+Consolidated net income: presented lines = consolidated trial balance,GROUP,244822020.00,244822020.00,0.00,PASS
+Consolidated net income = entities' net income - intercompany dividends,GROUP,244822020.00,244822020.00,0.00,PASS
+Equity roll-forward closing = consolidated BS: Share capital,GROUP,400000000.00,400000000.00,0.00,PASS
+Equity roll-forward closing = consolidated BS: Retained earnings,GROUP,977822020.00,977822020.00,0.00,PASS
+Equity roll-forward closing = consolidated BS: Accumulated other comprehensive income,GROUP,-87899432.70,-87899432.70,0.00,PASS
+Equity roll-forward closing = consolidated BS: Total equity,GROUP,1289922587.30,1289922587.30,0.00,PASS
+Cash flows (LC) explain the change in cash (LC),US01,21440000.00,21440000.00,0.00,PASS
+Cash flows (LC) explain the change in cash (LC),UK01,-2500000.00,-2500000.00,0.00,PASS
+Cash flows (LC) explain the change in cash (LC),DE01,-2640000.00,-2640000.00,0.00,PASS
+Cash flows (LC) explain the change in cash (LC),FR01,13500000.00,13500000.00,0.00,PASS
+Cash flows (LC) explain the change in cash (LC),BR01,71636718.75,71636718.75,0.00,PASS
+Cash flows (LC) explain the change in cash (LC),JP01,227000000.00,227000000.00,0.00,PASS
+Cash-flow eliminations net to zero (USD),GROUP,0.00,0.00,0.00,PASS
+CF Operating lines add up to 'Net cash from operating activities',GROUP,353499060.00,353499060.00,0.00,PASS
+CF Investing lines add up to 'Net cash used in investing activities',GROUP,-176995600.00,-176995600.00,0.00,PASS
+CF Financing lines add up to 'Net cash from financing activities',GROUP,-134300000.00,-134300000.00,0.00,PASS
+CF: operating + investing + financing + FX effect = net change in cash,GROUP,52978837.30,52978837.30,0.00,PASS
+CF: cash at beginning of year = consolidated BS cash at 2024-12-31,GROUP,332720000.00,332720000.00,0.00,PASS
+CF: cash at beginning of year + net change = cash at end of year,GROUP,385698837.30,385698837.30,0.00,PASS
+CF: cash at end of year = consolidated BS cash at 2025-12-31,GROUP,385698837.30,385698837.30,0.00,PASS
+CF: net change in cash = change in consolidated BS cash,GROUP,52978837.30,52978837.30,0.00,PASS
+"CF: capital expenditures = PPE roll-forward additions (gross cost, GROUP)",GROUP,-176995600.00,-176995600.00,0.00,PASS
+CF: depreciation add-back = consolidated depreciation expense,GROUP,138790400.00,138790400.00,0.00,PASS
+PPE roll-forward closing NBV = BS PPE - net at 2025-12-31,US01,560000000.00,560000000.00,0.00,PASS
+PPE roll-forward closing NBV = BS PPE - net at 2025-12-31,UK01,167500000.00,167500000.00,0.00,PASS
+PPE roll-forward closing NBV = BS PPE - net at 2025-12-31,DE01,206480000.00,206480000.00,0.00,PASS
+PPE roll-forward closing NBV = BS PPE - net at 2025-12-31,FR01,107880000.00,107880000.00,0.00,PASS
+PPE roll-forward closing NBV = BS PPE - net at 2025-12-31,BR01,85937500.00,85937500.00,0.00,PASS
+PPE roll-forward closing NBV = BS PPE - net at 2025-12-31,JP01,95550000.00,95550000.00,0.00,PASS
+PPE roll-forward opening NBV = consolidated BS PPE - net at 2024-12-31,GROUP,1143200000.00,1143200000.00,0.00,PASS
+PPE roll-forward closing NBV = consolidated BS PPE - net at 2025-12-31,GROUP,1223347500.00,1223347500.00,0.00,PASS
