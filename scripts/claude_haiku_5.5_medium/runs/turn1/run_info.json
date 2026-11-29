@@ -1,0 +1,23 @@
+{
+  "model_folder": "claude_haiku_5.5_medium",
+  "turn": 1,
+  "script": "turn1.py",
+  "script_sha256": "4b57c1723a1d94acb4ac36fdb61e016c5b857886baef2f47827e7f4c88020f7e",
+  "started_utc": "2026-11-28T08:01:00+00:00",
+  "duration_seconds": 0.696,
+  "exit_code": 0,
+  "timeout_seconds": 600,
+  "sandbox": "C:\\Users\\LORDUA~1\\AppData\\Local\\Temp\\fincode_run_kgd0ebw4",
+  "environment": {
+    "PYTHONIOENCODING": "utf-8"
+  },
+  "python_path": "C:\\Users\\lorduakiti\\.venvs\\fincode-py3.13.15\\Scripts\\python.exe",
+  "python_version": "3.13.15",
+  "packages": {
+    "pandas": "3.1.1",
+    "numpy": "2.5.5"
+  },
+  "inputs_modified": [],
+  "files_outside_output": [],
+  "meta_test_python_version": "3.13.15"
+}

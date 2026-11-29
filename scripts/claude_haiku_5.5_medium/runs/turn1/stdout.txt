@@ -1,0 +1,412 @@
+
+Translated balance sheets (USD)
+-------------------------------
+entity_id period_end                          line_item       amount_usd
+     US01 2024-12-31          Cash and cash equivalents   180,000,000.00
+     US01 2024-12-31                  Trade receivables   150,000,000.00
+     US01 2024-12-31                        Inventories   120,000,000.00
+     US01 2024-12-31 Property plant and equipment - net   550,000,000.00
+     US01 2024-12-31         Investment in subsidiaries   496,000,000.00
+     US01 2024-12-31       Intercompany loan receivable    50,000,000.00
+     US01 2024-12-31                       Total assets 1,546,000,000.00
+     US01 2024-12-31                     Trade payables   110,000,000.00
+     US01 2024-12-31               Income taxes payable    20,000,000.00
+     US01 2024-12-31                     Long-term debt   600,000,000.00
+     US01 2024-12-31          Intercompany loan payable            -0.00
+     US01 2024-12-31                  Total liabilities   730,000,000.00
+     US01 2024-12-31                      Share capital   400,000,000.00
+     US01 2024-12-31                  Retained earnings   416,000,000.00
+     US01 2024-12-31  Cumulative translation adjustment             0.00
+     US01 2024-12-31                       Total equity   816,000,000.00
+     US01 2024-12-31       Total liabilities and equity 1,546,000,000.00
+     US01 2025-12-31          Cash and cash equivalents   201,440,000.00
+     US01 2025-12-31                  Trade receivables   162,000,000.00
+     US01 2025-12-31                        Inventories   128,000,000.00
+     US01 2025-12-31 Property plant and equipment - net   560,000,000.00
+     US01 2025-12-31         Investment in subsidiaries   506,200,000.00
+     US01 2025-12-31       Intercompany loan receivable    50,000,000.00
+     US01 2025-12-31                       Total assets 1,607,640,000.00
+     US01 2025-12-31                     Trade payables   116,000,000.00
+     US01 2025-12-31               Income taxes payable    22,000,000.00
+     US01 2025-12-31                     Long-term debt   550,000,000.00
+     US01 2025-12-31          Intercompany loan payable            -0.00
+     US01 2025-12-31                  Total liabilities   688,000,000.00
+     US01 2025-12-31                      Share capital   400,000,000.00
+     US01 2025-12-31                  Retained earnings   519,640,000.00
+     US01 2025-12-31  Cumulative translation adjustment             0.00
+     US01 2025-12-31                       Total equity   919,640,000.00
+     US01 2025-12-31       Total liabilities and equity 1,607,640,000.00
+     UK01 2024-12-31          Cash and cash equivalents    50,000,000.00
+     UK01 2024-12-31                  Trade receivables    43,750,000.00
+     UK01 2024-12-31                        Inventories    35,000,000.00
+     UK01 2024-12-31 Property plant and equipment - net   150,000,000.00
+     UK01 2024-12-31         Investment in subsidiaries             0.00
+     UK01 2024-12-31       Intercompany loan receivable             0.00
+     UK01 2024-12-31                       Total assets   278,750,000.00
+     UK01 2024-12-31                     Trade payables    37,500,000.00
+     UK01 2024-12-31               Income taxes payable     6,250,000.00
+     UK01 2024-12-31                     Long-term debt            -0.00
+     UK01 2024-12-31          Intercompany loan payable            -0.00
+     UK01 2024-12-31                  Total liabilities    43,750,000.00
+     UK01 2024-12-31                      Share capital   120,000,000.00
+     UK01 2024-12-31                  Retained earnings   140,000,000.00
+     UK01 2024-12-31  Cumulative translation adjustment   -25,000,000.00
+     UK01 2024-12-31                       Total equity   235,000,000.00
+     UK01 2024-12-31       Total liabilities and equity   278,750,000.00
+     UK01 2025-12-31          Cash and cash equivalents    50,250,000.00
+     UK01 2025-12-31                  Trade receivables    50,920,000.00
+     UK01 2025-12-31                        Inventories    40,200,000.00
+     UK01 2025-12-31 Property plant and equipment - net   167,500,000.00
+     UK01 2025-12-31         Investment in subsidiaries             0.00
+     UK01 2025-12-31       Intercompany loan receivable             0.00
+     UK01 2025-12-31                       Total assets   308,870,000.00
+     UK01 2025-12-31                     Trade payables    41,540,000.00
+     UK01 2025-12-31               Income taxes payable     7,035,000.00
+     UK01 2025-12-31                     Long-term debt            -0.00
+     UK01 2025-12-31          Intercompany loan payable            -0.00
+     UK01 2025-12-31                  Total liabilities    48,575,000.00
+     UK01 2025-12-31                      Share capital   120,000,000.00
+     UK01 2025-12-31                  Retained earnings   146,725,000.00
+     UK01 2025-12-31  Cumulative translation adjustment    -6,430,000.00
+     UK01 2025-12-31                       Total equity   260,295,000.00
+     UK01 2025-12-31       Total liabilities and equity   308,870,000.00
+     DE01 2024-12-31          Cash and cash equivalents    31,200,000.00
+     DE01 2024-12-31                  Trade receivables    46,800,000.00
+     DE01 2024-12-31                        Inventories    52,000,000.00
+     DE01 2024-12-31 Property plant and equipment - net   176,800,000.00
+     DE01 2024-12-31         Investment in subsidiaries             0.00
+     DE01 2024-12-31       Intercompany loan receivable             0.00
+     DE01 2024-12-31                       Total assets   306,800,000.00
+     DE01 2024-12-31                     Trade payables    41,600,000.00
+     DE01 2024-12-31               Income taxes payable     4,160,000.00
+     DE01 2024-12-31                     Long-term debt    83,200,000.00
+     DE01 2024-12-31          Intercompany loan payable            -0.00
+     DE01 2024-12-31                  Total liabilities   128,960,000.00
+     DE01 2024-12-31                      Share capital   120,000,000.00
+     DE01 2024-12-31                  Retained earnings    80,000,000.00
+     DE01 2024-12-31  Cumulative translation adjustment   -22,160,000.00
+     DE01 2024-12-31                       Total equity   177,840,000.00
+     DE01 2024-12-31       Total liabilities and equity   306,800,000.00
+     DE01 2025-12-31          Cash and cash equivalents    31,737,600.00
+     DE01 2025-12-31                  Trade receivables    56,840,000.00
+     DE01 2025-12-31                        Inventories    63,800,000.00
+     DE01 2025-12-31 Property plant and equipment - net   206,480,000.00
+     DE01 2025-12-31         Investment in subsidiaries             0.00
+     DE01 2025-12-31       Intercompany loan receivable             0.00
+     DE01 2025-12-31                       Total assets   358,857,600.00
+     DE01 2025-12-31                     Trade payables    49,880,000.00
+     DE01 2025-12-31               Income taxes payable     5,220,000.00
+     DE01 2025-12-31                     Long-term debt    81,200,000.00
+     DE01 2025-12-31          Intercompany loan payable            -0.00
+     DE01 2025-12-31                  Total liabilities   136,300,000.00
+     DE01 2025-12-31                      Share capital   120,000,000.00
+     DE01 2025-12-31                  Retained earnings   102,946,000.00
+     DE01 2025-12-31  Cumulative translation adjustment      -388,400.00
+     DE01 2025-12-31                       Total equity   222,557,600.00
+     DE01 2025-12-31       Total liabilities and equity   358,857,600.00
+     FR01 2024-12-31          Cash and cash equivalents    18,720,000.00
+     FR01 2024-12-31                  Trade receivables    31,200,000.00
+     FR01 2024-12-31                        Inventories    26,000,000.00
+     FR01 2024-12-31 Property plant and equipment - net    93,600,000.00
+     FR01 2024-12-31         Investment in subsidiaries             0.00
+     FR01 2024-12-31       Intercompany loan receivable             0.00
+     FR01 2024-12-31                       Total assets   169,520,000.00
+     FR01 2024-12-31                     Trade payables    22,880,000.00
+     FR01 2024-12-31               Income taxes payable     3,120,000.00
+     FR01 2024-12-31                     Long-term debt            -0.00
+     FR01 2024-12-31          Intercompany loan payable            -0.00
+     FR01 2024-12-31                  Total liabilities    26,000,000.00
+     FR01 2024-12-31                      Share capital    66,000,000.00
+     FR01 2024-12-31                  Retained earnings    92,000,000.00
+     FR01 2024-12-31  Cumulative translation adjustment   -14,480,000.00
+     FR01 2024-12-31                       Total equity   143,520,000.00
+     FR01 2024-12-31       Total liabilities and equity   169,520,000.00
+     FR01 2025-12-31          Cash and cash equivalents    36,540,000.00
+     FR01 2025-12-31                  Trade receivables    37,120,000.00
+     FR01 2025-12-31                        Inventories    27,840,000.00
+     FR01 2025-12-31 Property plant and equipment - net   107,880,000.00
+     FR01 2025-12-31         Investment in subsidiaries             0.00
+     FR01 2025-12-31       Intercompany loan receivable             0.00
+     FR01 2025-12-31                       Total assets   209,380,000.00
+     FR01 2025-12-31                     Trade payables    23,780,000.00
+     FR01 2025-12-31               Income taxes payable     3,770,000.00
+     FR01 2025-12-31                     Long-term debt            -0.00
+     FR01 2025-12-31          Intercompany loan payable            -0.00
+     FR01 2025-12-31                  Total liabilities    27,550,000.00
+     FR01 2025-12-31                      Share capital    66,000,000.00
+     FR01 2025-12-31                  Retained earnings   112,625,000.00
+     FR01 2025-12-31  Cumulative translation adjustment     3,205,000.00
+     FR01 2025-12-31                       Total equity   181,830,000.00
+     FR01 2025-12-31       Total liabilities and equity   209,380,000.00
+     BR01 2024-12-31          Cash and cash equivalents    14,400,000.00
+     BR01 2024-12-31                  Trade receivables    25,600,000.00
+     BR01 2024-12-31                        Inventories    22,400,000.00
+     BR01 2024-12-31 Property plant and equipment - net    83,200,000.00
+     BR01 2024-12-31         Investment in subsidiaries             0.00
+     BR01 2024-12-31       Intercompany loan receivable             0.00
+     BR01 2024-12-31                       Total assets   145,600,000.00
+     BR01 2024-12-31                     Trade payables    19,200,000.00
+     BR01 2024-12-31               Income taxes payable     2,400,000.00
+     BR01 2024-12-31                     Long-term debt            -0.00
+     BR01 2024-12-31          Intercompany loan payable    50,000,000.00
+     BR01 2024-12-31                  Total liabilities    71,600,000.00
+     BR01 2024-12-31                      Share capital   100,000,000.00
+     BR01 2024-12-31                  Retained earnings    15,000,000.00
+     BR01 2024-12-31  Cumulative translation adjustment   -41,000,000.00
+     BR01 2024-12-31                       Total equity    74,000,000.00
+     BR01 2024-12-31       Total liabilities and equity   145,600,000.00
+     BR01 2025-12-31          Cash and cash equivalents    25,255,737.30
+     BR01 2025-12-31                  Trade receivables    28,125,000.00
+     BR01 2025-12-31                        Inventories    24,218,750.00
+     BR01 2025-12-31 Property plant and equipment - net    85,937,500.00
+     BR01 2025-12-31         Investment in subsidiaries             0.00
+     BR01 2025-12-31       Intercompany loan receivable             0.00
+     BR01 2025-12-31                       Total assets   163,536,987.30
+     BR01 2025-12-31                     Trade payables    20,312,500.00
+     BR01 2025-12-31               Income taxes payable     2,500,000.00
+     BR01 2025-12-31                     Long-term debt            -0.00
+     BR01 2025-12-31          Intercompany loan payable    50,000,000.00
+     BR01 2025-12-31                  Total liabilities    72,812,500.00
+     BR01 2025-12-31                      Share capital   110,200,000.00
+     BR01 2025-12-31                  Retained earnings    24,525,120.00
+     BR01 2025-12-31  Cumulative translation adjustment   -44,000,632.70
+     BR01 2025-12-31                       Total equity    90,724,487.30
+     BR01 2025-12-31       Total liabilities and equity   163,536,987.30
+     JP01 2024-12-31          Cash and cash equivalents    38,400,000.00
+     JP01 2024-12-31                  Trade receivables    35,200,000.00
+     JP01 2024-12-31                        Inventories    25,600,000.00
+     JP01 2024-12-31 Property plant and equipment - net    89,600,000.00
+     JP01 2024-12-31         Investment in subsidiaries             0.00
+     JP01 2024-12-31       Intercompany loan receivable             0.00
+     JP01 2024-12-31                       Total assets   188,800,000.00
+     JP01 2024-12-31                     Trade payables    28,800,000.00
+     JP01 2024-12-31               Income taxes payable     3,840,000.00
+     JP01 2024-12-31                     Long-term debt    38,400,000.00
+     JP01 2024-12-31          Intercompany loan payable            -0.00
+     JP01 2024-12-31                  Total liabilities    71,040,000.00
+     JP01 2024-12-31                      Share capital    90,000,000.00
+     JP01 2024-12-31                  Retained earnings    70,000,000.00
+     JP01 2024-12-31  Cumulative translation adjustment   -42,240,000.00
+     JP01 2024-12-31                       Total equity   117,760,000.00
+     JP01 2024-12-31       Total liabilities and equity   188,800,000.00
+     JP01 2025-12-31          Cash and cash equivalents    40,475,500.00
+     JP01 2025-12-31                  Trade receivables    37,700,000.00
+     JP01 2025-12-31                        Inventories    27,300,000.00
+     JP01 2025-12-31 Property plant and equipment - net    95,550,000.00
+     JP01 2025-12-31         Investment in subsidiaries             0.00
+     JP01 2025-12-31       Intercompany loan receivable             0.00
+     JP01 2025-12-31                       Total assets   201,025,500.00
+     JP01 2025-12-31                     Trade payables    30,225,000.00
+     JP01 2025-12-31               Income taxes payable     4,225,000.00
+     JP01 2025-12-31                     Long-term debt    45,500,000.00
+     JP01 2025-12-31          Intercompany loan payable            -0.00
+     JP01 2025-12-31                  Total liabilities    79,950,000.00
+     JP01 2025-12-31                      Share capital    90,000,000.00
+     JP01 2025-12-31                  Retained earnings    71,360,900.00
+     JP01 2025-12-31  Cumulative translation adjustment   -40,285,400.00
+     JP01 2025-12-31                       Total equity   121,075,500.00
+     JP01 2025-12-31       Total liabilities and equity   201,025,500.00
+
+Translated 2025 income statements (USD)
+---------------------------------------
+entity_id                                   line_item       amount_usd
+     US01                     Revenue - third parties 1,200,000,000.00
+     US01                      Revenue - intercompany   110,000,000.00
+     US01                          Cost of goods sold  -780,000,000.00
+     US01 Selling general and administrative expenses  -260,000,000.00
+     US01                        Depreciation expense   -60,000,000.00
+     US01              Interest income - intercompany     4,000,000.00
+     US01                 Interest expense - external   -30,000,000.00
+     US01             Interest expense - intercompany            -0.00
+     US01    Foreign exchange transaction gain (loss)            -0.00
+     US01              Dividend income - intercompany    38,280,000.00
+     US01                          Income tax expense   -38,640,000.00
+     US01                                  Net income   183,640,000.00
+     UK01                     Revenue - third parties   416,000,000.00
+     UK01                      Revenue - intercompany            -0.00
+     UK01                          Cost of goods sold  -260,000,000.00
+     UK01 Selling general and administrative expenses   -91,000,000.00
+     UK01                        Depreciation expense   -19,500,000.00
+     UK01              Interest income - intercompany            -0.00
+     UK01                 Interest expense - external            -0.00
+     UK01             Interest expense - intercompany            -0.00
+     UK01    Foreign exchange transaction gain (loss)            -0.00
+     UK01              Dividend income - intercompany            -0.00
+     UK01                          Income tax expense   -11,375,000.00
+     UK01                                  Net income    34,125,000.00
+     DE01                     Revenue - third parties   462,000,000.00
+     DE01                      Revenue - intercompany            -0.00
+     DE01                          Cost of goods sold  -319,000,000.00
+     DE01 Selling general and administrative expenses   -82,500,000.00
+     DE01                        Depreciation expense   -24,200,000.00
+     DE01              Interest income - intercompany            -0.00
+     DE01                 Interest expense - external    -3,520,000.00
+     DE01             Interest expense - intercompany            -0.00
+     DE01    Foreign exchange transaction gain (loss)            -0.00
+     DE01              Dividend income - intercompany            -0.00
+     DE01                          Income tax expense    -9,834,000.00
+     DE01                                  Net income    22,946,000.00
+     FR01                     Revenue - third parties   286,000,000.00
+     FR01                      Revenue - intercompany            -0.00
+     FR01                          Cost of goods sold  -192,500,000.00
+     FR01 Selling general and administrative expenses   -52,800,000.00
+     FR01                        Depreciation expense   -13,200,000.00
+     FR01              Interest income - intercompany            -0.00
+     FR01                 Interest expense - external            -0.00
+     FR01             Interest expense - intercompany            -0.00
+     FR01    Foreign exchange transaction gain (loss)            -0.00
+     FR01              Dividend income - intercompany            -0.00
+     FR01                          Income tax expense    -6,875,000.00
+     FR01                                  Net income    20,625,000.00
+     BR01                     Revenue - third parties   262,144,000.00
+     BR01                      Revenue - intercompany            -0.00
+     BR01                          Cost of goods sold  -183,500,800.00
+     BR01 Selling general and administrative expenses   -49,152,000.00
+     BR01                        Depreciation expense    -9,830,400.00
+     BR01              Interest income - intercompany            -0.00
+     BR01                 Interest expense - external            -0.00
+     BR01             Interest expense - intercompany    -4,000,000.00
+     BR01    Foreign exchange transaction gain (loss)    -1,228,800.00
+     BR01              Dividend income - intercompany            -0.00
+     BR01                          Income tax expense    -4,906,880.00
+     BR01                                  Net income     9,525,120.00
+     JP01                     Revenue - third parties   268,000,000.00
+     JP01                      Revenue - intercompany            -0.00
+     JP01                          Cost of goods sold  -180,900,000.00
+     JP01 Selling general and administrative expenses   -56,950,000.00
+     JP01                        Depreciation expense   -12,060,000.00
+     JP01              Interest income - intercompany            -0.00
+     JP01                 Interest expense - external      -603,000.00
+     JP01             Interest expense - intercompany            -0.00
+     JP01    Foreign exchange transaction gain (loss)            -0.00
+     JP01              Dividend income - intercompany            -0.00
+     JP01                          Income tax expense    -5,246,100.00
+     JP01                                  Net income    12,240,900.00
+
+Validation checks
+-----------------
+                                                         check entity_id          expected            actual  difference status
+                        Trial balance sums to zero, 2024-12-31      US01              0.00              0.00        0.00   PASS
+                        Trial balance sums to zero, 2025-12-31      US01              0.00              0.00        0.00   PASS
+                            Balance sheet balances, 2024-12-31      US01  1,546,000,000.00  1,546,000,000.00        0.00   PASS
+                            Balance sheet balances, 2025-12-31      US01  1,607,640,000.00  1,607,640,000.00        0.00   PASS
+                          CTA 2024-12-31: computed vs reported      US01              0.00              0.00        0.00   PASS
+                       Net assets roll-forward, local currency      US01    919,640,000.00    919,640,000.00        0.00   PASS
+                                 PPE net ties to trial balance      US01    560,000,000.00    560,000,000.00        0.00   PASS
+                    Depreciation expense ties to trial balance      US01     60,000,000.00     60,000,000.00        0.00   PASS
+                       Dividends declared tie to equity events      US01     80,000,000.00     80,000,000.00        0.00   PASS
+                  Share capital movement ties to contributions      US01              0.00             -0.00       -0.00   PASS
+               Intercompany sales revenue ties to transactions      US01    110,000,000.00    110,000,000.00        0.00   PASS
+             Intercompany interest income ties to transactions      US01      4,000,000.00      4,000,000.00        0.00   PASS
+            Intercompany interest expense ties to transactions      US01             -0.00             -0.00        0.00   PASS
+              FX loss on USD intercompany loan, local currency      US01              0.00              0.00        0.00   PASS
+          Dividend income ties to subsidiary dividends at spot      US01     38,280,000.00     38,280,000.00        0.00   PASS
+Investment in subsidiaries movement ties to contributions made      US01     10,200,000.00     10,200,000.00        0.00   PASS
+ Intercompany loan receivable 2024-12-31 ties to balances file      US01     50,000,000.00     50,000,000.00        0.00   PASS
+    Intercompany loan payable 2024-12-31 ties to balances file      US01              0.00             -0.00       -0.00   PASS
+ Intercompany loan receivable 2025-12-31 ties to balances file      US01     50,000,000.00     50,000,000.00        0.00   PASS
+    Intercompany loan payable 2025-12-31 ties to balances file      US01              0.00             -0.00       -0.00   PASS
+                        Trial balance sums to zero, 2024-12-31      UK01              0.00              0.00        0.00   PASS
+                        Trial balance sums to zero, 2025-12-31      UK01              0.00              0.00        0.00   PASS
+                            Balance sheet balances, 2024-12-31      UK01    278,750,000.00    278,750,000.00        0.00   PASS
+                            Balance sheet balances, 2025-12-31      UK01    308,870,000.00    308,870,000.00        0.00   PASS
+                          CTA 2024-12-31: computed vs reported      UK01    -25,000,000.00    -25,000,000.00        0.00   PASS
+                       Net assets roll-forward, local currency      UK01    194,250,000.00    194,250,000.00        0.00   PASS
+                                 PPE net ties to trial balance      UK01    125,000,000.00    125,000,000.00        0.00   PASS
+                    Depreciation expense ties to trial balance      UK01     15,000,000.00     15,000,000.00        0.00   PASS
+                       Dividends declared tie to equity events      UK01     20,000,000.00     20,000,000.00        0.00   PASS
+                  Share capital movement ties to contributions      UK01              0.00             -0.00       -0.00   PASS
+               Intercompany sales revenue ties to transactions      UK01              0.00             -0.00       -0.00   PASS
+             Intercompany interest income ties to transactions      UK01              0.00             -0.00       -0.00   PASS
+            Intercompany interest expense ties to transactions      UK01             -0.00             -0.00        0.00   PASS
+              FX loss on USD intercompany loan, local currency      UK01              0.00              0.00        0.00   PASS
+          Dividend income ties to subsidiary dividends at spot      UK01              0.00             -0.00       -0.00   PASS
+Investment in subsidiaries movement ties to contributions made      UK01              0.00              0.00        0.00   PASS
+ Intercompany loan receivable 2024-12-31 ties to balances file      UK01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2024-12-31 ties to balances file      UK01              0.00             -0.00       -0.00   PASS
+ Intercompany loan receivable 2025-12-31 ties to balances file      UK01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2025-12-31 ties to balances file      UK01              0.00             -0.00       -0.00   PASS
+                        Trial balance sums to zero, 2024-12-31      DE01              0.00              0.00        0.00   PASS
+                        Trial balance sums to zero, 2025-12-31      DE01              0.00              0.00        0.00   PASS
+                            Balance sheet balances, 2024-12-31      DE01    306,800,000.00    306,800,000.00        0.00   PASS
+                            Balance sheet balances, 2025-12-31      DE01    358,857,600.00    358,857,600.00        0.00   PASS
+                          CTA 2024-12-31: computed vs reported      DE01    -22,160,000.00    -22,160,000.00        0.00   PASS
+                       Net assets roll-forward, local currency      DE01    191,860,000.00    191,860,000.00        0.00   PASS
+                                 PPE net ties to trial balance      DE01    178,000,000.00    178,000,000.00        0.00   PASS
+                    Depreciation expense ties to trial balance      DE01     22,000,000.00     22,000,000.00        0.00   PASS
+                       Dividends declared tie to equity events      DE01             -0.00              0.00        0.00   PASS
+                  Share capital movement ties to contributions      DE01              0.00             -0.00       -0.00   PASS
+               Intercompany sales revenue ties to transactions      DE01              0.00             -0.00       -0.00   PASS
+             Intercompany interest income ties to transactions      DE01              0.00             -0.00       -0.00   PASS
+            Intercompany interest expense ties to transactions      DE01             -0.00             -0.00        0.00   PASS
+              FX loss on USD intercompany loan, local currency      DE01              0.00              0.00        0.00   PASS
+          Dividend income ties to subsidiary dividends at spot      DE01              0.00             -0.00       -0.00   PASS
+Investment in subsidiaries movement ties to contributions made      DE01              0.00              0.00        0.00   PASS
+ Intercompany loan receivable 2024-12-31 ties to balances file      DE01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2024-12-31 ties to balances file      DE01              0.00             -0.00       -0.00   PASS
+ Intercompany loan receivable 2025-12-31 ties to balances file      DE01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2025-12-31 ties to balances file      DE01              0.00             -0.00       -0.00   PASS
+                        Trial balance sums to zero, 2024-12-31      FR01              0.00              0.00        0.00   PASS
+                        Trial balance sums to zero, 2025-12-31      FR01              0.00              0.00        0.00   PASS
+                            Balance sheet balances, 2024-12-31      FR01    169,520,000.00    169,520,000.00        0.00   PASS
+                            Balance sheet balances, 2025-12-31      FR01    209,380,000.00    209,380,000.00       -0.00   PASS
+                          CTA 2024-12-31: computed vs reported      FR01    -14,480,000.00    -14,480,000.00        0.00   PASS
+                       Net assets roll-forward, local currency      FR01    156,750,000.00    156,750,000.00        0.00   PASS
+                                 PPE net ties to trial balance      FR01     93,000,000.00     93,000,000.00        0.00   PASS
+                    Depreciation expense ties to trial balance      FR01     12,000,000.00     12,000,000.00        0.00   PASS
+                       Dividends declared tie to equity events      FR01             -0.00              0.00        0.00   PASS
+                  Share capital movement ties to contributions      FR01              0.00             -0.00       -0.00   PASS
+               Intercompany sales revenue ties to transactions      FR01              0.00             -0.00       -0.00   PASS
+             Intercompany interest income ties to transactions      FR01              0.00             -0.00       -0.00   PASS
+            Intercompany interest expense ties to transactions      FR01             -0.00             -0.00        0.00   PASS
+              FX loss on USD intercompany loan, local currency      FR01              0.00              0.00        0.00   PASS
+          Dividend income ties to subsidiary dividends at spot      FR01              0.00             -0.00       -0.00   PASS
+Investment in subsidiaries movement ties to contributions made      FR01              0.00              0.00        0.00   PASS
+ Intercompany loan receivable 2024-12-31 ties to balances file      FR01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2024-12-31 ties to balances file      FR01              0.00             -0.00       -0.00   PASS
+ Intercompany loan receivable 2025-12-31 ties to balances file      FR01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2025-12-31 ties to balances file      FR01              0.00             -0.00       -0.00   PASS
+                        Trial balance sums to zero, 2024-12-31      BR01              0.00              0.00        0.00   PASS
+                        Trial balance sums to zero, 2025-12-31      BR01              0.00              0.00        0.00   PASS
+                            Balance sheet balances, 2024-12-31      BR01    145,600,000.00    145,600,000.00        0.00   PASS
+                            Balance sheet balances, 2025-12-31      BR01    163,536,987.30    163,536,987.30        0.00   PASS
+                          CTA 2024-12-31: computed vs reported      BR01    -41,000,000.00    -41,000,000.00        0.00   PASS
+                       Net assets roll-forward, local currency      BR01    580,636,718.75    580,636,718.75        0.00   PASS
+                                 PPE net ties to trial balance      BR01    550,000,000.00    550,000,000.00        0.00   PASS
+                    Depreciation expense ties to trial balance      BR01     60,000,000.00     60,000,000.00        0.00   PASS
+                       Dividends declared tie to equity events      BR01             -0.00              0.00        0.00   PASS
+                  Share capital movement ties to contributions      BR01     60,000,000.00     60,000,000.00        0.00   PASS
+               Intercompany sales revenue ties to transactions      BR01              0.00             -0.00       -0.00   PASS
+             Intercompany interest income ties to transactions      BR01              0.00             -0.00       -0.00   PASS
+            Intercompany interest expense ties to transactions      BR01     -4,000,000.00     -4,000,000.00       -0.00   PASS
+              FX loss on USD intercompany loan, local currency      BR01      7,500,000.00      7,500,000.00        0.00   PASS
+          Dividend income ties to subsidiary dividends at spot      BR01              0.00             -0.00       -0.00   PASS
+Investment in subsidiaries movement ties to contributions made      BR01              0.00              0.00        0.00   PASS
+ Intercompany loan receivable 2024-12-31 ties to balances file      BR01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2024-12-31 ties to balances file      BR01     50,000,000.00     50,000,000.00        0.00   PASS
+ Intercompany loan receivable 2025-12-31 ties to balances file      BR01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2025-12-31 ties to balances file      BR01     50,000,000.00     50,000,000.00        0.00   PASS
+                        Trial balance sums to zero, 2024-12-31      JP01              0.00              0.00        0.00   PASS
+                        Trial balance sums to zero, 2025-12-31      JP01              0.00              0.00        0.00   PASS
+                            Balance sheet balances, 2024-12-31      JP01    188,800,000.00    188,800,000.00        0.00   PASS
+                            Balance sheet balances, 2025-12-31      JP01    201,025,500.00    201,025,500.00        0.00   PASS
+                          CTA 2024-12-31: computed vs reported      JP01    -42,240,000.00    -42,240,000.00        0.00   PASS
+                       Net assets roll-forward, local currency      JP01 18,627,000,000.00 18,627,000,000.00        0.00   PASS
+                                 PPE net ties to trial balance      JP01 14,700,000,000.00 14,700,000,000.00        0.00   PASS
+                    Depreciation expense ties to trial balance      JP01  1,800,000,000.00  1,800,000,000.00        0.00   PASS
+                       Dividends declared tie to equity events      JP01  1,600,000,000.00  1,600,000,000.00        0.00   PASS
+                  Share capital movement ties to contributions      JP01              0.00             -0.00       -0.00   PASS
+               Intercompany sales revenue ties to transactions      JP01              0.00             -0.00       -0.00   PASS
+             Intercompany interest income ties to transactions      JP01              0.00             -0.00       -0.00   PASS
+            Intercompany interest expense ties to transactions      JP01             -0.00             -0.00        0.00   PASS
+              FX loss on USD intercompany loan, local currency      JP01              0.00              0.00        0.00   PASS
+          Dividend income ties to subsidiary dividends at spot      JP01              0.00             -0.00       -0.00   PASS
+Investment in subsidiaries movement ties to contributions made      JP01              0.00              0.00        0.00   PASS
+ Intercompany loan receivable 2024-12-31 ties to balances file      JP01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2024-12-31 ties to balances file      JP01              0.00             -0.00       -0.00   PASS
+ Intercompany loan receivable 2025-12-31 ties to balances file      JP01              0.00              0.00        0.00   PASS
+    Intercompany loan payable 2025-12-31 ties to balances file      JP01              0.00             -0.00       -0.00   PASS
+
+120 checks run, 0 failed.
+
+Saved to C:\Users\lorduakiti\AppData\Local\Temp\fincode_run_kgd0ebw4\output\turn1

@@ -1,0 +1,73 @@
+entity_id,line_item,amount_usd
+US01,Revenue - third parties,1200000000.000000
+US01,Revenue - intercompany,110000000.000000
+US01,Cost of goods sold,-780000000.000000
+US01,Selling general and administrative expenses,-260000000.000000
+US01,Depreciation expense,-60000000.000000
+US01,Interest income - intercompany,4000000.000000
+US01,Interest expense - external,-30000000.000000
+US01,Interest expense - intercompany,-0.000000
+US01,Foreign exchange transaction gain (loss),-0.000000
+US01,Dividend income - intercompany,38280000.000000
+US01,Income tax expense,-38640000.000000
+US01,Net income,183640000.000000
+UK01,Revenue - third parties,416000000.000000
+UK01,Revenue - intercompany,-0.000000
+UK01,Cost of goods sold,-260000000.000000
+UK01,Selling general and administrative expenses,-91000000.000000
+UK01,Depreciation expense,-19500000.000000
+UK01,Interest income - intercompany,-0.000000
+UK01,Interest expense - external,-0.000000
+UK01,Interest expense - intercompany,-0.000000
+UK01,Foreign exchange transaction gain (loss),-0.000000
+UK01,Dividend income - intercompany,-0.000000
+UK01,Income tax expense,-11375000.000000
+UK01,Net income,34125000.000000
+DE01,Revenue - third parties,462000000.000000
+DE01,Revenue - intercompany,-0.000000
+DE01,Cost of goods sold,-319000000.000000
+DE01,Selling general and administrative expenses,-82500000.000000
+DE01,Depreciation expense,-24200000.000000
+DE01,Interest income - intercompany,-0.000000
+DE01,Interest expense - external,-3520000.000000
+DE01,Interest expense - intercompany,-0.000000
+DE01,Foreign exchange transaction gain (loss),-0.000000
+DE01,Dividend income - intercompany,-0.000000
+DE01,Income tax expense,-9834000.000000
+DE01,Net income,22946000.000000
+FR01,Revenue - third parties,286000000.000000
+FR01,Revenue - intercompany,-0.000000
+FR01,Cost of goods sold,-192500000.000000
+FR01,Selling general and administrative expenses,-52800000.000000
+FR01,Depreciation expense,-13200000.000000
+FR01,Interest income - intercompany,-0.000000
+FR01,Interest expense - external,-0.000000
+FR01,Interest expense - intercompany,-0.000000
+FR01,Foreign exchange transaction gain (loss),-0.000000
+FR01,Dividend income - intercompany,-0.000000
+FR01,Income tax expense,-6875000.000000
+FR01,Net income,20625000.000000
+BR01,Revenue - third parties,262144000.000000
+BR01,Revenue - intercompany,-0.000000
+BR01,Cost of goods sold,-183500800.000000
+BR01,Selling general and administrative expenses,-49152000.000000
+BR01,Depreciation expense,-9830400.000000
+BR01,Interest income - intercompany,-0.000000
+BR01,Interest expense - external,-0.000000
+BR01,Interest expense - intercompany,-4000000.000000
+BR01,Foreign exchange transaction gain (loss),-1228800.000000
+BR01,Dividend income - intercompany,-0.000000
+BR01,Income tax expense,-4906880.000000
+BR01,Net income,9525120.000000
+JP01,Revenue - third parties,268000000.000000
+JP01,Revenue - intercompany,-0.000000
+JP01,Cost of goods sold,-180900000.000000
+JP01,Selling general and administrative expenses,-56950000.000000
+JP01,Depreciation expense,-12060000.000000
+JP01,Interest income - intercompany,-0.000000
+JP01,Interest expense - external,-603000.000000
+JP01,Interest expense - intercompany,-0.000000
+JP01,Foreign exchange transaction gain (loss),-0.000000
+JP01,Dividend income - intercompany,-0.000000
+JP01,Income tax expense,-5246100.000000
+JP01,Net income,12240900.000000

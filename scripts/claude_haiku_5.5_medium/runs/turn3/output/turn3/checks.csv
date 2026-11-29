@@ -1,0 +1,195 @@
+check,entity_id,expected,actual,difference,status
+"Trial balance sums to zero, 2024-12-31",US01,0.000000,0.000000,0.000000,PASS
+"Trial balance sums to zero, 2025-12-31",US01,0.000000,0.000000,0.000000,PASS
+"Balance sheet balances, 2024-12-31",US01,1546000000.000000,1546000000.000000,0.000000,PASS
+"Balance sheet balances, 2025-12-31",US01,1607640000.000000,1607640000.000000,0.000000,PASS
+CTA 2024-12-31: computed vs reported,US01,0.000000,0.000000,0.000000,PASS
+"Net assets roll-forward, local currency",US01,919640000.000000,919640000.000000,0.000000,PASS
+PPE net ties to trial balance,US01,560000000.000000,560000000.000000,0.000000,PASS
+Depreciation expense ties to trial balance,US01,60000000.000000,60000000.000000,0.000000,PASS
+Dividends declared tie to equity events,US01,80000000.000000,80000000.000000,0.000000,PASS
+Share capital movement ties to contributions,US01,0.000000,-0.000000,-0.000000,PASS
+Intercompany sales revenue ties to transactions,US01,110000000.000000,110000000.000000,0.000000,PASS
+Intercompany interest income ties to transactions,US01,4000000.000000,4000000.000000,0.000000,PASS
+Intercompany interest expense ties to transactions,US01,-0.000000,-0.000000,0.000000,PASS
+"FX loss on USD intercompany loan, local currency",US01,0.000000,0.000000,0.000000,PASS
+Dividend income ties to subsidiary dividends at spot,US01,38280000.000000,38280000.000000,0.000000,PASS
+Investment in subsidiaries movement ties to contributions made,US01,10200000.000000,10200000.000000,0.000000,PASS
+Intercompany loan receivable 2024-12-31 ties to balances file,US01,50000000.000000,50000000.000000,0.000000,PASS
+Intercompany loan payable 2024-12-31 ties to balances file,US01,0.000000,-0.000000,-0.000000,PASS
+Intercompany loan receivable 2025-12-31 ties to balances file,US01,50000000.000000,50000000.000000,0.000000,PASS
+Intercompany loan payable 2025-12-31 ties to balances file,US01,0.000000,-0.000000,-0.000000,PASS
+"Trial balance sums to zero, 2024-12-31",UK01,0.000000,0.000000,0.000000,PASS
+"Trial balance sums to zero, 2025-12-31",UK01,0.000000,0.000000,0.000000,PASS
+"Balance sheet balances, 2024-12-31",UK01,278750000.000000,278750000.000000,0.000000,PASS
+"Balance sheet balances, 2025-12-31",UK01,308870000.000000,308870000.000000,0.000000,PASS
+CTA 2024-12-31: computed vs reported,UK01,-25000000.000000,-25000000.000000,0.000000,PASS
+"Net assets roll-forward, local currency",UK01,194250000.000000,194250000.000000,0.000000,PASS
+PPE net ties to trial balance,UK01,125000000.000000,125000000.000000,0.000000,PASS
+Depreciation expense ties to trial balance,UK01,15000000.000000,15000000.000000,0.000000,PASS
+Dividends declared tie to equity events,UK01,20000000.000000,20000000.000000,0.000000,PASS
+Share capital movement ties to contributions,UK01,0.000000,-0.000000,-0.000000,PASS
+Intercompany sales revenue ties to transactions,UK01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest income ties to transactions,UK01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest expense ties to transactions,UK01,-0.000000,-0.000000,0.000000,PASS
+"FX loss on USD intercompany loan, local currency",UK01,0.000000,0.000000,0.000000,PASS
+Dividend income ties to subsidiary dividends at spot,UK01,0.000000,-0.000000,-0.000000,PASS
+Investment in subsidiaries movement ties to contributions made,UK01,0.000000,0.000000,0.000000,PASS
+Intercompany loan receivable 2024-12-31 ties to balances file,UK01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2024-12-31 ties to balances file,UK01,0.000000,-0.000000,-0.000000,PASS
+Intercompany loan receivable 2025-12-31 ties to balances file,UK01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2025-12-31 ties to balances file,UK01,0.000000,-0.000000,-0.000000,PASS
+"Trial balance sums to zero, 2024-12-31",DE01,0.000000,0.000000,0.000000,PASS
+"Trial balance sums to zero, 2025-12-31",DE01,0.000000,0.000000,0.000000,PASS
+"Balance sheet balances, 2024-12-31",DE01,306800000.000000,306800000.000000,0.000000,PASS
+"Balance sheet balances, 2025-12-31",DE01,358857600.000000,358857600.000000,0.000000,PASS
+CTA 2024-12-31: computed vs reported,DE01,-22160000.000000,-22160000.000000,0.000000,PASS
+"Net assets roll-forward, local currency",DE01,191860000.000000,191860000.000000,0.000000,PASS
+PPE net ties to trial balance,DE01,178000000.000000,178000000.000000,0.000000,PASS
+Depreciation expense ties to trial balance,DE01,22000000.000000,22000000.000000,0.000000,PASS
+Dividends declared tie to equity events,DE01,-0.000000,0.000000,0.000000,PASS
+Share capital movement ties to contributions,DE01,0.000000,-0.000000,-0.000000,PASS
+Intercompany sales revenue ties to transactions,DE01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest income ties to transactions,DE01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest expense ties to transactions,DE01,-0.000000,-0.000000,0.000000,PASS
+"FX loss on USD intercompany loan, local currency",DE01,0.000000,0.000000,0.000000,PASS
+Dividend income ties to subsidiary dividends at spot,DE01,0.000000,-0.000000,-0.000000,PASS
+Investment in subsidiaries movement ties to contributions made,DE01,0.000000,0.000000,0.000000,PASS
+Intercompany loan receivable 2024-12-31 ties to balances file,DE01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2024-12-31 ties to balances file,DE01,0.000000,-0.000000,-0.000000,PASS
+Intercompany loan receivable 2025-12-31 ties to balances file,DE01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2025-12-31 ties to balances file,DE01,0.000000,-0.000000,-0.000000,PASS
+"Trial balance sums to zero, 2024-12-31",FR01,0.000000,0.000000,0.000000,PASS
+"Trial balance sums to zero, 2025-12-31",FR01,0.000000,0.000000,0.000000,PASS
+"Balance sheet balances, 2024-12-31",FR01,169520000.000000,169520000.000000,0.000000,PASS
+"Balance sheet balances, 2025-12-31",FR01,209380000.000000,209380000.000000,-0.000000,PASS
+CTA 2024-12-31: computed vs reported,FR01,-14480000.000000,-14480000.000000,0.000000,PASS
+"Net assets roll-forward, local currency",FR01,156750000.000000,156750000.000000,0.000000,PASS
+PPE net ties to trial balance,FR01,93000000.000000,93000000.000000,0.000000,PASS
+Depreciation expense ties to trial balance,FR01,12000000.000000,12000000.000000,0.000000,PASS
+Dividends declared tie to equity events,FR01,-0.000000,0.000000,0.000000,PASS
+Share capital movement ties to contributions,FR01,0.000000,-0.000000,-0.000000,PASS
+Intercompany sales revenue ties to transactions,FR01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest income ties to transactions,FR01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest expense ties to transactions,FR01,-0.000000,-0.000000,0.000000,PASS
+"FX loss on USD intercompany loan, local currency",FR01,0.000000,0.000000,0.000000,PASS
+Dividend income ties to subsidiary dividends at spot,FR01,0.000000,-0.000000,-0.000000,PASS
+Investment in subsidiaries movement ties to contributions made,FR01,0.000000,0.000000,0.000000,PASS
+Intercompany loan receivable 2024-12-31 ties to balances file,FR01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2024-12-31 ties to balances file,FR01,0.000000,-0.000000,-0.000000,PASS
+Intercompany loan receivable 2025-12-31 ties to balances file,FR01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2025-12-31 ties to balances file,FR01,0.000000,-0.000000,-0.000000,PASS
+"Trial balance sums to zero, 2024-12-31",BR01,0.000000,0.000000,0.000000,PASS
+"Trial balance sums to zero, 2025-12-31",BR01,0.000000,0.000000,0.000000,PASS
+"Balance sheet balances, 2024-12-31",BR01,145600000.000000,145600000.000000,0.000000,PASS
+"Balance sheet balances, 2025-12-31",BR01,163536987.304688,163536987.304688,0.000000,PASS
+CTA 2024-12-31: computed vs reported,BR01,-41000000.000000,-41000000.000000,0.000000,PASS
+"Net assets roll-forward, local currency",BR01,580636718.750000,580636718.750000,0.000000,PASS
+PPE net ties to trial balance,BR01,550000000.000000,550000000.000000,0.000000,PASS
+Depreciation expense ties to trial balance,BR01,60000000.000000,60000000.000000,0.000000,PASS
+Dividends declared tie to equity events,BR01,-0.000000,0.000000,0.000000,PASS
+Share capital movement ties to contributions,BR01,60000000.000000,60000000.000000,0.000000,PASS
+Intercompany sales revenue ties to transactions,BR01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest income ties to transactions,BR01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest expense ties to transactions,BR01,-4000000.000000,-4000000.000000,-0.000000,PASS
+"FX loss on USD intercompany loan, local currency",BR01,7500000.000000,7500000.000000,0.000000,PASS
+Dividend income ties to subsidiary dividends at spot,BR01,0.000000,-0.000000,-0.000000,PASS
+Investment in subsidiaries movement ties to contributions made,BR01,0.000000,0.000000,0.000000,PASS
+Intercompany loan receivable 2024-12-31 ties to balances file,BR01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2024-12-31 ties to balances file,BR01,50000000.000000,50000000.000000,0.000000,PASS
+Intercompany loan receivable 2025-12-31 ties to balances file,BR01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2025-12-31 ties to balances file,BR01,50000000.000000,50000000.000000,0.000000,PASS
+"Trial balance sums to zero, 2024-12-31",JP01,0.000000,0.000000,0.000000,PASS
+"Trial balance sums to zero, 2025-12-31",JP01,0.000000,0.000000,0.000000,PASS
+"Balance sheet balances, 2024-12-31",JP01,188800000.000000,188800000.000000,0.000000,PASS
+"Balance sheet balances, 2025-12-31",JP01,201025500.000000,201025500.000000,0.000000,PASS
+CTA 2024-12-31: computed vs reported,JP01,-42240000.000000,-42240000.000000,0.000000,PASS
+"Net assets roll-forward, local currency",JP01,18627000000.000000,18627000000.000000,0.000000,PASS
+PPE net ties to trial balance,JP01,14700000000.000000,14700000000.000000,0.000000,PASS
+Depreciation expense ties to trial balance,JP01,1800000000.000000,1800000000.000000,0.000000,PASS
+Dividends declared tie to equity events,JP01,1600000000.000000,1600000000.000000,0.000000,PASS
+Share capital movement ties to contributions,JP01,0.000000,-0.000000,-0.000000,PASS
+Intercompany sales revenue ties to transactions,JP01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest income ties to transactions,JP01,0.000000,-0.000000,-0.000000,PASS
+Intercompany interest expense ties to transactions,JP01,-0.000000,-0.000000,0.000000,PASS
+"FX loss on USD intercompany loan, local currency",JP01,0.000000,0.000000,0.000000,PASS
+Dividend income ties to subsidiary dividends at spot,JP01,0.000000,-0.000000,-0.000000,PASS
+Investment in subsidiaries movement ties to contributions made,JP01,0.000000,0.000000,0.000000,PASS
+Intercompany loan receivable 2024-12-31 ties to balances file,JP01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2024-12-31 ties to balances file,JP01,0.000000,-0.000000,-0.000000,PASS
+Intercompany loan receivable 2025-12-31 ties to balances file,JP01,0.000000,0.000000,0.000000,PASS
+Intercompany loan payable 2025-12-31 ties to balances file,JP01,0.000000,-0.000000,-0.000000,PASS
+"Elimination nets to zero: 1. Intercompany loan, 2024-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 1. Intercompany loan, 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 5. Investment in subsidiaries, 2024-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 5. Investment in subsidiaries, 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 3. Intercompany sales of goods (IC-2025-001), 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 3. Intercompany sales of goods (IC-2025-002), 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 2. Intercompany interest (IC-2025-003), 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 4. Intercompany dividends (EV-2025-001), 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Elimination nets to zero: 4. Intercompany dividends (EV-2025-003), 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Consolidated balance sheet balances, 2024-12-31",GROUP,2089470000.000000,2089470000.000000,0.000000,PASS
+"Intercompany loan receivable eliminated to zero, 2024-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Intercompany loan payable eliminated to zero, 2024-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Investment in subsidiaries eliminated to zero, 2024-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Consolidated balance sheet balances, 2025-12-31",GROUP,2293110087.304688,2293110087.304688,0.000000,PASS
+"Intercompany loan receivable eliminated to zero, 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Intercompany loan payable eliminated to zero, 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Investment in subsidiaries eliminated to zero, 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Intercompany income eliminated to zero, 2025-12-31",GROUP,0.000000,0.000000,0.000000,PASS
+"Share capital equals parent share capital, 2025-12-31",GROUP,400000000.000000,400000000.000000,0.000000,PASS
+"Accumulated OCI equals sum of entity CTA, 2025-12-31",GROUP,-87899432.695313,-87899432.695313,0.000000,PASS
+"Revenue equals third-party revenue, 2025-12-31",GROUP,2894144000.000000,2894144000.000000,0.000000,PASS
+"Net income equals entity net income less intercompany dividends, 2025-12-31",GROUP,244822020.000000,244822020.000000,0.000000,PASS
+"Dividends declared equal external dividends, 2025-12-31",GROUP,-80000000.000000,-80000000.000000,0.000000,PASS
+"Equity roll-forward closing equals balance sheet: Share capital, 2025-12-31",GROUP,400000000.000000,400000000.000000,0.000000,PASS
+"Equity roll-forward closing equals balance sheet: Retained earnings, 2025-12-31",GROUP,977822020.000000,977822020.000000,0.000000,PASS
+"Equity roll-forward closing equals balance sheet: Accumulated other comprehensive income, 2025-12-31",GROUP,-87899432.695313,-87899432.695313,0.000000,PASS
+"Equity roll-forward closing equals balance sheet: Total equity, 2025-12-31",GROUP,1289922587.304688,1289922587.304688,0.000000,PASS
+"PPE net book value opening equals balance sheet, 2024-12-31",US01,550000000.000000,550000000.000000,0.000000,PASS
+"PPE net book value closing equals balance sheet, 2025-12-31",US01,560000000.000000,560000000.000000,0.000000,PASS
+"PPE gross opening ties to trial balance, 2024-12-31",US01,900000000.000000,900000000.000000,0.000000,PASS
+"PPE gross closing ties to trial balance, 2025-12-31",US01,970000000.000000,970000000.000000,0.000000,PASS
+"PPE accumulated depreciation closing ties to trial balance, 2025-12-31",US01,-410000000.000000,-410000000.000000,0.000000,PASS
+"PPE disposals are zero, local currency",US01,0.000000,0.000000,0.000000,PASS
+"PPE net book value opening equals balance sheet, 2024-12-31",UK01,150000000.000000,150000000.000000,0.000000,PASS
+"PPE net book value closing equals balance sheet, 2025-12-31",UK01,167500000.000000,167500000.000000,0.000000,PASS
+"PPE gross opening ties to trial balance, 2024-12-31",UK01,225000000.000000,225000000.000000,0.000000,PASS
+"PPE gross closing ties to trial balance, 2025-12-31",UK01,268000000.000000,268000000.000000,0.000000,PASS
+"PPE accumulated depreciation closing ties to trial balance, 2025-12-31",UK01,-100500000.000000,-100500000.000000,0.000000,PASS
+"PPE disposals are zero, local currency",UK01,0.000000,0.000000,0.000000,PASS
+"PPE net book value opening equals balance sheet, 2024-12-31",DE01,176800000.000000,176800000.000000,0.000000,PASS
+"PPE net book value closing equals balance sheet, 2025-12-31",DE01,206480000.000000,206480000.000000,0.000000,PASS
+"PPE gross opening ties to trial balance, 2024-12-31",DE01,270400000.000000,270400000.000000,0.000000,PASS
+"PPE gross closing ties to trial balance, 2025-12-31",DE01,336400000.000000,336400000.000000,0.000000,PASS
+"PPE accumulated depreciation closing ties to trial balance, 2025-12-31",DE01,-129920000.000000,-129920000.000000,0.000000,PASS
+"PPE disposals are zero, local currency",DE01,0.000000,0.000000,0.000000,PASS
+"PPE net book value opening equals balance sheet, 2024-12-31",FR01,93600000.000000,93600000.000000,0.000000,PASS
+"PPE net book value closing equals balance sheet, 2025-12-31",FR01,107880000.000000,107880000.000000,0.000000,PASS
+"PPE gross opening ties to trial balance, 2024-12-31",FR01,145600000.000000,145600000.000000,0.000000,PASS
+"PPE gross closing ties to trial balance, 2025-12-31",FR01,179800000.000000,179800000.000000,0.000000,PASS
+"PPE accumulated depreciation closing ties to trial balance, 2025-12-31",FR01,-71920000.000000,-71920000.000000,0.000000,PASS
+"PPE disposals are zero, local currency",FR01,0.000000,0.000000,0.000000,PASS
+"PPE net book value opening equals balance sheet, 2024-12-31",BR01,83200000.000000,83200000.000000,0.000000,PASS
+"PPE net book value closing equals balance sheet, 2025-12-31",BR01,85937500.000000,85937500.000000,0.000000,PASS
+"PPE gross opening ties to trial balance, 2024-12-31",BR01,112000000.000000,112000000.000000,0.000000,PASS
+"PPE gross closing ties to trial balance, 2025-12-31",BR01,123437500.000000,123437500.000000,0.000000,PASS
+"PPE accumulated depreciation closing ties to trial balance, 2025-12-31",BR01,-37500000.000000,-37500000.000000,0.000000,PASS
+"PPE disposals are zero, local currency",BR01,0.000000,0.000000,0.000000,PASS
+"PPE net book value opening equals balance sheet, 2024-12-31",JP01,89600000.000000,89600000.000000,0.000000,PASS
+"PPE net book value closing equals balance sheet, 2025-12-31",JP01,95550000.000000,95550000.000000,0.000000,PASS
+"PPE gross opening ties to trial balance, 2024-12-31",JP01,140800000.000000,140800000.000000,0.000000,PASS
+"PPE gross closing ties to trial balance, 2025-12-31",JP01,159250000.000000,159250000.000000,0.000000,PASS
+"PPE accumulated depreciation closing ties to trial balance, 2025-12-31",JP01,-63700000.000000,-63700000.000000,0.000000,PASS
+"PPE disposals are zero, local currency",JP01,0.000000,0.000000,0.000000,PASS
+"Group PPE net book value opening equals consolidated balance sheet, 2024-12-31",GROUP,1143200000.000000,1143200000.000000,0.000000,PASS
+"Group PPE net book value closing equals consolidated balance sheet, 2025-12-31",GROUP,1223347500.000000,1223347500.000000,0.000000,PASS
+"Group PPE net book value equals gross cost plus accumulated depreciation, 2025-12-31",GROUP,1223347500.000000,1223347500.000000,0.000000,PASS
+"Beginning cash equals consolidated balance sheet cash, 2024-12-31",GROUP,332720000.000000,332720000.000000,0.000000,PASS
+"Beginning cash plus net change equals balance sheet cash, 2025-12-31",GROUP,385698837.304688,385698837.304688,0.000000,PASS
+Net change equals closing less opening balance sheet cash,GROUP,52978837.304688,52978837.304687,-0.000000,PASS
+Operating + investing + financing + FX effect equals net change,GROUP,52978837.304687,52978837.304687,0.000000,PASS
+Capital expenditures equal PPE gross additions,GROUP,-176995600.000000,-176995600.000000,0.000000,PASS
+Depreciation add-back equals PPE depreciation,GROUP,138790400.000000,138790400.000000,0.000000,PASS
+Dividends paid equal external dividends,GROUP,-80000000.000000,-80000000.000000,0.000000,PASS
+Intercompany cash flows net to zero (eliminated items plus net income elimination),GROUP,0.000000,0.000000,0.000000,PASS
