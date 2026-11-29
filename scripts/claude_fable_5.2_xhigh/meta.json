@@ -1,10 +1,10 @@
 {
-  "model_folder": "claude_fable_5.5_xhigh",
+  "model_folder": "claude_fable_5.2_xhigh",
   "vendor": "Anthropic",
-  "model_name": "Claude Fable 5.5",
-  "interface": null,
+  "model_name": "Claude Fable 5.2",
+  "interface": "Claude Chat",
   "provider": "Anthropic",
-  "model_id": null,
+  "model_id": "claude-fable-5-2",
   "reasoning": "xhigh",
   "harness_python_version": "3.13.18",
   "test_python_version": "3.13.15",
@@ -16,5 +16,5 @@
   "prompt_version": "v1",
   "data_version": "v1",
   "official_submission": false,
-  "notes": "Fill in interface and model_id when the conversation runs."
+  "notes": "Fill in interface when the conversation runs."
 }

@@ -1,0 +1,76 @@
+check,entity_id,expected,actual,difference,status
+Trial balance sums to zero at 2024-12-31 (LC),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2024-12-31 (LC),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2024-12-31 (LC),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2024-12-31 (LC),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2024-12-31 (LC),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2024-12-31 (LC),JP01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2025-12-31 (LC),US01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2025-12-31 (LC),UK01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2025-12-31 (LC),DE01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2025-12-31 (LC),FR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2025-12-31 (LC),BR01,0.00,0.00,0.00,PASS
+Trial balance sums to zero at 2025-12-31 (LC),JP01,0.00,0.00,0.00,PASS
+TB currency = functional currency (mismatched rows),US01,0.00,0.00,0.00,PASS
+TB currency = functional currency (mismatched rows),UK01,0.00,0.00,0.00,PASS
+TB currency = functional currency (mismatched rows),DE01,0.00,0.00,0.00,PASS
+TB currency = functional currency (mismatched rows),FR01,0.00,0.00,0.00,PASS
+TB currency = functional currency (mismatched rows),BR01,0.00,0.00,0.00,PASS
+TB currency = functional currency (mismatched rows),JP01,0.00,0.00,0.00,PASS
+Opening retained earnings carried forward (LC),US01,416000000.00,416000000.00,0.00,PASS
+Opening retained earnings carried forward (LC),UK01,108000000.00,108000000.00,0.00,PASS
+Opening retained earnings carried forward (LC),DE01,71000000.00,71000000.00,0.00,PASS
+Opening retained earnings carried forward (LC),FR01,78000000.00,78000000.00,0.00,PASS
+Opening retained earnings carried forward (LC),BR01,62500000.00,62500000.00,0.00,PASS
+Opening retained earnings carried forward (LC),JP01,8400000000.00,8400000000.00,0.00,PASS
+Dividends declared = dividend events (LC),US01,80000000.00,80000000.00,0.00,PASS
+Dividends declared = dividend events (LC),UK01,20000000.00,20000000.00,0.00,PASS
+Dividends declared = dividend events (LC),DE01,0.00,0.00,0.00,PASS
+Dividends declared = dividend events (LC),FR01,0.00,0.00,0.00,PASS
+Dividends declared = dividend events (LC),BR01,0.00,0.00,0.00,PASS
+Dividends declared = dividend events (LC),JP01,1600000000.00,1600000000.00,0.00,PASS
+Share capital increase = contribution events (LC),US01,0.00,0.00,0.00,PASS
+Share capital increase = contribution events (LC),UK01,0.00,0.00,0.00,PASS
+Share capital increase = contribution events (LC),DE01,0.00,0.00,0.00,PASS
+Share capital increase = contribution events (LC),FR01,0.00,0.00,0.00,PASS
+Share capital increase = contribution events (LC),BR01,60000000.00,60000000.00,0.00,PASS
+Share capital increase = contribution events (LC),JP01,0.00,0.00,0.00,PASS
+Translated balance sheet balances at 2024-12-31 (USD),US01,1546000000.00,1546000000.00,0.00,PASS
+Translated balance sheet balances at 2024-12-31 (USD),UK01,278750000.00,278750000.00,0.00,PASS
+Translated balance sheet balances at 2024-12-31 (USD),DE01,306800000.00,306800000.00,0.00,PASS
+Translated balance sheet balances at 2024-12-31 (USD),FR01,169520000.00,169520000.00,0.00,PASS
+Translated balance sheet balances at 2024-12-31 (USD),BR01,145600000.00,145600000.00,0.00,PASS
+Translated balance sheet balances at 2024-12-31 (USD),JP01,188800000.00,188800000.00,0.00,PASS
+Translated balance sheet balances at 2025-12-31 (USD),US01,1607640000.00,1607640000.00,0.00,PASS
+Translated balance sheet balances at 2025-12-31 (USD),UK01,308870000.00,308870000.00,0.00,PASS
+Translated balance sheet balances at 2025-12-31 (USD),DE01,358857600.00,358857600.00,0.00,PASS
+Translated balance sheet balances at 2025-12-31 (USD),FR01,209380000.00,209380000.00,0.00,PASS
+Translated balance sheet balances at 2025-12-31 (USD),BR01,163536987.30,163536987.30,0.00,PASS
+Translated balance sheet balances at 2025-12-31 (USD),JP01,201025500.00,201025500.00,0.00,PASS
+CTA at 2024-12-31 = CTA reported last year (USD),US01,0.00,0.00,0.00,PASS
+CTA at 2024-12-31 = CTA reported last year (USD),UK01,-25000000.00,-25000000.00,0.00,PASS
+CTA at 2024-12-31 = CTA reported last year (USD),DE01,-22160000.00,-22160000.00,0.00,PASS
+CTA at 2024-12-31 = CTA reported last year (USD),FR01,-14480000.00,-14480000.00,0.00,PASS
+CTA at 2024-12-31 = CTA reported last year (USD),BR01,-41000000.00,-41000000.00,0.00,PASS
+CTA at 2024-12-31 = CTA reported last year (USD),JP01,-42240000.00,-42240000.00,0.00,PASS
+CTA at 2025-12-31 = independent roll-forward (USD),US01,0.00,0.00,0.00,PASS
+CTA at 2025-12-31 = independent roll-forward (USD),UK01,-6430000.00,-6430000.00,0.00,PASS
+CTA at 2025-12-31 = independent roll-forward (USD),DE01,-388400.00,-388400.00,0.00,PASS
+CTA at 2025-12-31 = independent roll-forward (USD),FR01,3205000.00,3205000.00,0.00,PASS
+CTA at 2025-12-31 = independent roll-forward (USD),BR01,-44000632.70,-44000632.70,0.00,PASS
+CTA at 2025-12-31 = independent roll-forward (USD),JP01,-40285400.00,-40285400.00,0.00,PASS
+Elimination nets to zero 2024-12-31: Intercompany loan,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2024-12-31: Investment in subsidiaries,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany loan,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany interest,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany sales of goods,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Intercompany dividends,GROUP,0.00,0.00,0.00,PASS
+Elimination nets to zero 2025-12-31: Investment in subsidiaries,GROUP,0.00,0.00,0.00,PASS
+Intercompany accounts fully eliminated at 2024-12-31 (USD),GROUP,0.00,0.00,0.00,PASS
+Intercompany accounts fully eliminated at 2025-12-31 (USD),GROUP,0.00,0.00,0.00,PASS
+Consolidated balance sheet balances at 2024-12-31 (USD),GROUP,2089470000.00,2089470000.00,0.00,PASS
+Consolidated balance sheet balances at 2025-12-31 (USD),GROUP,2293110087.30,2293110087.30,0.00,PASS
+Roll-forward closing = BS: Share capital,GROUP,400000000.00,400000000.00,0.00,PASS
+Roll-forward closing = BS: Retained earnings,GROUP,977822020.00,977822020.00,0.00,PASS
+Roll-forward closing = BS: Accumulated other comprehensive income,GROUP,-87899432.70,-87899432.70,0.00,PASS
+Roll-forward closing = BS: Total equity,GROUP,1289922587.30,1289922587.30,0.00,PASS
