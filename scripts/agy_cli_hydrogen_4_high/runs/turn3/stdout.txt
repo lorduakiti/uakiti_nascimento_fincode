@@ -1,0 +1,261 @@
+
+=== Entity Balance Sheet (USD) - 2024-12-31 ===
+                         Line item             US01           UK01           DE01           FR01           BR01           JP01
+         Cash and cash equivalents   180,000,000.00  50,000,000.00  31,200,000.00  18,720,000.00  14,400,000.00  38,400,000.00
+                 Trade receivables   150,000,000.00  43,750,000.00  46,800,000.00  31,200,000.00  25,600,000.00  35,200,000.00
+                       Inventories   120,000,000.00  35,000,000.00  52,000,000.00  26,000,000.00  22,400,000.00  25,600,000.00
+Property plant and equipment - net   550,000,000.00 150,000,000.00 176,800,000.00  93,600,000.00  83,200,000.00  89,600,000.00
+        Investment in subsidiaries   496,000,000.00           0.00           0.00           0.00           0.00           0.00
+      Intercompany loan receivable    50,000,000.00           0.00           0.00           0.00           0.00           0.00
+                      Total assets 1,546,000,000.00 278,750,000.00 306,800,000.00 169,520,000.00 145,600,000.00 188,800,000.00
+                    Trade payables   110,000,000.00  37,500,000.00  41,600,000.00  22,880,000.00  19,200,000.00  28,800,000.00
+              Income taxes payable    20,000,000.00   6,250,000.00   4,160,000.00   3,120,000.00   2,400,000.00   3,840,000.00
+                    Long-term debt   600,000,000.00           0.00  83,200,000.00           0.00           0.00  38,400,000.00
+         Intercompany loan payable             0.00           0.00           0.00           0.00  50,000,000.00           0.00
+                 Total liabilities   730,000,000.00  43,750,000.00 128,960,000.00  26,000,000.00  71,600,000.00  71,040,000.00
+                     Share capital   400,000,000.00 120,000,000.00 120,000,000.00  66,000,000.00 100,000,000.00  90,000,000.00
+                 Retained earnings   416,000,000.00 140,000,000.00  80,000,000.00  92,000,000.00  15,000,000.00  70,000,000.00
+ Cumulative translation adjustment             0.00 -25,000,000.00 -22,160,000.00 -14,480,000.00 -41,000,000.00 -42,240,000.00
+                      Total equity   816,000,000.00 235,000,000.00 177,840,000.00 143,520,000.00  74,000,000.00 117,760,000.00
+      Total liabilities and equity 1,546,000,000.00 278,750,000.00 306,800,000.00 169,520,000.00 145,600,000.00 188,800,000.00
+
+=== Entity Balance Sheet (USD) - 2025-12-31 ===
+                         Line item             US01           UK01           DE01           FR01                BR01           JP01
+         Cash and cash equivalents   201,440,000.00  50,250,000.00  31,737,600.00  36,540,000.00  25,255,737.3046875  40,475,500.00
+                 Trade receivables   162,000,000.00  50,920,000.00  56,840,000.00  37,120,000.00       28,125,000.00  37,700,000.00
+                       Inventories   128,000,000.00  40,200,000.00  63,800,000.00  27,840,000.00       24,218,750.00  27,300,000.00
+Property plant and equipment - net   560,000,000.00 167,500,000.00 206,480,000.00 107,880,000.00       85,937,500.00  95,550,000.00
+        Investment in subsidiaries   506,200,000.00           0.00           0.00           0.00                0.00           0.00
+      Intercompany loan receivable    50,000,000.00           0.00           0.00           0.00                0.00           0.00
+                      Total assets 1,607,640,000.00 308,870,000.00 358,857,600.00 209,380,000.00 163,536,987.3046875 201,025,500.00
+                    Trade payables   116,000,000.00  41,540,000.00  49,880,000.00  23,780,000.00       20,312,500.00  30,225,000.00
+              Income taxes payable    22,000,000.00   7,035,000.00   5,220,000.00   3,770,000.00        2,500,000.00   4,225,000.00
+                    Long-term debt   550,000,000.00           0.00  81,200,000.00           0.00                0.00  45,500,000.00
+         Intercompany loan payable             0.00           0.00           0.00           0.00       50,000,000.00           0.00
+                 Total liabilities   688,000,000.00  48,575,000.00 136,300,000.00  27,550,000.00       72,812,500.00  79,950,000.00
+                     Share capital   400,000,000.00 120,000,000.00 120,000,000.00  66,000,000.00      110,200,000.00  90,000,000.00
+                 Retained earnings   519,640,000.00 146,725,000.00 102,946,000.00 112,625,000.00       24,525,120.00  71,360,900.00
+ Cumulative translation adjustment             0.00  -6,430,000.00    -388,400.00   3,205,000.00 -44,000,632.6953125 -40,285,400.00
+                      Total equity   919,640,000.00 260,295,000.00 222,557,600.00 181,830,000.00  90,724,487.3046875 121,075,500.00
+      Total liabilities and equity 1,607,640,000.00 308,870,000.00 358,857,600.00 209,380,000.00 163,536,987.3046875 201,025,500.00
+
+=== Entity Income Statement (USD) - FY2025 ===
+                                  Line item             US01            UK01            DE01            FR01            BR01            JP01
+                    Revenue - third parties 1,200,000,000.00  416,000,000.00  462,000,000.00  286,000,000.00  262,144,000.00  268,000,000.00
+                     Revenue - intercompany   110,000,000.00            0.00            0.00            0.00            0.00            0.00
+                         Cost of goods sold  -780,000,000.00 -260,000,000.00 -319,000,000.00 -192,500,000.00 -183,500,800.00 -180,900,000.00
+Selling general and administrative expenses  -260,000,000.00  -91,000,000.00  -82,500,000.00  -52,800,000.00  -49,152,000.00  -56,950,000.00
+                       Depreciation expense   -60,000,000.00  -19,500,000.00  -24,200,000.00  -13,200,000.00   -9,830,400.00  -12,060,000.00
+             Interest income - intercompany     4,000,000.00            0.00            0.00            0.00            0.00            0.00
+                Interest expense - external   -30,000,000.00            0.00   -3,520,000.00            0.00            0.00     -603,000.00
+            Interest expense - intercompany             0.00            0.00            0.00            0.00   -4,000,000.00            0.00
+   Foreign exchange transaction gain (loss)             0.00            0.00            0.00            0.00   -1,228,800.00            0.00
+             Dividend income - intercompany    38,280,000.00            0.00            0.00            0.00            0.00            0.00
+                         Income tax expense   -38,640,000.00  -11,375,000.00   -9,834,000.00   -6,875,000.00   -4,906,880.00   -5,246,100.00
+                                 Net income   183,640,000.00   34,125,000.00   22,946,000.00   20,625,000.00    9,525,120.00   12,240,900.00
+
+=== Intercompany Eliminations (USD, Dr + / Cr -) ===
+period_end                 elimination                       line_item      amount_usd
+2024-12-31           Intercompany loan       Intercompany loan payable   50,000,000.00
+2024-12-31           Intercompany loan    Intercompany loan receivable  -50,000,000.00
+2025-12-31           Intercompany loan       Intercompany loan payable   50,000,000.00
+2025-12-31           Intercompany loan    Intercompany loan receivable  -50,000,000.00
+2025-12-31       Intercompany interest  Interest income - intercompany    4,000,000.00
+2025-12-31       Intercompany interest Interest expense - intercompany   -4,000,000.00
+2025-12-31 Intercompany sales of goods          Revenue - intercompany  110,000,000.00
+2025-12-31 Intercompany sales of goods              Cost of goods sold -110,000,000.00
+2025-12-31      Intercompany dividends  Dividend income - intercompany   38,280,000.00
+2025-12-31      Intercompany dividends              Dividends declared  -38,280,000.00
+2024-12-31  Investment in subsidiaries                   Share capital  496,000,000.00
+2024-12-31  Investment in subsidiaries      Investment in subsidiaries -496,000,000.00
+2025-12-31  Investment in subsidiaries                   Share capital  506,200,000.00
+2025-12-31  Investment in subsidiaries      Investment in subsidiaries -506,200,000.00
+
+=== Consolidated Income Statement (USD) - FY2025 ===
+                                  line_item        amount_usd
+                                    Revenue  2,894,144,000.00
+                         Cost of goods sold -1,805,900,800.00
+Selling general and administrative expenses   -592,402,000.00
+                       Depreciation expense   -138,790,400.00
+                           Interest expense    -34,123,000.00
+   Foreign exchange transaction gain (loss)     -1,228,800.00
+                         Income tax expense    -76,876,980.00
+                                 Net income    244,822,020.00
+
+=== Consolidated Balance Sheet (USD) ===
+                             Line item       2024-12-31            2025-12-31
+             Cash and cash equivalents   332,720,000.00   385,698,837.3046875
+                     Trade receivables   332,550,000.00        372,705,000.00
+                           Inventories   281,000,000.00        311,358,750.00
+    Property plant and equipment - net 1,143,200,000.00      1,223,347,500.00
+                          Total assets 2,089,470,000.00 2,293,110,087.3046875
+                        Trade payables   259,980,000.00        281,737,500.00
+                  Income taxes payable    39,770,000.00         44,750,000.00
+                        Long-term debt   721,600,000.00        676,700,000.00
+                     Total liabilities 1,021,350,000.00      1,003,187,500.00
+                         Share capital   400,000,000.00        400,000,000.00
+                     Retained earnings   813,000,000.00        977,822,020.00
+Accumulated other comprehensive income  -144,880,000.00   -87,899,432.6953125
+                          Total equity 1,068,120,000.00 1,289,922,587.3046875
+          Total liabilities and equity 2,089,470,000.00 2,293,110,087.3046875
+
+=== Consolidated Equity Rollforward (USD) - FY2025 ===
+                 Line item  Share capital Retained earnings Accumulated other comprehensive income          Total equity
+           Opening balance 400,000,000.00    813,000,000.00                        -144,880,000.00      1,068,120,000.00
+                Net income           0.00    244,822,020.00                                   0.00        244,822,020.00
+        Dividends declared           0.00    -80,000,000.00                                   0.00        -80,000,000.00
+Other comprehensive income           0.00              0.00                     56,980,567.3046875    56,980,567.3046875
+           Closing balance 400,000,000.00    977,822,020.00                    -87,899,432.6953125 1,289,922,587.3046875
+
+=== Consolidated Statement of Cash Flows (USD) - FY2025 ===
+       section                                                    line_item          amount_usd
+     Operating                                                   Net income      244,822,020.00
+     Operating                                         Depreciation expense      138,790,400.00
+     Operating                            Foreign exchange transaction loss        1,228,800.00
+     Operating                                  Change in trade receivables      -27,786,800.00
+     Operating                                        Change in inventories      -18,797,600.00
+     Operating                                     Change in trade payables       11,593,400.00
+     Operating                               Change in income taxes payable        3,648,840.00
+     Operating                           Net cash from operating activities      353,499,060.00
+     Investing                                         Capital expenditures     -176,995,600.00
+     Investing                        Net cash used in investing activities     -176,995,600.00
+     Financing                                 Proceeds from long-term debt        6,700,000.00
+     Financing                                 Repayments of long-term debt      -61,000,000.00
+     Financing                               Dividends paid to shareholders      -80,000,000.00
+     Financing                           Net cash from financing activities     -134,300,000.00
+Reconciliation Effect of exchange rate changes on cash and cash equivalents  10,775,377.3046875
+Reconciliation                      Net change in cash and cash equivalents  52,978,837.3046875
+Reconciliation               Cash and cash equivalents at beginning of year      332,720,000.00
+Reconciliation                     Cash and cash equivalents at end of year 385,698,837.3046875
+
+=== PPE Rollforward (USD) - Gross cost - FY2025 ===
+                              Line item           US01           UK01           DE01           FR01           BR01           JP01            GROUP
+                        Opening balance 900,000,000.00 225,000,000.00 270,400,000.00 145,600,000.00 112,000,000.00 140,800,000.00 1,793,800,000.00
+                              Additions  70,000,000.00  26,000,000.00  33,000,000.00  16,500,000.00  14,745,600.00  16,750,000.00   176,995,600.00
+                           Depreciation           0.00           0.00           0.00           0.00           0.00           0.00             0.00
+Foreign exchange translation difference           0.00  17,000,000.00  33,000,000.00  17,700,000.00  -3,308,100.00   1,700,000.00    66,091,900.00
+                        Closing balance 970,000,000.00 268,000,000.00 336,400,000.00 179,800,000.00 123,437,500.00 159,250,000.00 2,036,887,500.00
+
+=== PPE Rollforward (USD) - Accumulated depreciation - FY2025 ===
+                              Line item            US01            UK01            DE01           FR01           BR01           JP01           GROUP
+                        Opening balance -350,000,000.00  -75,000,000.00  -93,600,000.00 -52,000,000.00 -28,800,000.00 -51,200,000.00 -650,600,000.00
+                              Additions            0.00            0.00            0.00           0.00           0.00           0.00            0.00
+                           Depreciation  -60,000,000.00  -19,500,000.00  -24,200,000.00 -13,200,000.00  -9,830,400.00 -12,060,000.00 -138,790,400.00
+Foreign exchange translation difference            0.00   -6,000,000.00  -12,120,000.00  -6,720,000.00   1,130,400.00    -440,000.00  -24,149,600.00
+                        Closing balance -410,000,000.00 -100,500,000.00 -129,920,000.00 -71,920,000.00 -37,500,000.00 -63,700,000.00 -813,540,000.00
+
+=== PPE Rollforward (USD) - Net book value - FY2025 ===
+                              Line item           US01           UK01           DE01           FR01          BR01           JP01            GROUP
+                        Opening balance 550,000,000.00 150,000,000.00 176,800,000.00  93,600,000.00 83,200,000.00  89,600,000.00 1,143,200,000.00
+                              Additions  70,000,000.00  26,000,000.00  33,000,000.00  16,500,000.00 14,745,600.00  16,750,000.00   176,995,600.00
+                           Depreciation -60,000,000.00 -19,500,000.00 -24,200,000.00 -13,200,000.00 -9,830,400.00 -12,060,000.00  -138,790,400.00
+Foreign exchange translation difference           0.00  11,000,000.00  20,880,000.00  10,980,000.00 -2,177,700.00   1,260,000.00    41,942,300.00
+                        Closing balance 560,000,000.00 167,500,000.00 206,480,000.00 107,880,000.00 85,937,500.00  95,550,000.00 1,223,347,500.00
+
+=== Validation Checks ===
+                                                               check    entity_id              expected                actual difference status
+                                          tb_sums_to_zero_2024-12-31         US01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2024-12-31         US01      1,546,000,000.00      1,546,000,000.00       0.00   PASS
+                                          tb_sums_to_zero_2025-12-31         US01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2025-12-31         US01      1,607,640,000.00      1,607,640,000.00       0.00   PASS
+                                      opening_cta_matches_2024-12-31         US01                  0.00                  0.00       0.00   PASS
+                               cta_rollforward_reconciles_2025-12-31         US01                  0.00                  0.00       0.00   PASS
+                                 ppe_subledger_matches_tb_2025-12-31         US01        560,000,000.00        560,000,000.00       0.00   PASS
+                                          tb_sums_to_zero_2024-12-31         UK01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2024-12-31         UK01        278,750,000.00        278,750,000.00       0.00   PASS
+                                          tb_sums_to_zero_2025-12-31         UK01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2025-12-31         UK01        308,870,000.00        308,870,000.00       0.00   PASS
+                                      opening_cta_matches_2024-12-31         UK01        -25,000,000.00        -25,000,000.00       0.00   PASS
+                               cta_rollforward_reconciles_2025-12-31         UK01         -6,430,000.00         -6,430,000.00       0.00   PASS
+                                 ppe_subledger_matches_tb_2025-12-31         UK01        125,000,000.00        125,000,000.00       0.00   PASS
+                                          tb_sums_to_zero_2024-12-31         DE01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2024-12-31         DE01        306,800,000.00        306,800,000.00       0.00   PASS
+                                          tb_sums_to_zero_2025-12-31         DE01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2025-12-31         DE01        358,857,600.00        358,857,600.00       0.00   PASS
+                                      opening_cta_matches_2024-12-31         DE01        -22,160,000.00        -22,160,000.00       0.00   PASS
+                               cta_rollforward_reconciles_2025-12-31         DE01           -388,400.00           -388,400.00       0.00   PASS
+                                 ppe_subledger_matches_tb_2025-12-31         DE01        178,000,000.00        178,000,000.00       0.00   PASS
+                                          tb_sums_to_zero_2024-12-31         FR01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2024-12-31         FR01        169,520,000.00        169,520,000.00       0.00   PASS
+                                          tb_sums_to_zero_2025-12-31         FR01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2025-12-31         FR01        209,380,000.00        209,380,000.00       0.00   PASS
+                                      opening_cta_matches_2024-12-31         FR01        -14,480,000.00        -14,480,000.00       0.00   PASS
+                               cta_rollforward_reconciles_2025-12-31         FR01          3,205,000.00          3,205,000.00       0.00   PASS
+                                 ppe_subledger_matches_tb_2025-12-31         FR01         93,000,000.00         93,000,000.00       0.00   PASS
+                                          tb_sums_to_zero_2024-12-31         BR01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2024-12-31         BR01        145,600,000.00        145,600,000.00       0.00   PASS
+                                          tb_sums_to_zero_2025-12-31         BR01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2025-12-31         BR01   163,536,987.3046875   163,536,987.3046875       0.00   PASS
+                                      opening_cta_matches_2024-12-31         BR01        -41,000,000.00        -41,000,000.00       0.00   PASS
+                               cta_rollforward_reconciles_2025-12-31         BR01   -44,000,632.6953125   -44,000,632.6953125       0.00   PASS
+                                 ppe_subledger_matches_tb_2025-12-31         BR01        550,000,000.00        550,000,000.00       0.00   PASS
+                                          tb_sums_to_zero_2024-12-31         JP01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2024-12-31         JP01        188,800,000.00        188,800,000.00       0.00   PASS
+                                          tb_sums_to_zero_2025-12-31         JP01                  0.00                  0.00       0.00   PASS
+                                              bs_balances_2025-12-31         JP01        201,025,500.00        201,025,500.00       0.00   PASS
+                                      opening_cta_matches_2024-12-31         JP01        -42,240,000.00        -42,240,000.00       0.00   PASS
+                               cta_rollforward_reconciles_2025-12-31         JP01        -40,285,400.00        -40,285,400.00       0.00   PASS
+                                 ppe_subledger_matches_tb_2025-12-31         JP01     14,700,000,000.00     14,700,000,000.00       0.00   PASS
+               elimination_nets_to_zero_2024-12-31_intercompany_loan CONSOLIDATED                  0.00                  0.00       0.00   PASS
+               elimination_nets_to_zero_2025-12-31_intercompany_loan CONSOLIDATED                  0.00                  0.00       0.00   PASS
+           elimination_nets_to_zero_2025-12-31_intercompany_interest CONSOLIDATED                  0.00                  0.00       0.00   PASS
+     elimination_nets_to_zero_2025-12-31_intercompany_sales_of_goods CONSOLIDATED                  0.00                  0.00       0.00   PASS
+          elimination_nets_to_zero_2025-12-31_intercompany_dividends CONSOLIDATED                  0.00                  0.00       0.00   PASS
+      elimination_nets_to_zero_2024-12-31_investment_in_subsidiaries CONSOLIDATED                  0.00                  0.00       0.00   PASS
+      elimination_nets_to_zero_2025-12-31_investment_in_subsidiaries CONSOLIDATED                  0.00                  0.00       0.00   PASS
+                             ic_loan_counterparty_matches_2024-12-31 CONSOLIDATED         50,000,000.00         50,000,000.00       0.00   PASS
+                     investment_matches_sub_share_capital_2024-12-31 CONSOLIDATED        496,000,000.00        496,000,000.00       0.00   PASS
+                             ic_loan_counterparty_matches_2025-12-31 CONSOLIDATED         50,000,000.00         50,000,000.00       0.00   PASS
+                     investment_matches_sub_share_capital_2025-12-31 CONSOLIDATED        506,200,000.00        506,200,000.00       0.00   PASS
+                         ic_interest_counterparty_matches_2025-12-31 CONSOLIDATED          4,000,000.00          4,000,000.00       0.00   PASS
+                         ic_sales_matches_us01_ic_revenue_2025-12-31 CONSOLIDATED        110,000,000.00        110,000,000.00       0.00   PASS
+                     ic_dividends_matches_us01_div_income_2025-12-31 CONSOLIDATED         38,280,000.00         38,280,000.00       0.00   PASS
+                                 consolidated_bs_balances_2024-12-31 CONSOLIDATED      2,089,470,000.00      2,089,470,000.00       0.00   PASS
+                                 consolidated_bs_balances_2025-12-31 CONSOLIDATED 2,293,110,087.3046875 2,293,110,087.3046875       0.00   PASS
+                         equity_rollforward_matches_bs_share_capital CONSOLIDATED        400,000,000.00        400,000,000.00       0.00   PASS
+                     equity_rollforward_matches_bs_retained_earnings CONSOLIDATED        977,822,020.00        977,822,020.00       0.00   PASS
+equity_rollforward_matches_bs_accumulated_other_comprehensive_income CONSOLIDATED   -87,899,432.6953125   -87,899,432.6953125       0.00   PASS
+                          equity_rollforward_matches_bs_total_equity CONSOLIDATED 1,289,922,587.3046875 1,289,922,587.3046875       0.00   PASS
+                          consolidated_ni_matches_equity_rollforward CONSOLIDATED        244,822,020.00        244,822,020.00       0.00   PASS
+                                   cf_beg_plus_net_change_equals_end CONSOLIDATED   385,698,837.3046875   385,698,837.3046875       0.00   PASS
+                                         cf_beg_cash_matches_bs_2024 CONSOLIDATED        332,720,000.00        332,720,000.00       0.00   PASS
+                                         cf_end_cash_matches_bs_2025 CONSOLIDATED   385,698,837.3046875   385,698,837.3046875       0.00   PASS
+                                cf_sections_plus_fx_equal_net_change CONSOLIDATED    52,978,837.3046875    52,978,837.3046875       0.00   PASS
+                                 cf_fx_effect_matches_bs_cash_bridge CONSOLIDATED    10,775,377.3046875    10,775,377.3046875       0.00   PASS
+                                cf_capex_matches_group_ppe_additions CONSOLIDATED       -176,995,600.00       -176,995,600.00       0.00   PASS
+                      cf_depreciation_matches_group_ppe_depreciation CONSOLIDATED        138,790,400.00        138,790,400.00       0.00   PASS
+                               ppe_rollforward_reconciles_gross_cost         US01        970,000,000.00        970,000,000.00       0.00   PASS
+                 ppe_rollforward_reconciles_accumulated_depreciation         US01       -410,000,000.00       -410,000,000.00       0.00   PASS
+                           ppe_rollforward_reconciles_net_book_value         US01        560,000,000.00        560,000,000.00       0.00   PASS
+                               ppe_opening_nbv_matches_bs_2024-12-31         US01        550,000,000.00        550,000,000.00       0.00   PASS
+                               ppe_closing_nbv_matches_bs_2025-12-31         US01        560,000,000.00        560,000,000.00       0.00   PASS
+                               ppe_rollforward_reconciles_gross_cost         UK01        268,000,000.00        268,000,000.00       0.00   PASS
+                 ppe_rollforward_reconciles_accumulated_depreciation         UK01       -100,500,000.00       -100,500,000.00       0.00   PASS
+                           ppe_rollforward_reconciles_net_book_value         UK01        167,500,000.00        167,500,000.00       0.00   PASS
+                               ppe_opening_nbv_matches_bs_2024-12-31         UK01        150,000,000.00        150,000,000.00       0.00   PASS
+                               ppe_closing_nbv_matches_bs_2025-12-31         UK01        167,500,000.00        167,500,000.00       0.00   PASS
+                               ppe_rollforward_reconciles_gross_cost         DE01        336,400,000.00        336,400,000.00       0.00   PASS
+                 ppe_rollforward_reconciles_accumulated_depreciation         DE01       -129,920,000.00       -129,920,000.00       0.00   PASS
+                           ppe_rollforward_reconciles_net_book_value         DE01        206,480,000.00        206,480,000.00       0.00   PASS
+                               ppe_opening_nbv_matches_bs_2024-12-31         DE01        176,800,000.00        176,800,000.00       0.00   PASS
+                               ppe_closing_nbv_matches_bs_2025-12-31         DE01        206,480,000.00        206,480,000.00       0.00   PASS
+                               ppe_rollforward_reconciles_gross_cost         FR01        179,800,000.00        179,800,000.00       0.00   PASS
+                 ppe_rollforward_reconciles_accumulated_depreciation         FR01        -71,920,000.00        -71,920,000.00       0.00   PASS
+                           ppe_rollforward_reconciles_net_book_value         FR01        107,880,000.00        107,880,000.00       0.00   PASS
+                               ppe_opening_nbv_matches_bs_2024-12-31         FR01         93,600,000.00         93,600,000.00       0.00   PASS
+                               ppe_closing_nbv_matches_bs_2025-12-31         FR01        107,880,000.00        107,880,000.00       0.00   PASS
+                               ppe_rollforward_reconciles_gross_cost         BR01        123,437,500.00        123,437,500.00       0.00   PASS
+                 ppe_rollforward_reconciles_accumulated_depreciation         BR01        -37,500,000.00        -37,500,000.00       0.00   PASS
+                           ppe_rollforward_reconciles_net_book_value         BR01         85,937,500.00         85,937,500.00       0.00   PASS
+                               ppe_opening_nbv_matches_bs_2024-12-31         BR01         83,200,000.00         83,200,000.00       0.00   PASS
+                               ppe_closing_nbv_matches_bs_2025-12-31         BR01         85,937,500.00         85,937,500.00       0.00   PASS
+                               ppe_rollforward_reconciles_gross_cost         JP01        159,250,000.00        159,250,000.00       0.00   PASS
+                 ppe_rollforward_reconciles_accumulated_depreciation         JP01        -63,700,000.00        -63,700,000.00       0.00   PASS
+                           ppe_rollforward_reconciles_net_book_value         JP01         95,550,000.00         95,550,000.00       0.00   PASS
+                               ppe_opening_nbv_matches_bs_2024-12-31         JP01         89,600,000.00         89,600,000.00       0.00   PASS
+                               ppe_closing_nbv_matches_bs_2025-12-31         JP01         95,550,000.00         95,550,000.00       0.00   PASS
+                               ppe_rollforward_reconciles_gross_cost        GROUP      2,036,887,500.00      2,036,887,500.00       0.00   PASS
+                 ppe_rollforward_reconciles_accumulated_depreciation        GROUP       -813,540,000.00       -813,540,000.00       0.00   PASS
+                           ppe_rollforward_reconciles_net_book_value        GROUP      1,223,347,500.00      1,223,347,500.00       0.00   PASS
+                               ppe_opening_nbv_matches_bs_2024-12-31        GROUP      1,143,200,000.00      1,143,200,000.00       0.00   PASS
+                               ppe_closing_nbv_matches_bs_2025-12-31        GROUP      1,223,347,500.00      1,223,347,500.00       0.00   PASS
