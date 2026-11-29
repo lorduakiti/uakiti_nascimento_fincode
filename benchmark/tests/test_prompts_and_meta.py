@@ -14,12 +14,16 @@ ROOT = Path(__file__).resolve().parents[2]
 PROMPTS = ROOT / "benchmark" / "prompts"
 CHAT_MODELS = ("claude_fable_5.2_xhigh", "claude_haiku_5.5_medium", "claude_opus_5.5_xhigh", "claude_sonet_5.5_medium",
                "gemini_flash_3.8_medium", "gemini_hydrogen_4_high", "gemini_neon_4_high", "librechat_gpt_5_medium",
-               "openai_gpt_5.6_terra_xhigh", "openai_gpt_6_luna_medium", "openai_gpt_6_luna_thinking")
-HARNESSES = {"claude_": ("claude_code_", "Claude Code"), "gemini_": ("agy_", "Antigravity CLI"),
-             "openai_": ("codex_", "Codex")}
+               "librechat_gpt_6.2_astra_pro_xhigh", "openai_gpt_5.6_terra_xhigh", "openai_gpt_6_luna_medium",
+               "openai_gpt_6_luna_thinking")
+HARNESSES = {"claude_": ("claude_code_cli_", "Claude Code CLI"), "gemini_": ("agy_cli_", "Antigravity CLI"),
+             "openai_": ("codex_cli_", "Codex CLI")}
 AGENTIC_COPIES = {model: new + model.removeprefix(old) for model in CHAT_MODELS
                   for old, (new, _) in HARNESSES.items() if model.startswith(old)}
-MODELS = CHAT_MODELS + tuple(AGENTIC_COPIES.values())
+AGENT_ONLY = {"codex_cli_gpt_6_terra_xhigh": "Codex CLI", "grok_cli_grok_4.7_xhigh": "Grok CLI",
+              "opencode_cli_deepseek_4.1_flash_high": "OpenCode CLI",
+              "opencode_cli_nemotron_3_ultra_high": "OpenCode CLI"}
+MODELS = CHAT_MODELS + tuple(AGENTIC_COPIES.values()) + tuple(AGENT_ONLY)
 META_KEYS = {"model_folder", "vendor", "model_name", "interface", "provider", "model_id", "reasoning",
              "harness_python_version", "test_python_version", "libraries", "conversation_date",
              "prompt_version", "data_version", "official_submission", "notes"}
@@ -92,10 +96,10 @@ class MetaTests(unittest.TestCase):
     def test_scripts_holds_exactly_the_listed_model_folders(self):
         folders = {p.parent.name for p in (ROOT / "scripts").glob("*/meta.json")}
         self.assertEqual(folders, set(MODELS))
-        self.assertEqual(len(MODELS), 21)
+        self.assertEqual((len(CHAT_MODELS), len(AGENTIC_COPIES) + len(AGENT_ONLY), len(MODELS)), (12, 14, 26))
 
     def test_agentic_copies_mirror_their_chat_model(self):
-        """claude_ -> claude_code_, gemini_ -> agy_, openai_ -> codex_; only the harness fields change."""
+        """claude_ -> claude_code_cli_, gemini_ -> agy_cli_, openai_ -> codex_cli_; only the harness fields change."""
         self.assertEqual(len(AGENTIC_COPIES), 10)
         self.assertNotIn("librechat_gpt_5_medium", AGENTIC_COPIES)
         harness_fields = {"model_folder", "interface", "harness_python_version", "notes"}
@@ -108,6 +112,16 @@ class MetaTests(unittest.TestCase):
             self.assertEqual((agent["model_folder"], agent["interface"]), (copy, interface))
             self.assertIn(source, agent["notes"])
             self.assertIn("outside this repository", agent["notes"])
+
+    def test_agent_only_folders_have_no_chat_twin(self):
+        """Agentic folders without a chat source: harness interface and the clean-folder rule."""
+        self.assertEqual(len(AGENT_ONLY), 4)
+        for folder, interface in AGENT_ONLY.items():
+            meta = json.loads((ROOT / "scripts" / folder / "meta.json").read_text(encoding="utf-8"))
+            self.assertNotIn(folder, AGENTIC_COPIES.values())
+            self.assertEqual(meta["interface"], interface, folder)
+            self.assertIn("no chat folder", meta["notes"], folder)
+            self.assertIn("outside this repository", meta["notes"], folder)
 
     def test_turn_files_cover_answer_key(self):
         for turn, names in TURN_FILES.items():
