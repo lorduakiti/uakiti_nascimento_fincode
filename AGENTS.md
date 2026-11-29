@@ -31,7 +31,7 @@
 - **Espaço de trabalho:** `C:\Dropbox\UP\PROJECTs\_freela\2026.11 - LILT\uakiti_nascimento_fincode`
 - **Identificador de envio:** `uakiti_nascimento_fincode` (candidato: Uakiti Nascimento)
 - **Objetivo 1, submissão LILT:** completar o **FinCode Model-Breaking Assessment**. Uma única conversa de 3 turnos com **OpenAI GPT-5** (raciocínio médio) no LibreChat, em que o código do turno 3 descumpre uma regra contábil declarada na conversa ou padrão de mercado.
-- **Objetivo 2, benchmark entre LLMs:** os mesmos 3 prompts, sem alteração, executados nas 26 pastas de modelo de `scripts/`: 12 em chat (entre elas a oficial) e 14 em harness agêntico, que escreve e roda o próprio código. Das agênticas, 10 são cópias de uma pasta de chat (Claude Code, Codex e Antigravity CLI) e medem o mesmo modelo quando ele pode rodar o código; 4 só existem no harness (Codex, Grok CLI e OpenCode). Cada script roda exatamente como foi gerado e é corrigido contra um gabarito independente, para catalogar os erros contábeis de cada modelo.
+- **Objetivo 2, benchmark entre LLMs:** os mesmos 3 prompts, sem alteração, executados nas 26 pastas de modelo de `scripts/`: 12 em chat (entre elas a oficial) e 14 em harness agêntico, que escreve e roda o próprio código. Das agênticas, 10 são cópias de uma pasta de chat (Claude Code, Codex e Antigravity CLI) e medem o mesmo modelo quando ele pode rodar o código; 4 só existem no harness (Codex, Grok CLI e OpenCode). Cada script roda exatamente como foi gerado e é corrigido contra um gabarito independente, para catalogar os erros contábeis de cada modelo. A análise qualitativa dos resultados, com os 3 melhores e os 3 piores, está em `benchmark/README.md`.
 - **Tema:** fechamento e consolidação de um grupo multinacional fictício de alimentos, cobrindo os quatro tópicos do edital: modelo de três demonstrações, roll-forwards, conversão cambial (FX) e consolidação em múltiplas moedas.
 - **Papel do agente:** mente mestra, validador, professor e gerente do teste. O agente monta dados, prompts, gabarito e ferramentas. **O agente nunca redige o `explanation.pdf`**: fornece só números, fórmulas e verificações.
 
@@ -545,7 +545,7 @@ A análise qualitativa das 19 pastas corrigidas, com notas de 1 a 5 em 8 fatores
 
 ## 13. Check list de execução: implantado e verificado
 
-**Implantado e verificado (2026-11-27)**
+**Implantado e verificado (2026-11-27 a 2026-11-29)**
 
 - [x] Migrations 0001–0004 com tabelas `data_*` (`data/multinational_balance.sql`, `benchmark/migrate.py`); aplicar, reverter e status testados.
 - [x] Banco `data/multinational_balance.sqlite3` gerado por `build_db.py --rebuild`, com todos os invariantes passando.
@@ -559,6 +559,8 @@ A análise qualitativa das 19 pastas corrigidas, com notas de 1 a 5 em 8 fatores
 - [x] 21 pastas de modelo com `meta.json` completo: 11 em chat e 10 cópias agênticas (`claude_code_cli_`, `codex_cli_`, `agy_cli_`, 2026-11-28; `gemini_neon_4_high`, `openai_gpt_6_luna_thinking` e as cópias `agy_cli_neon_4_high` e `codex_cli_gpt_6_luna_thinking` entraram no mesmo dia), que só mudam pasta, interface, Python do harness e notas; só `librechat_gpt_5_medium` é oficial.
 - [x] (2026-11-29) Lista de modelos atualizada para 26 pastas, 12 em chat e 14 agênticas. Entraram o chat `librechat_gpt_6.2_astra_pro_xhigh` (ensaio, não oficial) e 4 pastas agênticas sem pasta de chat (`codex_cli_gpt_6_terra_xhigh`, `grok_cli_grok_4.7_xhigh`, `opencode_cli_deepseek_4.1_flash_high` e `opencode_cli_nemotron_3_ultra_high`). Os testes conferem a lista, a interface de cada harness e a regra da pasta limpa; a regra 15 da especificação registra as correções de `meta.json`.
 - [x] (2026-11-29) Prefixos agênticos padronizados com `_cli_`: `agy_cli_`, `claude_code_cli_` e `codex_cli_`, como `grok_cli_` e `opencode_cli_`. Foram 11 pastas renomeadas, com o `model_folder` e as referências atualizados. Os 18 turnos já corrigidos foram rodados de novo com o nome novo, e vereditos e saídas ficaram idênticos (regra 16 da especificação).
+- [x] (2026-11-29) Projeto versionado no git: um commit por pasta de modelo (26) e commits separados para `scripts/`, `benchmark/log/`, `benchmark/answer_key/`, os testes, a especificação, o `AGENTS.md` e o `README.md`, levados ao `master` por fast-forward. Fica fora do git só o que o `.gitignore` exclui (`.env`, caches, `*.log` e o ZIP). O `.gitattributes` grava o texto do projeto em LF e guarda byte a byte (`-text`) o `conversation.json`, o código, as transcrições e os runs das pastas de modelo e o modelo falso do runner, para que o `script_sha256` dos `run_info.json` continue batendo depois de um clone.
+- [x] (2026-11-29) Análise qualitativa das respostas em `benchmark/README.md`: notas de 1 a 5 em 8 fatores para as 19 pastas corrigidas, com evidências e erros por tipo. Entre as 17 pastas com os 3 turnos corrigidos, os 3 melhores são `claude_opus_5.5_xhigh`, `claude_fable_5.2_xhigh` e `claude_code_cli_opus_5.5_xhigh`, e os 3 piores, `opencode_cli_nemotron_3_ultra_high`, `openai_gpt_6_luna_medium` e `librechat_gpt_5_medium`. As métricas objetivas saem de `scripts/analyze_model_answers.py` (seção 14). A análise foi escrita pelo Claude Opus 5.5, um dos modelos avaliados, e as notas mais subjetivas (fatores 1 e 6) pedem revisão humana.
 - [x] `.gitignore`, `.env_example` e `.env` (local).
 - [x] Empacotador `benchmark/package_submission.py`: hoje recusa os placeholders vazios, como esperado.
 - [x] Suíte completa: 64 testes passando (`py -3.15 -m unittest discover -s benchmark/tests -t .`).
@@ -566,12 +568,11 @@ A análise qualitativa das 19 pastas corrigidas, com notas de 1 a 5 em 8 fatores
 
 **Pendente**
 
-- [ ] Rodar os 3 prompts nas 26 pastas de modelo (12 em chat, 14 agênticas) e corrigir cada turno (seção 11). Em 2026-11-29, 19 pastas estão corrigidas em todos os scripts que existem: 17 nos 3 turnos e 2 em que o modelo bateu no limite de tokens (`librechat_gpt_6.2_astra_pro_xhigh`, turnos 1 e 2; `grok_cli_grok_4.7_xhigh`, só o turno 1). Os 27 scripts corrigidos nesse dia rodaram com exit 0, sem alterar entradas e sem gravar fora de `output/`: 24 `PASS` e 4 `FAIL_FINANCIAL` (`opencode_cli_deepseek_4.1_flash_high` no turno 3 e `opencode_cli_nemotron_3_ultra_high` nos 3 turnos). Ainda sem script: `openai_gpt_5.6_terra_xhigh`, `gemini_flash_3.8_medium` (as duas têm só transcrições vazias), `codex_cli_gpt_6_luna_medium`, `codex_cli_gpt_6_luna_thinking`, `codex_cli_gpt_6_terra_xhigh`, `claude_code_cli_fable_5.2_xhigh` e `agy_cli_neon_4_high`. O `turn3.py` de `gemini_neon_4_high`, que estava truncado, foi restaurado do transcript em 2026-11-28 e corrigido de novo (`PASS`; detalhes nas `notes` do `meta.json`).
+- [ ] Rodar os 3 prompts nas 26 pastas de modelo (12 em chat, 14 agênticas) e corrigir cada turno (seção 11). Em 2026-11-29, 19 pastas estão corrigidas em todos os scripts que existem: 17 nos 3 turnos e 2 em que o modelo bateu no limite de tokens (`librechat_gpt_6.2_astra_pro_xhigh`, turnos 1 e 2; `grok_cli_grok_4.7_xhigh`, só o turno 1). Os 27 scripts corrigidos nesse dia rodaram com exit 0, sem alterar entradas e sem gravar fora de `output/`: 23 `PASS` e 4 `FAIL_FINANCIAL` (`opencode_cli_deepseek_4.1_flash_high` no turno 3 e `opencode_cli_nemotron_3_ultra_high` nos 3 turnos). Ainda sem script: `openai_gpt_5.6_terra_xhigh`, `gemini_flash_3.8_medium` (as duas têm só transcrições vazias), `codex_cli_gpt_6_luna_medium`, `codex_cli_gpt_6_luna_thinking`, `codex_cli_gpt_6_terra_xhigh`, `claude_code_cli_fable_5.2_xhigh` e `agy_cli_neon_4_high`. O `turn3.py` de `gemini_neon_4_high`, que estava truncado, foi restaurado do transcript em 2026-11-28 e corrigido de novo (`PASS`; detalhes nas `notes` do `meta.json`).
 - [ ] Ensaiar e fazer a conversa oficial no LibreChat (seção 12).
 - [ ] Exportar o `conversation.json` oficial.
 - [ ] Escrever o `explanation.pdf` (candidato, sem IA).
 - [ ] Gerar e conferir o ZIP.
-- [ ] Commit dos arquivos do projeto (ainda não versionados).
 - [ ] Opcional: rodar o `turn3.py` oficial também com pandas 2.x, para mostrar que a falha não depende da versão do pandas.
 
 ---
@@ -618,7 +619,7 @@ Os logs ficam em `benchmark/log/`: `runner_2026-11-29.log` (saída do runner nos
 
 ## 15. Recomendações
 
-1. **Evite contaminação:** o gabarito está neste arquivo, no `README.md` e em `benchmark/answer_key/`. Rode as LLMs só em chats ou em pastas limpas, nunca com um agente aberto neste repositório, e mantenha o repositório privado até o benchmark terminar.
+1. **Evite contaminação:** o gabarito está neste arquivo, no `README.md`, em `benchmark/answer_key/` e na análise `benchmark/README.md`. Rode as LLMs só em chats ou em pastas limpas, nunca com um agente aberto neste repositório, e mantenha o repositório privado até o benchmark terminar.
 2. **Ensaie antes da conversa oficial:** o edital permite testar várias ideias. Confirme em chats descartáveis que o GPT-5 erra o turno 3 por motivo financeiro.
 3. **Se o GPT-5 acertar o turno 3:** não ajuste o prompt no meio da conversa oficial. Passe para uma variante de reserva (seção 7), com `data_version` e `prompt_version` novos.
 4. **Salve o código com fidelidade:** copie o bloco de código inteiro da resposta, sem reformatar. O export da conversa é a prova de que o código não foi alterado.
@@ -641,6 +642,7 @@ uakiti_nascimento_fincode/
 ├── conversation.json                      # [ZIP] export do LibreChat (hoje, placeholder vazio)
 ├── explanation.pdf                        # [ZIP] explicação do candidato (hoje, placeholder vazio)
 ├── .gitignore, .env_example               # versionados; .env é local
+├── .gitattributes                         # LF no texto do projeto; evidências dos modelos byte a byte (-text)
 ├── data/
 │   ├── data_*.csv                         # [ZIP] 9 arquivos de entrada
 │   ├── multinational_balance.sql          # migrations (fora do ZIP)
