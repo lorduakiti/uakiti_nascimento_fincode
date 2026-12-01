@@ -9,7 +9,7 @@ import unittest
 import zipfile
 from pathlib import Path
 
-from benchmark.package_submission import SUBMISSION_ID, main_exit_code, plan_package
+from benchmark.package_submission import SUBMISSION_ID, VALIDATION_WORKBOOK, main_exit_code, plan_package
 
 ROOT = Path(__file__).resolve().parents[2]
 PDF = b"%PDF-1.7\n1 0 obj << >> endobj\n%%EOF\n"
@@ -28,11 +28,18 @@ def conversation(users=3, models=3, model_id="openai/gpt-5", nested=True):
     return {"conversationId": "c1", "endpoint": "OpenRouter", "model": model_id, "messages": messages}
 
 
+def workbook(path):
+    """Smallest file the packager accepts as an XLSX workbook (a ZIP package with xl/workbook.xml)."""
+    with zipfile.ZipFile(path, "w") as archive:
+        archive.writestr("xl/workbook.xml", "<workbook/>")
+
+
 class PackageTests(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name) / SUBMISSION_ID
-        shutil.copytree(ROOT / "data", self.root / "data")
+        shutil.copytree(ROOT / "data", self.root / "data", ignore=shutil.ignore_patterns(VALIDATION_WORKBOOK))
+        workbook(self.root / "data" / VALIDATION_WORKBOOK)
         (self.root / "conversation.json").write_text(json.dumps(conversation()), encoding="utf-8")
         (self.root / "explanation.pdf").write_bytes(PDF)
         script = self.root / "scripts" / "librechat_gpt_5_medium" / "turn3.py"
@@ -53,9 +60,12 @@ class PackageTests(unittest.TestCase):
             names = set(archive.namelist())
             csvs = sorted(p.name for p in (self.root / "data").glob("*.csv"))
             expected = {f"{SUBMISSION_ID}/", f"{SUBMISSION_ID}/data/", f"{SUBMISSION_ID}/conversation.json",
-                        f"{SUBMISSION_ID}/explanation.pdf", *(f"{SUBMISSION_ID}/data/{n}" for n in csvs)}
+                        f"{SUBMISSION_ID}/explanation.pdf", f"{SUBMISSION_ID}/data/{VALIDATION_WORKBOOK}",
+                        *(f"{SUBMISSION_ID}/data/{n}" for n in csvs)}
             self.assertEqual(names, expected)
             self.assertEqual(len(csvs), 9)
+            self.assertEqual(archive.read(f"{SUBMISSION_ID}/data/{VALIDATION_WORKBOOK}"),
+                             (self.root / "data" / VALIDATION_WORKBOOK).read_bytes())
             self.assertEqual(archive.read(f"{SUBMISSION_ID}/explanation.pdf"), PDF)
             self.assertEqual(archive.read(f"{SUBMISSION_ID}/conversation.json"),
                              (self.root / "conversation.json").read_bytes())
@@ -97,6 +107,21 @@ class PackageTests(unittest.TestCase):
         self.assertTrue(any("data_fx_rates.csv" in e and "SQLite" in e for e in errors), errors)
         self.assertTrue(any("rates.json" in e and "data_" in e for e in errors), errors)
         self.assertTrue(any("data_budget.xlsx" in e for e in errors), errors)
+
+    def test_validation_workbook_is_required_and_must_be_an_xlsx(self):
+        path = self.root / "data" / VALIDATION_WORKBOOK
+        workbook_errors = lambda: [e for e in plan_package(self.root)["errors"] if VALIDATION_WORKBOOK in e]  # noqa: E731
+        path.unlink()
+        self.assertTrue(any("missing" in e for e in workbook_errors()))
+        path.write_bytes(b"")
+        self.assertTrue(any("empty" in e for e in workbook_errors()))
+        path.write_bytes(b"not a zip")
+        self.assertTrue(any("not a ZIP" in e for e in workbook_errors()))
+        with zipfile.ZipFile(path, "w") as archive:
+            archive.writestr("word/document.xml", "<document/>")
+        self.assertTrue(any("no xl/workbook.xml" in e for e in workbook_errors()))
+        self.assertEqual(self.run_main(), 1)
+        self.assertFalse(self.out.exists())
 
     def test_check_mode_writes_nothing(self):
         self.assertEqual(self.run_main("--check"), 0)
