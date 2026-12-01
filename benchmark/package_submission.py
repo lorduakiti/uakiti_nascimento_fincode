@@ -6,11 +6,14 @@ ZIP layout required by the assessment ("Submission Structure"):
     └── uakiti_nascimento_fincode/
         ├── conversation.json   LibreChat JSON export, copied byte for byte
         ├── explanation.pdf     the human-written explanation
-        └── data/               the input files the program reads (CSV, XLSX or JSON)
+        └── data/               the input files the program reads (CSV, XLSX or JSON), plus
+                                calculation_breakdown.xlsx, the workbook that recomputes the
+                                expected figures independently of the model's code
 
 Nothing else goes in: no .sqlite3, .md, .sql, scripts, answer key or benchmark files. Before
 writing, the script refuses empty or invalid files, a conversation that does not hold exactly 3
-user messages and 3 model responses from openai/gpt-5, data files without the data_ prefix,
+user messages and 3 model responses from openai/gpt-5, data files without the data_ prefix
+(calculation_breakdown.xlsx is the one exception), a missing or invalid calculation_breakdown.xlsx,
 CSVs that differ from a fresh export of the SQLite database, and input files that the official
 turn3.py expects but that are missing. After writing, it reopens the ZIP and compares every
 member with its source.
@@ -43,6 +46,7 @@ MODEL_ID = "openai/gpt-5"
 TURNS = 3
 DATA_FORMATS = (".csv", ".xlsx", ".json")
 DATA_PREFIX = "data_"
+VALIDATION_WORKBOOK = "calculation_breakdown.xlsx"  # official deliverable in data/, not an input of the code
 DB_NAME = "multinational_balance.sqlite3"
 OFFICIAL_SCRIPT = Path("scripts") / "librechat_gpt_5_medium" / "turn3.py"
 INPUT_REFERENCE = re.compile(r"\bdata_[A-Za-z0-9_]+\.(?:csv|xlsx|json)\b")
@@ -110,10 +114,24 @@ def data_files(data_dir: Path) -> list[Path]:
     return sorted(p for p in Path(data_dir).glob("*") if p.is_file() and p.suffix.lower() in DATA_FORMATS)
 
 
+def check_workbook(path: Path) -> list[str]:
+    """Errors for the validation workbook: present, not empty, an XLSX package (ZIP with xl/workbook.xml)."""
+    name = f"data/{path.name}"
+    if not path.exists():
+        return [f"{name}: missing (the workbook that validates the figures is part of the delivery)"]
+    if path.stat().st_size == 0:
+        return [f"{name}: empty"]
+    if not zipfile.is_zipfile(path):
+        return [f"{name}: not an XLSX file (it is not a ZIP package)"]
+    with zipfile.ZipFile(path) as archive:
+        return [] if "xl/workbook.xml" in archive.namelist() else [f"{name}: not an XLSX file (no xl/workbook.xml)"]
+
+
 def check_data(data_dir: Path, files: list[Path]) -> tuple[list[str], list[str]]:
-    """Errors and warnings for data/: prefix, and the CSVs equal a fresh export of the SQLite database."""
+    """Errors and warnings for data/: prefix, the validation workbook, and the CSVs equal a fresh export."""
     errors = [f"data/{p.name}: name must start with {DATA_PREFIX}" for p in files
-              if not p.name.startswith(DATA_PREFIX)]
+              if not p.name.startswith(DATA_PREFIX) and p.name != VALIDATION_WORKBOOK]
+    errors += check_workbook(Path(data_dir) / VALIDATION_WORKBOOK)
     if not files:
         errors.append("data/: no CSV, XLSX or JSON input file")
     db_path = Path(data_dir) / DB_NAME
