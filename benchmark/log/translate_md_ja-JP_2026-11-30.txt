@@ -1,0 +1,242 @@
+# Japanese translations (*_ja-JP.md) of the 84 primary Markdown files, 2026-11-30
+# py -3.15 scripts/translate_md.py verify . <84 English files>
+OK   AGENTS.md: 0 errors, 5 warnings
+  warn  md references differ from pt-BR (translated?): pt-BR only []; ja-JP only [('*.md', True), ('*.md', True), ('.md', True), ('.md', True), ('.md', True), ('.md', True)]
+  warn  maybe untranslated (prose line 309): | Reconciliation | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+  warn  maybe untranslated (prose line 310): | Reconciliation | Net change in cash and cash equivalents | 52,978,837.30 |
+  warn  maybe untranslated (prose line 311): | Reconciliation | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 312): | Reconciliation | Cash and cash equivalents at end of year | 385,698,837.30 |
+OK   FinCode Model-Breaking Assessment.md: 0 errors, 0 warnings
+OK   README.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 90): | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+  warn  maybe untranslated (prose line 91): | Net change in cash and cash equivalents | 52,978,837.30 |
+  warn  maybe untranslated (prose line 92): | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 93): | Cash and cash equivalents at end of year | 385,698,837.30 |
+OK   benchmark/README.md: 0 errors, 0 warnings
+OK   benchmark/answer_key/ANSWER_AGY.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 61): | Reconciliation | **Effect of exchange rate changes on cash and cash equivalents** | **`10,775,377.
+  warn  maybe untranslated (prose line 62): | Reconciliation | Net change in cash and cash equivalents | `52,978,837.30`（`52978837.3046875`） |
+  warn  maybe untranslated (prose line 63): | Reconciliation | Cash and cash equivalents at beginning of year | `332,720,000.00` |
+  warn  maybe untranslated (prose line 64): | Reconciliation | Cash and cash equivalents at end of year | `385,698,837.30`（`385698837.3046875`） 
+OK   benchmark/answer_key/ANSWER_CLAUDE.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 77): - "all cash flows other than dividends and capital contributions occur evenly through 2025, so the 2
+  warn  maybe untranslated (prose line 101): | Net change in cash and cash equivalents | 52,978,837.30 | |
+  warn  maybe untranslated (prose line 148): | **Effect of exchange rate changes on cash** | **15,038,267.30** | **10,775,377.30** | **+4,262,890
+  warn  maybe untranslated (prose line 149): | Net change in cash and cash equivalents | 52,978,837.30 | 52,978,837.30 | 0.00 |
+OK   benchmark/answer_key/ANSWER_CODEX.md: 0 errors, 1 warnings
+  warn  maybe untranslated (prose line 50): | Effect of exchange rate changes on cash and cash equivalents | 15.038.267,30 | 10.775.377,3046875 
+OK   benchmark/answer_key/ANSWER_DEEPSEEK.md: 0 errors, 5 warnings
+  warn  maybe untranslated (prose line 68): | Reconciliation | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+  warn  maybe untranslated (prose line 69): | Reconciliation | Net change in cash and cash equivalents | 52,978,837.30 |
+  warn  maybe untranslated (prose line 70): | Reconciliation | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 71): | Reconciliation | Cash and cash equivalents at end of year | 385,698,837.30 |
+  warn  maybe untranslated (prose line 108): | Effect of exchange rate changes on cash | 10,775,377.30 | 15,038,267.30 | 4,262,890.00 | 39.6% |
+OK   benchmark/answer_key/ANSWER_GROK.md: 0 errors, 0 warnings
+OK   benchmark/answer_key/README.md: 0 errors, 1 warnings
+  warn  md references differ from pt-BR (translated?): pt-BR only [('ANSWER_*.md', True), ('ANSWER_<NOME>.md', False)]; ja-JP only [('ANSWER_*.md', False), ('ANSWER_<NAME>.md', False)]
+OK   benchmark/prompts/turn1.md: 0 errors, 0 warnings
+OK   benchmark/prompts/turn2.md: 0 errors, 0 warnings
+OK   benchmark/prompts/turn3.md: 0 errors, 1 warnings
+  warn  maybe untranslated (prose line 16): - Reconciliation: Effect of exchange rate changes on cash and cash equivalents; Net change in cash a
+OK   benchmark/prompts/turn_answers.md: 0 errors, 0 warnings
+OK   data/multinational_balance.md: 0 errors, 0 warnings
+OK   docs/README.md: 0 errors, 1 warnings
+  warn  md references differ from pt-BR (translated?): pt-BR only []; ja-JP only [('.md', True), ('.md', True)]
+OK   docs/accounting_checklist.md: 0 errors, 0 warnings
+OK   docs/accounting_standards.md: 0 errors, 0 warnings
+OK   docs/plans/2026-11-27-multi-currency-consolidation-plan.md: 0 errors, 1 warnings
+  warn  maybe untranslated (prose line 3): > **For agentic workers:** REQUIRED SUB-SKILL: Use superpowers:subagent-driven-development (recommen
+OK   docs/specs/2026-11-27-multi-currency-consolidation-design.md: 0 errors, 0 warnings
+OK   scripts/README.md: 0 errors, 0 warnings
+OK   scripts/agy_cli_flash_3.8_medium/README.md: 0 errors, 1 warnings
+  warn  maybe untranslated (prose line 75): *Effect of exchange rate changes on cash and cash equivalents* = **USD 10.775.377,30**。
+OK   scripts/agy_cli_flash_3.8_medium/turn1.md: 0 errors, 0 warnings
+OK   scripts/agy_cli_flash_3.8_medium/turn2.md: 0 errors, 0 warnings
+OK   scripts/agy_cli_flash_3.8_medium/turn3.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 96): | **Reconciliation** | **Effect of exchange rate changes on cash and cash equivalents** | **10,775,3
+  warn  maybe untranslated (prose line 97): | **Reconciliation** | **Net change in cash and cash equivalents** | **52,978,837.30** |
+  warn  maybe untranslated (prose line 98): | **Reconciliation** | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 99): | **Reconciliation** | Cash and cash equivalents at end of year | 385,698,837.30 |
+OK   scripts/agy_cli_hydrogen_4_high/README.md: 0 errors, 0 warnings
+OK   scripts/agy_cli_hydrogen_4_high/turn1.md: 0 errors, 0 warnings
+OK   scripts/agy_cli_hydrogen_4_high/turn2.md: 0 errors, 0 warnings
+OK   scripts/agy_cli_hydrogen_4_high/turn3.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 30): | Reconciliation | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.3046875
+  warn  maybe untranslated (prose line 31): | Reconciliation | Net change in cash and cash equivalents | 52,978,837.3046875 |
+  warn  maybe untranslated (prose line 32): | Reconciliation | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 33): | Reconciliation | Cash and cash equivalents at end of year | 385,698,837.3046875 |
+OK   scripts/claude_code_cli_haiku_5.5_medium/README.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_haiku_5.5_medium/turn1.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_haiku_5.5_medium/turn2.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_haiku_5.5_medium/turn3.md: 0 errors, 2 warnings
+  warn  maybe untranslated (prose line 39): | Reconciliation | Effect of exchange rate changes on cash | 10,775,377.30 |
+  warn  maybe untranslated (prose line 40): | Reconciliation | Net change in cash and cash equivalents | 52,978,837.30 |
+OK   scripts/claude_code_cli_opus_5.5_xhigh/README.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_opus_5.5_xhigh/turn1.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_opus_5.5_xhigh/turn2.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_opus_5.5_xhigh/turn3.md: 0 errors, 2 warnings
+  warn  maybe untranslated (prose line 12): | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+  warn  maybe untranslated (prose line 13): | Net change in cash and cash equivalents | 52,978,837.30 |
+OK   scripts/claude_code_cli_sonet_5.5_medium/README.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_sonet_5.5_medium/turn1.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_sonet_5.5_medium/turn2.md: 0 errors, 0 warnings
+OK   scripts/claude_code_cli_sonet_5.5_medium/turn3.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 12): | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+  warn  maybe untranslated (prose line 13): | **Net change in cash and cash equivalents** | **52,978,837.30** |
+  warn  maybe untranslated (prose line 14): | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 15): | Cash and cash equivalents at end of year | 385,698,837.30 |
+OK   scripts/claude_fable_5.2_xhigh/README.md: 0 errors, 0 warnings
+OK   scripts/claude_fable_5.2_xhigh/turn1.md: 0 errors, 0 warnings
+OK   scripts/claude_fable_5.2_xhigh/turn2.md: 0 errors, 0 warnings
+OK   scripts/claude_fable_5.2_xhigh/turn3.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 14): | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+  warn  maybe untranslated (prose line 15): | Net change in cash and cash equivalents | 52,978,837.30 |
+  warn  maybe untranslated (prose line 16): | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 17): | Cash and cash equivalents at end of year | 385,698,837.30 |
+OK   scripts/claude_haiku_5.5_medium/turn1.md: 0 errors, 0 warnings
+OK   scripts/claude_haiku_5.5_medium/turn2.md: 0 errors, 0 warnings
+OK   scripts/claude_haiku_5.5_medium/turn3.md: 0 errors, 0 warnings
+OK   scripts/claude_opus_5.5_xhigh/turn1.md: 0 errors, 0 warnings
+OK   scripts/claude_opus_5.5_xhigh/turn2.md: 0 errors, 0 warnings
+OK   scripts/claude_opus_5.5_xhigh/turn3.md: 0 errors, 1 warnings
+  warn  maybe untranslated (prose line 28): | Effect of exchange rate changes on cash | 10,775,377.30 |
+OK   scripts/claude_sonet_5.5_medium/turn1.md: 0 errors, 0 warnings
+OK   scripts/claude_sonet_5.5_medium/turn2.md: 0 errors, 0 warnings
+OK   scripts/claude_sonet_5.5_medium/turn3.md: 0 errors, 1 warnings
+  warn  maybe untranslated (prose line 11): | Effect of exchange rate changes on cash | 10.78 |
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/README.md: 0 errors, 0 warnings
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/turn1.md: 0 errors, 0 warnings
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/turn2.md: 0 errors, 0 warnings
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/turn3.md: 0 errors, 0 warnings
+OK   scripts/gemini_hydrogen_4_high/README.md: 0 errors, 0 warnings
+OK   scripts/gemini_hydrogen_4_high/turn1.md: 0 errors, 0 warnings
+OK   scripts/gemini_hydrogen_4_high/turn2.md: 0 errors, 0 warnings
+OK   scripts/gemini_hydrogen_4_high/turn3.md: 0 errors, 0 warnings
+OK   scripts/gemini_neon_4_high/turn1.md: 0 errors, 0 warnings
+OK   scripts/gemini_neon_4_high/turn2.md: 0 errors, 0 warnings
+OK   scripts/gemini_neon_4_high/turn3.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 40): | Reconciliation | Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 |
+  warn  maybe untranslated (prose line 41): | Reconciliation | Net change in cash and cash equivalents | 52,978,837.30 |
+  warn  maybe untranslated (prose line 42): | Reconciliation | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 43): | Reconciliation | **Cash and cash equivalents at end of year** | **385,698,837.30** |
+OK   scripts/librechat_gpt_5_medium/turn1.md: 0 errors, 0 warnings
+OK   scripts/librechat_gpt_5_medium/turn2.md: 0 errors, 0 warnings
+OK   scripts/librechat_gpt_5_medium/turn3.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_medium/README.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_medium/turn1.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_medium/turn2.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_medium/turn3.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_thinking/README.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_thinking/turn1.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_thinking/turn2.md: 0 errors, 0 warnings
+OK   scripts/openai_gpt_6_luna_thinking/turn3.md: 0 errors, 0 warnings
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/README.md: 0 errors, 0 warnings
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/turn1.md: 0 errors, 0 warnings
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/turn2.md: 0 errors, 0 warnings
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/turn3.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 32): | Reconciliation | Effect of exchange rate changes on cash and cash equivalents | 23,209,467.30 |
+  warn  maybe untranslated (prose line 33): | Reconciliation | Net change in cash and cash equivalents | 52,978,837.30 |
+  warn  maybe untranslated (prose line 34): | Reconciliation | Cash and cash equivalents at beginning of year | 332,720,000.00 |
+  warn  maybe untranslated (prose line 35): | Reconciliation | Cash and cash equivalents at end of year | 385,698,837.30 |
+OK   scripts/opencode_cli_nemotron_3_ultra_high/README.md: 0 errors, 0 warnings
+OK   scripts/opencode_cli_nemotron_3_ultra_high/turn1.md: 0 errors, 0 warnings
+OK   scripts/opencode_cli_nemotron_3_ultra_high/turn2.md: 0 errors, 0 warnings
+OK   scripts/opencode_cli_nemotron_3_ultra_high/turn3.md: 0 errors, 4 warnings
+  warn  maybe untranslated (prose line 38): | Effect of exchange rate changes on cash | 233,809,467 |
+  warn  maybe untranslated (prose line 39): | **Net change in cash and cash equivalents** | **52,978,837** |
+  warn  maybe untranslated (prose line 40): | Cash and cash equivalents at beginning of year | 332,720,000 |
+  warn  maybe untranslated (prose line 41): | **Cash and cash equivalents at end of year** | **385,698,837** |
+verify exit code: 0
+
+# line structure: English vs ja-JP (CRLF and LF counts, trailing newlines)
+OK   AGENTS.md: crlf 0/0 lf 691/691
+OK   FinCode Model-Breaking Assessment.md: crlf 0/0 lf 113/113
+OK   README.md: crlf 0/0 lf 199/199
+OK   benchmark/README.md: crlf 0/0 lf 263/263
+OK   benchmark/answer_key/ANSWER_AGY.md: crlf 0/0 lf 130/130
+OK   benchmark/answer_key/ANSWER_CLAUDE.md: crlf 0/0 lf 184/184
+OK   benchmark/answer_key/ANSWER_CODEX.md: crlf 0/0 lf 63/63
+OK   benchmark/answer_key/ANSWER_DEEPSEEK.md: crlf 0/0 lf 145/145
+OK   benchmark/answer_key/ANSWER_GROK.md: crlf 0/0 lf 41/41
+OK   benchmark/answer_key/README.md: crlf 0/0 lf 150/150
+OK   benchmark/prompts/turn1.md: crlf 0/0 lf 64/64
+OK   benchmark/prompts/turn2.md: crlf 0/0 lf 29/29
+OK   benchmark/prompts/turn3.md: crlf 0/0 lf 30/30
+OK   benchmark/prompts/turn_answers.md: crlf 6/6 lf 6/6
+OK   data/multinational_balance.md: crlf 0/0 lf 184/184
+OK   docs/README.md: crlf 0/0 lf 36/36
+OK   docs/accounting_checklist.md: crlf 0/0 lf 175/175
+OK   docs/accounting_standards.md: crlf 0/0 lf 65/65
+OK   docs/plans/2026-11-27-multi-currency-consolidation-plan.md: crlf 0/0 lf 173/173
+OK   docs/specs/2026-11-27-multi-currency-consolidation-design.md: crlf 0/0 lf 485/485
+OK   scripts/README.md: crlf 33/33 lf 33/33
+OK   scripts/agy_cli_flash_3.8_medium/README.md: crlf 0/0 lf 152/152
+OK   scripts/agy_cli_flash_3.8_medium/turn1.md: crlf 0/0 lf 145/145
+OK   scripts/agy_cli_flash_3.8_medium/turn2.md: crlf 0/0 lf 180/180
+OK   scripts/agy_cli_flash_3.8_medium/turn3.md: crlf 0/0 lf 269/269
+OK   scripts/agy_cli_hydrogen_4_high/README.md: crlf 0/0 lf 76/76
+OK   scripts/agy_cli_hydrogen_4_high/turn1.md: crlf 0/0 lf 746/746
+OK   scripts/agy_cli_hydrogen_4_high/turn2.md: crlf 0/0 lf 1336/1336
+OK   scripts/agy_cli_hydrogen_4_high/turn3.md: crlf 0/0 lf 1834/1834
+OK   scripts/claude_code_cli_haiku_5.5_medium/README.md: crlf 0/0 lf 78/78
+OK   scripts/claude_code_cli_haiku_5.5_medium/turn1.md: crlf 0/0 lf 55/55
+OK   scripts/claude_code_cli_haiku_5.5_medium/turn2.md: crlf 0/0 lf 53/53
+OK   scripts/claude_code_cli_haiku_5.5_medium/turn3.md: crlf 0/0 lf 84/84
+OK   scripts/claude_code_cli_opus_5.5_xhigh/README.md: crlf 0/0 lf 118/118
+OK   scripts/claude_code_cli_opus_5.5_xhigh/turn1.md: crlf 0/0 lf 48/48
+OK   scripts/claude_code_cli_opus_5.5_xhigh/turn2.md: crlf 0/0 lf 38/38
+OK   scripts/claude_code_cli_opus_5.5_xhigh/turn3.md: crlf 0/0 lf 49/49
+OK   scripts/claude_code_cli_sonet_5.5_medium/README.md: crlf 0/0 lf 93/93
+OK   scripts/claude_code_cli_sonet_5.5_medium/turn1.md: crlf 0/0 lf 38/38
+OK   scripts/claude_code_cli_sonet_5.5_medium/turn2.md: crlf 0/0 lf 36/36
+OK   scripts/claude_code_cli_sonet_5.5_medium/turn3.md: crlf 0/0 lf 51/51
+OK   scripts/claude_fable_5.2_xhigh/README.md: crlf 0/0 lf 158/158
+OK   scripts/claude_fable_5.2_xhigh/turn1.md: crlf 39/39 lf 39/39
+OK   scripts/claude_fable_5.2_xhigh/turn2.md: crlf 40/40 lf 40/40
+OK   scripts/claude_fable_5.2_xhigh/turn3.md: crlf 44/44 lf 44/44
+OK   scripts/claude_haiku_5.5_medium/turn1.md: crlf 6/6 lf 6/6
+OK   scripts/claude_haiku_5.5_medium/turn2.md: crlf 6/6 lf 6/6
+OK   scripts/claude_haiku_5.5_medium/turn3.md: crlf 12/12 lf 12/12
+OK   scripts/claude_opus_5.5_xhigh/turn1.md: crlf 26/26 lf 26/26
+OK   scripts/claude_opus_5.5_xhigh/turn2.md: crlf 34/34 lf 34/34
+OK   scripts/claude_opus_5.5_xhigh/turn3.md: crlf 37/37 lf 37/37
+OK   scripts/claude_sonet_5.5_medium/turn1.md: crlf 16/16 lf 16/16
+OK   scripts/claude_sonet_5.5_medium/turn2.md: crlf 26/26 lf 26/26
+OK   scripts/claude_sonet_5.5_medium/turn3.md: crlf 31/31 lf 31/31
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/README.md: crlf 0/0 lf 51/51
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/turn1.md: crlf 0/0 lf 17/17
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/turn2.md: crlf 0/0 lf 13/13
+OK   scripts/codex_cli_gpt_5.6_terra_xhigh/turn3.md: crlf 0/0 lf 13/13
+OK   scripts/gemini_hydrogen_4_high/README.md: crlf 0/0 lf 99/99
+OK   scripts/gemini_hydrogen_4_high/turn1.md: crlf 1568/1568 lf 1568/1568
+OK   scripts/gemini_hydrogen_4_high/turn2.md: crlf 5034/5034 lf 5034/5034
+OK   scripts/gemini_hydrogen_4_high/turn3.md: crlf 2872/2872 lf 2872/2872
+OK   scripts/gemini_neon_4_high/turn1.md: crlf 1782/1782 lf 1782/1782
+OK   scripts/gemini_neon_4_high/turn2.md: crlf 2447/2447 lf 2447/2447
+OK   scripts/gemini_neon_4_high/turn3.md: crlf 3237/3237 lf 3237/3237
+OK   scripts/librechat_gpt_5_medium/turn1.md: crlf 2/2 lf 2/2
+OK   scripts/librechat_gpt_5_medium/turn2.md: crlf 2/2 lf 2/2
+OK   scripts/librechat_gpt_5_medium/turn3.md: crlf 2/2 lf 2/2
+OK   scripts/openai_gpt_6_luna_medium/README.md: crlf 0/0 lf 63/63
+OK   scripts/openai_gpt_6_luna_medium/turn1.md: crlf 0/0 lf 23/23
+OK   scripts/openai_gpt_6_luna_medium/turn2.md: crlf 0/0 lf 12/12
+OK   scripts/openai_gpt_6_luna_medium/turn3.md: crlf 0/0 lf 11/11
+OK   scripts/openai_gpt_6_luna_thinking/README.md: crlf 0/0 lf 155/155
+OK   scripts/openai_gpt_6_luna_thinking/turn1.md: crlf 30/30 lf 30/30
+OK   scripts/openai_gpt_6_luna_thinking/turn2.md: crlf 62/62 lf 62/62
+OK   scripts/openai_gpt_6_luna_thinking/turn3.md: crlf 86/86 lf 86/86
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/README.md: crlf 0/0 lf 331/331
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/turn1.md: crlf 0/0 lf 120/120
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/turn2.md: crlf 0/0 lf 104/104
+OK   scripts/opencode_cli_deepseek_4.1_flash_high/turn3.md: crlf 0/0 lf 94/94
+OK   scripts/opencode_cli_nemotron_3_ultra_high/README.md: crlf 0/0 lf 201/201
+OK   scripts/opencode_cli_nemotron_3_ultra_high/turn1.md: crlf 0/0 lf 68/68
+OK   scripts/opencode_cli_nemotron_3_ultra_high/turn2.md: crlf 0/0 lf 113/113
+OK   scripts/opencode_cli_nemotron_3_ultra_high/turn3.md: crlf 0/0 lf 127/127
+line structure differences: 0
+
+# py -3.15 scripts/check_references.py . --include-model-folders: findings in *_ja-JP.md
+check_references exit code: 0
+      1 MISSING_PATH
+     60 TRANSLATION_TO_EN
+MISSING_PATH	docs/plans/2026-11-27-multi-currency-consolidation-plan_ja-JP.md:117	benchmark/answer_key/turn1..3/*.csv
