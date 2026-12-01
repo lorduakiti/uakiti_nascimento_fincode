@@ -65,7 +65,7 @@ SPEC = [
 ]
 
 for rel, pairs, tables in (("AGENTS.md", AGENTS, True), ("README.md", README, True),
-                           ("docs/specs/2026-11-27-consolidacao-multimoeda-design.md", SPEC, False)):
+                           ("docs/specs/2026-11-27-multi-currency-consolidation-design.md", SPEC, False)):
     path = ROOT / rel
     text = path.read_text(encoding="utf-8")
     text = replace_once(text, pairs, rel)

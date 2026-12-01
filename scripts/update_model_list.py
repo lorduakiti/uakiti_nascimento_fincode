@@ -102,7 +102,7 @@ SPEC = [
 ]
 
 for name, edits, has_table in (("AGENTS.md", AGENTS, True), ("README.md", README, True),
-                               ("docs/specs/2026-11-27-consolidacao-multimoeda-design.md", SPEC, False)):
+                               ("docs/specs/2026-11-27-multi-currency-consolidation-design.md", SPEC, False)):
     path = ROOT / name
     raw = path.read_bytes()
     assert b"\r\n" not in raw, f"{name}: CRLF"

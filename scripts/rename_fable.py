@@ -60,7 +60,7 @@ replace_once("README.md", [
     ("| `claude_code_fable_5.5_xhigh` | Anthropic | Claude Fable 5.5 | Claude Code |",
      "| `claude_code_fable_5.2_xhigh` | Anthropic | Claude Fable 5.2 | Claude Code |"),
 ])
-SPEC = "docs/specs/2026-11-27-consolidacao-multimoeda-design.md"
+SPEC = "docs/specs/2026-11-27-multi-currency-consolidation-design.md"
 text = (ROOT / SPEC).read_text(encoding="utf-8")
 anchor = "Ao todo, `scripts/` tem 21 pastas de modelo.\n"
 assert text.count(anchor) == 1
