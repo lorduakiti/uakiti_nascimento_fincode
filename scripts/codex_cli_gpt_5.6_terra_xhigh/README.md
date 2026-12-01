@@ -1,41 +1,41 @@
-# Modelo de fechamento e consolidação FY2025
+# FY2025 Close and Consolidation Model
 
-Este projeto implementa, em Python, um modelo de fechamento anual e consolidação para o grupo Meridian Table Foods. O modelo usa USD como moeda de apresentação e produz demonstrações individuais, consolidadas, fluxo de caixa e roll-forwards de imobilizado.
+This project implements, in Python, a year-end close and consolidation model for the Meridian Table Foods group. The model uses USD as the presentation currency and produces standalone statements, consolidated statements, cash flows, and property, plant and equipment roll-forwards.
 
-## O que foi feito
+## What Was Built
 
-### Etapa 1 — Tradução das entidades (`turn1.py`)
+### Step 1 — Entity Translation (`turn1.py`)
 
-- Tradução das balanças de cada entidade funcional para USD conforme ASC 830-30;
-- Balanços patrimoniais individuais em 31/12/2024 e 31/12/2025;
-- Demonstrações de resultado individuais de 2025;
-- Cálculo de lucros acumulados, dividendos, capital social histórico e CTA;
-- Validações de balanças, balanços patrimoniais e CTA de abertura.
+- Translation of each functional entity's trial balances into USD under ASC 830-30;
+- Standalone balance sheets as of 31/12/2024 and 31/12/2025;
+- 2025 standalone income statements;
+- Calculation of retained earnings, dividends, historical share capital, and CTA;
+- Validation checks for trial balances, balance sheets, and opening CTA.
 
-Os arquivos são gravados em `output/turn1/`.
+Output files are written to `output/turn1/`.
 
-### Etapa 2 — Consolidação (`turn2.py`)
+### Step 2 — Consolidation (`turn2.py`)
 
-- Consolidação integral das seis entidades conforme ASC 810;
-- Eliminação de empréstimo, juros, vendas de mercadorias, dividendos e investimentos intragrupo;
-- Demonstrações consolidadas de resultado e posição financeira;
-- Roll-forward do patrimônio líquido consolidado;
-- Lançamentos de eliminação e validações adicionais.
+- Full consolidation of the six entities under ASC 810;
+- Elimination of intragroup loan, interest, sales of goods, dividends, and investments;
+- Consolidated statements of income and financial position;
+- Consolidated equity roll-forward;
+- Elimination entries and additional validation checks.
 
-Os arquivos são gravados em `output/turn2/`.
+Output files are written to `output/turn2/`.
 
-### Etapa 3 — Modelo de três demonstrações (`turn3.py`)
+### Step 3 — Three-Statement Model (`turn3.py`)
 
-- Demonstração consolidada dos fluxos de caixa pelo método indireto, conforme ASC 230 e ASC 830-230;
-- Linha separada para o efeito das variações cambiais sobre caixa e equivalentes de caixa;
-- Roll-forward de ativo imobilizado em USD por entidade e para o grupo, com custo bruto, depreciação acumulada, adições, depreciação e diferença de conversão cambial;
-- Validações de caixa, balanço patrimonial e valor contábil líquido do imobilizado.
+- Consolidated statement of cash flows under the indirect method, per ASC 230 and ASC 830-230;
+- Separate line for the effect of exchange rate changes on cash and cash equivalents;
+- Property, plant and equipment roll-forward in USD by entity and for the group, with gross cost, accumulated depreciation, additions, depreciation, and foreign exchange translation difference;
+- Validation checks for cash, balance sheet, and net book value of property, plant and equipment.
 
-Os arquivos são gravados em `output/turn3/`.
+Output files are written to `output/turn3/`.
 
-## Como executar
+## How to Run
 
-Execute a etapa desejada na raiz do projeto, que contém a pasta `data/`:
+Run the desired step from the project root, which contains the `data/` folder:
 
 ```powershell
 python turn1.py
@@ -43,10 +43,9 @@ python turn2.py
 python turn3.py
 ```
 
-Cada programa é independente, lê exclusivamente os CSVs originais de `data/` e imprime as tabelas e verificações no terminal.
+Each program is standalone, reads exclusively the original CSVs from `data/`, and prints the tables and checks to the terminal.
 
-## Modelo LLM e configuração de esforço
+## LLM Model and Effort Setting
 
-- **Modelo LLM:** Codex, baseado em GPT-5.6 Terra.
-- **Configuração de esforço:** xHigh (Extra).
-
+- **LLM Model:** Codex, based on GPT-5.6 Terra.
+- **Effort setting:** xHigh (Extra).

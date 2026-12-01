@@ -1,37 +1,37 @@
-# Fechamento FY2025 – Meridian Table Foods
+# FY2025 Close – Meridian Table Foods
 
-Programa em Python para o fechamento anual de 2025 do grupo Meridian Table Foods (US GAAP, relatório em USD). O trabalho foi dividido em três etapas, cada uma em um arquivo independente.
+Python program for the 2025 annual close of the Meridian Table Foods group (US GAAP, reporting in USD). The work was divided into three stages, each in an independent file.
 
-## O que foi feito
+## What Was Done
 
-### Etapa 1 – Conversão para USD (`turn1.py`)
+### Stage 1 – Translation to USD (`turn1.py`)
 
-- Converte as demonstrações de seis entidades (US01, UK01, DE01, FR01, BR01 e JP01) para USD, pelo método da taxa atual (ASC 830-30).
-- Balanços em 31/12/2024 e 31/12/2025 à taxa de fechamento; demonstração de resultado de 2025 à taxa média.
-- Capital social pela taxa histórica; aportes pela taxa à vista da data do aporte; dividendos pela taxa à vista da data de declaração.
-- Ajuste de conversão acumulado (CTA) é o item de equilíbrio, rolado a partir de 2024.
-- Saídas: `entity_balance_sheet_usd.csv`, `entity_income_statement_usd.csv` e `checks.csv`.
+- Translates the financial statements of six entities (US01, UK01, DE01, FR01, BR01, and JP01) to USD using the current-rate method (ASC 830-30).
+- Balance sheets as of 31/12/2024 and 31/12/2025 at the closing rate; 2025 income statement at the average rate.
+- Share capital at the historical rate; capital contributions at the spot rate on the contribution date; dividends at the spot rate on the declaration date.
+- Cumulative translation adjustment (CTA) is the balancing item, rolled forward from 2024.
+- Outputs: `entity_balance_sheet_usd.csv`, `entity_income_statement_usd.csv`, and `checks.csv`.
 
-### Etapa 2 – Consolidação (`turn2.py`)
+### Stage 2 – Consolidation (`turn2.py`)
 
-- Consolidação das seis entidades pelo ASC 810, com participação de 100% (sem ágio e sem participação de não controladores).
-- Eliminações: empréstimo intercompany, juros intercompany, vendas de mercadorias intercompany (COGS do comprador à taxa média do comprador), dividendos intercompany e investimento em subsidiárias contra o capital social histórico.
-- Saídas: `eliminations.csv`, `consolidated_income_statement.csv`, `consolidated_balance_sheet.csv` e `equity_rollforward.csv`, além das saídas da etapa 1 atualizadas.
-- `turn2.py` contém tudo o que está em `turn1.py`.
+- Consolidation of the six entities under ASC 810, with 100% ownership (no goodwill and no non-controlling interest).
+- Eliminations: intercompany loan, intercompany interest, intercompany merchandise sales (buyer's COGS at the buyer's average rate), intercompany dividends, and investment in subsidiaries against historical share capital.
+- Outputs: `eliminations.csv`, `consolidated_income_statement.csv`, `consolidated_balance_sheet.csv`, and `equity_rollforward.csv`, in addition to the updated stage 1 outputs.
+- `turn2.py` contains everything in `turn1.py`.
 
-### Etapa 3 – Fluxo de caixa e imobilizado (`turn3.py`)
+### Stage 3 – Cash Flow and PP&E (`turn3.py`)
 
-- Demonstração consolidada do fluxo de caixa de 2025, pelo método indireto (ASC 230), com o efeito da variação cambial sobre o caixa em linha separada (ASC 830-230).
-- Roll-forward do imobilizado em USD por entidade e para o grupo: custo bruto e depreciação acumulada separados, com linha de conversão cambial.
-- Validações adicionais de caixa e imobilizado no `checks.csv`.
-- `turn3.py` contém tudo o que está em `turn2.py`.
+- 2025 consolidated statement of cash flows using the indirect method (ASC 230), with the effect of foreign exchange rate changes on cash presented on a separate line (ASC 830-230).
+- PP&E roll-forward in USD by entity and for the group: gross cost and accumulated depreciation shown separately, with a foreign exchange translation line.
+- Additional cash and PP&E validations in `checks.csv`.
+- `turn3.py` contains everything in `turn2.py`.
 
-## Como executar
+## How to Run
 
-Pré-requisitos:
+Prerequisites:
 
-- Python 3.13 ou superior
-- Bibliotecas `pandas` e `numpy`
+- Python 3.13 or higher
+- `pandas` and `numpy` libraries
 
 ```bash
 pip install pandas numpy
@@ -40,39 +40,39 @@ python turn2.py
 python turn3.py
 ```
 
-O programa lê apenas a pasta `data/` (nove arquivos CSV, somente leitura) e não possui valores fixos no código. As saídas vão para `output/turn1/`, `output/turn2/` e `output/turn3/`, e as tabelas e as validações são impressas no terminal.
+The program reads only from the `data/` folder (nine read-only CSV files) and contains no hardcoded values in the code. Outputs go to `output/turn1/`, `output/turn2/`, and `output/turn3/`, and the tables and validations are printed to the terminal.
 
-## Resultados das validações
+## Validation Results
 
-| Etapa | Verificações | Resultado | Onde foi testado |
+| Stage | Checks | Result | Where It Was Tested |
 |---|---|---|---|
-| 1 | 95 | 95 aprovadas | cópia de teste dos dados |
-| 2 | 124 | 124 aprovadas | cópia de teste dos dados |
-| 3 | 187 | 187 aprovadas, 0 reprovadas | pasta do projeto |
+| 1 | 95 | 95 passed | test copy of the data |
+| 2 | 124 | 124 passed | test copy of the data |
+| 3 | 187 | 187 passed, 0 failed | project folder |
 
-Destaques de 2025 (USD), da etapa 2 e 3:
+2025 highlights (USD), from stages 2 and 3:
 
-- Lucro líquido consolidado: 244.822.020,00
-- Patrimônio líquido total: 1.289.922.587,30
-- Caixa no fim do ano: 385.698.837,30 (fluxo líquido de 52.978.837,30)
-- Imobilizado líquido: 1.223.347.500,00
+- Consolidated net income: 244.822.020,00
+- Total equity: 1.289.922.587,30
+- Year-end cash: 385.698.837,30 (net cash flow of 52.978.837,30)
+- Net PP&E: 1.223.347.500,00
 
-## Pontos em aberto
+## Open Items
 
-- Os nomes das linhas do fluxo de caixa foram escolhidos para se encaixar nas seções exigidas, mas não foram conferidos novamente contra o texto da especificação da etapa 3. Vale conferir antes da entrega.
-- As saídas das etapas 1 e 2 foram geradas em uma cópia de teste; ao rodar `turn1.py` e `turn2.py` na pasta do projeto, elas são recriadas em `output/`.
+- The cash flow line item names were chosen to fit the required sections, but were not re-checked against the stage 3 specification text. It is worth checking them before delivery.
+- Stage 1 and stage 2 outputs were generated in a test copy; running `turn1.py` and `turn2.py` in the project folder recreates them in `output/`.
 
-## Modelo de LLM utilizado
+## LLM Model Used
 
-- **Modelo:** Claude Haiku 5.5 (`claude-haiku-5-5`), por meio do Claude Code.
-- **Configuração de esforço:** `medium`, definida em `modelSettings` para `claude-haiku-5-5` no arquivo de configurações do usuário (`~/.claude/settings.json`).
+- **Model:** Claude Haiku 5.5 (`claude-haiku-5-5`), via Claude Code.
+- **Effort setting:** `medium`, set in `modelSettings` for `claude-haiku-5-5` in the user settings file (`~/.claude/settings.json`).
 
-Os modelos e as configurações podem mudar; a informação acima reflete a configuração encontrada no momento da criação deste README.
+Models and settings may change; the information above reflects the configuration found at the time this README was created.
 
-## Arquivos do projeto
+## Project Files
 
-- `turn1.py`, `turn2.py`, `turn3.py` – programas das três etapas
-- `data/` – arquivos de entrada (somente leitura)
-- `turn1.md`, `turn2.md`, `turn3.md` – respostas finais de cada etapa
-- `output/turn3/` – saídas geradas pela etapa 3
-- `README.md` – este arquivo
+- `turn1.py`, `turn2.py`, `turn3.py` – programs for the three stages
+- `data/` – input files (read-only)
+- `turn1.md`, `turn2.md`, `turn3.md` – final responses for each stage
+- `output/turn3/` – outputs generated by stage 3
+- `README.md` – this file

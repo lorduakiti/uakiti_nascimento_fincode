@@ -1,11 +1,11 @@
-Baixar o arquivo completo turn3.py
+Download the complete file turn3.py
 
-O programa inclui as etapas anteriores e acrescenta:
+The program includes the previous stages and adds:
 
-- Demonstração consolidada dos fluxos de caixa pelo método indireto.
-- Efeito cambial sobre caixa apresentado separadamente.
-- Roll-forward do imobilizado em USD por entidade e para o grupo.
-- Reconciliações entre os fluxos de caixa, o imobilizado e o balanço consolidado.
-- Gravação de todos os nove arquivos CSV em `output/turn3/`.
+- Consolidated statement of cash flows using the indirect method.
+- Foreign exchange effect on cash presented separately.
+- Property, plant, and equipment roll-forward in USD by entity and for the group.
+- Reconciliations between the cash flows, property, plant, and equipment, and the consolidated balance sheet.
+- Writing of all nine CSV files to `output/turn3/`.
 
-**Importante:** o arquivo foi gerado, mas não foi validado contra os dados de entrada. Antes de utilizá-lo no fechamento, execute-o e confirme que os controles apresentam `PASS`, especialmente os de caixa e imobilizado.
+**Important:** the file was generated, but has not been validated against the input data. Before using it for the close, run it and confirm that the checks show `PASS`, especially those for cash and property, plant, and equipment.

@@ -1,93 +1,93 @@
-# Fechamento e consolidação do exercício de 2025 – Meridian Table Foods
+# 2025 Fiscal Year Close and Consolidation – Meridian Table Foods
 
-Programa em Python para o fechamento e a consolidação do exercício de 2025 de um grupo de alimentos que reporta em US GAAP, em dólares (USD). O grupo tem a controladora nos EUA (US01) e cinco controladas integrais: Reino Unido (UK01), Alemanha (DE01), França (FR01), Brasil (BR01) e Japão (JP01).
+Python program for the 2025 fiscal year close and consolidation of a food group reporting under US GAAP in US dollars (USD). The group has its parent in the US (US01) and five wholly owned subsidiaries: United Kingdom (UK01), Germany (DE01), France (FR01), Brazil (BR01), and Japan (JP01).
 
-## Modelo LLM e configuração
+## LLM Model and Configuration
 
-| Item | Valor |
+| Item | Value |
 |---|---|
-| Modelo | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
-| Configuração de esforço | `medium` (médio), definida com o comando `/effort` |
-| Ferramenta | Claude Code |
-| Estilo de saída | *Explanatory*, ativado somente depois das três etapas de código, na geração da documentação |
-| Data do registro | 29/11/2026 |
+| Model | Claude Sonnet 5.5 (`claude-sonnet-5-5`) |
+| Effort setting | `medium`, set with the `/effort` command |
+| Tool | Claude Code |
+| Output style | *Explanatory*, enabled only after the three code stages, when generating documentation |
+| Record date | 29/11/2026 |
 
-## O que foi feito
+## What Was Done
 
-O trabalho foi desenvolvido em três etapas incrementais. Cada script é autônomo e inclui tudo o que as etapas anteriores fazem.
+The work was developed in three incremental stages. Each script is standalone and includes everything done in the previous stages.
 
-| Etapa | Script | Resumo | O que foi entregue | Verificações |
+| Stage | Script | Summary | What Was Delivered | Checks |
 |---|---|---|---|---|
-| 1 | [`turn1.py`](turn1.py) | [`turn1.md`](turn1.md) | Conversão dos balancetes de cada entidade para USD pelo método da taxa corrente (ASC 830-30), com o ajuste acumulado de conversão (CTA) | 54 de 54 aprovadas |
-| 2 | [`turn2.py`](turn2.py) | [`turn2.md`](turn2.md) | Consolidação (ASC 810) com eliminações intercompany, DRE e balanço consolidados e movimentação do patrimônio líquido | 81 de 81 aprovadas |
-| 3 | [`turn3.py`](turn3.py) | [`turn3.md`](turn3.md) | Demonstração dos fluxos de caixa pelo método indireto (ASC 230 e ASC 830-230) e movimentação do imobilizado em USD | 168 de 168 aprovadas |
+| 1 | [`turn1.py`](turn1.py) | [`turn1.md`](turn1.md) | Translation of each entity's trial balances into USD using the current-rate method (ASC 830-30), with the cumulative translation adjustment (CTA) | 54 of 54 passed |
+| 2 | [`turn2.py`](turn2.py) | [`turn2.md`](turn2.md) | Consolidation (ASC 810) with intercompany eliminations, consolidated income statement and balance sheet, and equity roll-forward | 81 of 81 passed |
+| 3 | [`turn3.py`](turn3.py) | [`turn3.md`](turn3.md) | Statement of cash flows using the indirect method (ASC 230 and ASC 830-230) and PP&E roll-forward in USD | 168 of 168 passed |
 
-Também foram criados os resumos `turn1.md`, `turn2.md` e `turn3.md` (em inglês) e este README.
+The summaries `turn1.md`, `turn2.md`, and `turn3.md` (in English) and this README were also created.
 
-## Principais resultados de 2025 (USD)
+## Key 2025 Results (USD)
 
-| Indicador | Valor |
+| Metric | Value |
 |---|---:|
-| Receita consolidada | 2.894.144.000,00 |
-| Lucro líquido consolidado | 244.822.020,00 |
-| Ativo total em 31/12/2025 | 2.293.110.087,30 |
-| Patrimônio líquido em 31/12/2025 | 1.289.922.587,30 |
-| Caixa líquido das atividades operacionais | 353.499.060,00 |
-| Caixa e equivalentes em 31/12/2025 | 385.698.837,30 |
+| Consolidated revenue | 2.894.144.000,00 |
+| Consolidated net income | 244.822.020,00 |
+| Total assets as of 31/12/2025 | 2.293.110.087,30 |
+| Shareholders' equity as of 31/12/2025 | 1.289.922.587,30 |
+| Net cash from operating activities | 353.499.060,00 |
+| Cash and cash equivalents as of 31/12/2025 | 385.698.837,30 |
 
-## Como executar
+## How to Run
 
-Requisitos: Python 3.13 ou superior, `pandas` e `numpy`.
+Requirements: Python 3.13 or higher, `pandas`, and `numpy`.
 
-Na raiz do projeto, ao lado da pasta `data/`:
+At the project root, alongside the `data/` folder:
 
 ```bash
 python turn3.py
 ```
 
-O `turn3.py` executa o processo completo. Os scripts `turn1.py` e `turn2.py` reproduzem as etapas anteriores.
+`turn3.py` runs the complete process. The scripts `turn1.py` and `turn2.py` reproduce the earlier stages.
 
-Os três scripts foram testados no Python 3.13.5 (pandas 2.3.1, numpy 2.2.6) e no Python 3.15.0 (pandas 3.1.0, numpy 2.5.4), com arquivos de saída idênticos.
+The three scripts were tested on Python 3.13.5 (pandas 2.3.1, numpy 2.2.6) and on Python 3.15.0 (pandas 3.1.0, numpy 2.5.4), with identical output files.
 
-## Estrutura do projeto
+## Project Structure
 
 ```text
 .
-├── data/                 # arquivos CSV de entrada (somente leitura)
+├── data/                 # input CSV files (read-only)
 ├── output/
-│   ├── turn1/            # 3 arquivos CSV
-│   ├── turn2/            # 7 arquivos CSV
-│   └── turn3/            # 9 arquivos CSV
+│   ├── turn1/            # 3 CSV files
+│   ├── turn2/            # 7 CSV files
+│   └── turn3/            # 9 CSV files
 ├── turn1.py  turn1.md
 ├── turn2.py  turn2.md
 ├── turn3.py  turn3.md
 └── README.md
 ```
 
-## Arquivos de saída da etapa 3 (`output/turn3/`)
+## Stage 3 Output Files (`output/turn3/`)
 
-| Arquivo | Conteúdo |
+| File | Contents |
 |---|---|
-| `entity_balance_sheet_usd.csv` | Balanço de cada entidade em USD |
-| `entity_income_statement_usd.csv` | DRE de cada entidade em USD |
-| `eliminations.csv` | Lançamentos de eliminação |
-| `consolidated_income_statement.csv` | DRE consolidada |
-| `consolidated_balance_sheet.csv` | Balanço consolidado |
-| `equity_rollforward.csv` | Movimentação do patrimônio líquido |
-| `consolidated_cash_flow.csv` | Fluxos de caixa consolidados |
-| `ppe_rollforward_usd.csv` | Movimentação do imobilizado |
-| `checks.csv` | Resultado das verificações |
+| `entity_balance_sheet_usd.csv` | Balance sheet of each entity in USD |
+| `entity_income_statement_usd.csv` | Income statement of each entity in USD |
+| `eliminations.csv` | Elimination entries |
+| `consolidated_income_statement.csv` | Consolidated income statement |
+| `consolidated_balance_sheet.csv` | Consolidated balance sheet |
+| `equity_rollforward.csv` | Equity roll-forward |
+| `consolidated_cash_flow.csv` | Consolidated cash flows |
+| `ppe_rollforward_usd.csv` | PP&E roll-forward |
+| `checks.csv` | Check results |
 
-## Padrões de código
+## Code Standards
 
-- Funções pequenas em estilo funcional, sem classes e sem estado global mutável.
-- Apenas biblioteca padrão, `pandas` e `numpy`.
-- Dados lidos somente dos CSVs originais em `data/`. Saldos, taxas e valores de eventos não são fixados no código.
-- O mapeamento de contas para as linhas das demonstrações e as datas de referência estão definidos no código.
+- Small functions in functional style, with no classes and no mutable global state.
+- Standard library, `pandas`, and `numpy` only.
+- Data read only from the original CSVs in `data/`. Balances, rates, and event amounts are not hardcoded in the code.
+- Account mapping to financial statement lines and reference dates are defined in the code.
 
-## Pontos de atenção
+## Points of Attention
 
-- **Verificações:** a aprovação mostra consistência entre os cálculos e os dados de entrada. Não substitui a revisão contábil nem a auditoria.
-- **Empréstimos:** os dados trazem apenas saldos da dívida, por isso captações e amortizações representam a variação líquida de cada entidade.
-- **Informações suplementares:** juros e impostos sobre o lucro pagos aparecem somente no terminal. O valor de juros pagos pressupõe que não há juros provisionados. Confirme no seu checklist de divulgação se é preciso detalhar mais os impostos.
-- **Casos não suportados:** o `turn3.py` interrompe a execução se houver baixas de imobilizado, aportes de capital de acionistas externos ou movimentação do principal do empréstimo intercompany.
+- **Checks:** passing shows consistency between the calculations and the input data. It does not replace accounting review or audit.
+- **Loans:** the data contains only debt balances, so proceeds and repayments represent each entity's net change.
+- **Supplemental information:** interest and income taxes paid appear only in the terminal. The interest paid amount assumes there is no accrued interest. Confirm in your disclosure checklist whether further tax breakdown is needed.
+- **Unsupported cases:** `turn3.py` halts execution if there are PP&E disposals, capital contributions from external shareholders, or changes in intercompany loan principal.

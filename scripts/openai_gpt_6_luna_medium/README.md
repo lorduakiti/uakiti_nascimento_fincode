@@ -1,22 +1,22 @@
-# Meridian Table Foods — Consolidação FY2025
+# Meridian Table Foods — FY2025 Consolidation
 
-## Objetivo
+## Objective
 
-Este projeto reúne um programa Python para tradução cambial e consolidação das demonstrações financeiras do grupo Meridian Table Foods no exercício encerrado em 31 de dezembro de 2025, em USD, sob US GAAP.
+This project contains a Python program for foreign currency translation and consolidation of the financial statements of the Meridian Table Foods group for the fiscal year ended December 31, 2025, in USD, under US GAAP.
 
-## O que foi implementado
+## What was implemented
 
-O programa `turn3.py` reúne as etapas desenvolvidas anteriormente:
+The `turn3.py` program brings together the previously developed stages:
 
-1. **Tradução das entidades (ASC 830-30):** converte os balancetes locais para USD pelo método da taxa corrente, utilizando taxas de fechamento para ativos e passivos, taxa média para contas de resultado e taxas históricas/spot para os componentes de patrimônio aplicáveis.
-2. **Consolidação (ASC 810):** agrega as seis entidades integralmente controladas e contempla eliminações de saldos e transações intercompany especificadas, incluindo empréstimo, juros, vendas de mercadorias, dividendos e investimento em subsidiárias.
-3. **Fluxo de caixa consolidado (ASC 230 e ASC 830-230):** prepara a demonstração pelo método indireto, partindo do lucro líquido consolidado e apresentando separadamente o efeito das variações cambiais sobre caixa e equivalentes.
-4. **Movimentação do imobilizado:** apresenta por entidade e para o grupo o custo bruto, a depreciação acumulada e o valor contábil líquido, incluindo a diferença de conversão cambial.
-5. **Controles:** gera verificações de balancetes, balanços, eliminações, fluxo de caixa, patrimônio líquido e imobilizado.
+1. **Entity translation (ASC 830-30):** converts local trial balances into USD using the current-rate method, using closing rates for assets and liabilities, the average rate for income statement accounts, and historical/spot rates for applicable equity components.
+2. **Consolidation (ASC 810):** aggregates the six wholly owned entities and covers eliminations of specified intercompany balances and transactions, including the loan, interest, sales of goods, dividends, and investment in subsidiaries.
+3. **Consolidated cash flows (ASC 230 and ASC 830-230):** prepares the statement using the indirect method, starting from consolidated net income and separately presenting the effect of exchange rate changes on cash and cash equivalents.
+4. **Property, plant, and equipment rollforward:** presents, by entity and for the group, gross cost, accumulated depreciation, and net book value, including the foreign currency translation difference.
+5. **Controls:** generates checks for trial balances, balance sheets, eliminations, cash flows, equity, and property, plant, and equipment.
 
-## Entradas
+## Inputs
 
-O script lê exclusivamente os CSVs originais localizados em `data/`:
+The script reads exclusively the original CSVs located in `data/`:
 
 - `data_entities.csv`
 - `data_chart_of_accounts.csv`
@@ -28,36 +28,36 @@ O script lê exclusivamente os CSVs originais localizados em `data/`:
 - `data_intercompany_transactions.csv`
 - `data_ppe_rollforward_lc.csv`
 
-O script não deve utilizar os arquivos de saída como fonte de entrada.
+The script must not use output files as an input source.
 
-## Execução
+## Execution
 
-Requisitos: Python 3.13 ou posterior, pandas e numpy.
+Requirements: Python 3.13 or later, pandas, and numpy.
 
-Na raiz do projeto, ao lado da pasta `data/`, execute:
+At the project root, alongside the `data/` folder, run:
 
 ```bash
 python turn3.py
 ```
 
-Os arquivos CSV são gravados em `output/turn3/`. O programa também imprime as tabelas e os controles no terminal.
+The CSV files are written to `output/turn3/`. The program also prints the tables and checks to the terminal.
 
-## Saídas
+## Outputs
 
-O programa mantém as saídas das etapas anteriores e acrescenta:
+The program retains the outputs from the previous stages and adds:
 
 - `consolidated_cash_flow.csv`
 - `ppe_rollforward_usd.csv`
 
-As demais saídas incluem balanços e demonstrações de resultado por entidade, eliminações, demonstrações consolidadas, roll-forward do patrimônio líquido e `checks.csv`.
+The remaining outputs include balance sheets and income statements by entity, eliminations, consolidated statements, equity roll-forward, and `checks.csv`.
 
-Valores monetários são apresentados em USD, como números simples, com pelo menos duas casas decimais e sem arredondamento para milhares.
+Monetary amounts are presented in USD as plain numbers, with at least two decimal places and without rounding to thousands.
 
-## Modelo LLM e esforço de raciocínio
+## LLM model and reasoning effort
 
-- **Modelo LLM:** GPT-6.
-- **Configuração de esforço de raciocínio:** não foi disponibilizada no contexto desta conversa; portanto, não é possível afirmar com segurança se foi utilizada uma configuração Instant, Medium, High ou Extra High.
+- **LLM model:** GPT-6.
+- **Reasoning effort setting:** not provided in the context of this conversation; therefore, it is not possible to state with certainty whether an Instant, Medium, High, or Extra High setting was used.
 
-## Observação sobre validação
+## Validation note
 
-Este README descreve o escopo solicitado e a estrutura do programa. A geração do arquivo, por si só, não comprova que os cálculos estejam corretos ou que todos os controles resultem em `PASS`. Antes do uso no fechamento, execute o script com os dados originais, revise os resultados e investigue qualquer controle reprovado.
+This README describes the requested scope and the structure of the program. Generating the file, by itself, does not prove that the calculations are correct or that all checks result in `PASS`. Before using it for the close, run the script with the original data, review the results, and investigate any failed check.

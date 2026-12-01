@@ -1,80 +1,80 @@
-# Meridian Table Foods — Fechamento FY2025
+# Meridian Table Foods — FY2025 Close
 
-Tradução das demonstrações contábeis das seis entidades para dólares
-(ASC 830-30), consolidação do grupo (ASC 810) e montagem do modelo completo
-das três demonstrações — balanço patrimonial, demonstração do resultado e
-demonstração dos fluxos de caixa (ASC 230 / ASC 830-230).
+Translation of the six entities' financial statements into dollars
+(ASC 830-30), group consolidation (ASC 810), and preparation of the complete
+three-statement model — balance sheet, income statement, and
+statement of cash flows (ASC 230 / ASC 830-230).
 
-O projeto foi executado integralmente por um agente de IA (OpenCode), sem
-intervenção manual nos cálculos. Todos os números são derivados dos arquivos
-CSV em `data/`; nenhum saldo, taxa ou evento foi digitado à mão no código.
-
----
-
-## 1. Objetivo
-
-Produzir, a partir dos balanços de verificação (trial balances) das seis
-entidades do grupo, um conjunto de demonstrações consolidadas em USD para o
-exercício encerrado em 2025-12-31, acompanhado de verificações automáticas
-(checks) que comprovam a consistência aritmética e contábil de cada etapa.
-
-As três etapas são cumulativas: `turn2.py` contém tudo o que `turn1.py` faz,
-e `turn3.py` contém tudo o que os dois anteriores fazem. Cada script é
-autossuficiente e não importa os scripts anteriores.
+The project was executed entirely by an AI agent (OpenCode), without
+manual intervention in the calculations. All numbers are derived from the CSV
+files in `data/`; no balance, rate, or event was manually entered into the code.
 
 ---
 
-## 2. Estrutura do projeto
+## 1. Objective
+
+Produce, from the trial balances of the six
+group entities, a set of consolidated statements in USD for the
+fiscal year ended 2025-12-31, accompanied by automated checks
+that prove the arithmetic and accounting consistency of each stage.
+
+The three stages are cumulative: `turn2.py` contains everything `turn1.py` does,
+and `turn3.py` contains everything the previous two do. Each script is
+self-contained and does not import previous scripts.
+
+---
+
+## 2. Project structure
 
 ```
 .
-├── data/                          # entradas originais (nunca sobrescritas)
+├── data/                          # original inputs (never overwritten)
 ├── output/
-│   ├── turn1/                     # saídas da etapa 1
-│   ├── turn2/                     # saídas da etapa 2
-│   └── turn3/                     # saídas da etapa 3 (inclui as anteriores)
-├── turn1.py                       # tradução das entidades para USD
-├── turn2.py                       # consolidação do grupo
-├── turn3.py                       # fluxos de caixa + roll-forward do imobilizado
-├── turn1.md                       # respostas da etapa 1
-├── turn2.md                       # respostas da etapa 2
-├── turn3.md                       # respostas da etapa 3
+│   ├── turn1/                     # stage 1 outputs
+│   ├── turn2/                     # stage 2 outputs
+│   └── turn3/                     # stage 3 outputs (includes previous ones)
+├── turn1.py                       # entity translation to USD
+├── turn2.py                       # group consolidation
+├── turn3.py                       # cash flows + PP&E roll-forward
+├── turn1.md                       # stage 1 responses
+├── turn2.md                       # stage 2 responses
+├── turn3.md                       # stage 3 responses
 └── README.md
 ```
 
-### Entradas (`data/`)
+### Inputs (`data/`)
 
-| Arquivo | Conteúdo |
+| File | Contents |
 |---|---|
-| `data_entities.csv` | seis entidades, moeda funcional e relação de controle |
-| `data_chart_of_accounts.csv` | plano de contas e mapeamento para BP/DRE |
-| `data_trial_balances.csv` | balanços de verificação em moeda local, nas duas datas |
-| `data_fx_rates.csv` | taxas de fechamento, média de 2025 e spot |
-| `data_opening_translated_equity.csv` | patrimônio líquido de abertura já em USD |
-| `data_equity_events.csv` | dividendos e aportes de 2025 |
-| `data_intercompany_balances.csv` | mútuo entre US01 e BR01 nas duas datas |
-| `data_intercompany_transactions.csv` | vendas e juros entre empresas |
-| `data_ppe_rollforward_lc.csv` | roll-forward do imobilizado em moeda local |
+| `data_entities.csv` | six entities, functional currency, and control relationship |
+| `data_chart_of_accounts.csv` | chart of accounts and mapping to BS/IS |
+| `data_trial_balances.csv` | trial balances in local currency, at both dates |
+| `data_fx_rates.csv` | closing, 2025 average, and spot rates |
+| `data_opening_translated_equity.csv` | opening equity already in USD |
+| `data_equity_events.csv` | 2025 dividends and contributions |
+| `data_intercompany_balances.csv` | intercompany loan between US01 and BR01 at both dates |
+| `data_intercompany_transactions.csv` | intercompany sales and interest |
+| `data_ppe_rollforward_lc.csv` | PP&E roll-forward in local currency |
 
 ---
 
-## 3. Etapa 1 — Tradução para USD (`turn1.py`)
+## 3. Stage 1 — Translation to USD (`turn1.py`)
 
-Regras aplicadas (ASC 830-30):
+Rules applied (ASC 830-30):
 
-- **Balanço patrimonial:** ativos e passivos pela taxa de fechamento de cada data.
-- **Demonstração do resultado:** contas de resultado pela taxa média de 2025.
-- **Capital social:** valor histórico em USD, acrescido de aportes de 2025
-  convertidos pela taxa spot da data do evento.
-- **Dividendos:** convertidos pela taxa spot da data do pagamento.
-- **Lucros acumulados:** saldo de abertura em USD + lucro líquido traduzido −
-  dividendos traduzidos.
-- **Ajuste cumulativo de conversão (CTA):** calculado como resíduo, para que o
-  ativo líquido traduzido seja igual ao capital social + lucros acumulados + CTA.
+- **Balance sheet:** assets and liabilities at the closing rate for each date.
+- **Income statement:** income statement accounts at the 2025 average rate.
+- **Share capital:** historical amount in USD, plus 2025 contributions
+  translated at the event-date spot rate.
+- **Dividends:** translated at the payment-date spot rate.
+- **Retained earnings:** opening USD balance + translated net income −
+  translated dividends.
+- **Cumulative translation adjustment (CTA):** calculated as a residual, so that
+  translated net assets equal share capital + retained earnings + CTA.
 
-Taxas utilizadas (USD por unidade de moeda):
+Rates used (USD per unit of currency):
 
-| Moeda | Fechamento 2024-12-31 | Média 2025 | Fechamento 2025-12-31 |
+| Currency | Closing 2024-12-31 | Average 2025 | Closing 2025-12-31 |
 |---|---:|---:|---:|
 | USD | 1,000000 | 1,000000 | 1,000000 |
 | GBP | 1,250000 | 1,300000 | 1,340000 |
@@ -82,139 +82,140 @@ Taxas utilizadas (USD por unidade de moeda):
 | BRL | 0,160000 | 0,163840 | 0,156250 |
 | JPY | 0,006400 | 0,006700 | 0,006500 |
 
-O único aporte de 2025 foi de BRL 60.000.000 para a BR01 em 2025-06-30, à taxa
-spot de 0,17, ou USD 10.200.000. Ele eleva o capital social da BR01 de USD
-100.000.000 para USD 110.200.000 e o investimento da US01 de USD 496.000.000
-para USD 506.200.000.
+The only 2025 capital contribution was BRL 60.000.000 to BR01 on 2025-06-30, at
+the spot rate of 0,17, or USD 10.200.000. It increases BR01's share capital from
+USD 100.000.000 to USD 110.200.000 and US01's investment from USD 496.000.000
+to USD 506.200.000.
 
-Lucro líquido de 2025 por entidade (USD): US01 183.640.000,00; UK01
+2025 net income by entity (USD): US01 183.640.000,00; UK01
 34.125.000,00; DE01 22.946.000,00; FR01 20.625.000,00; BR01 9.525.120,00;
 JP01 12.240.900,00.
 
 ---
 
-## 4. Etapa 2 — Consolidação (`turn2.py`)
+## 4. Stage 2 — Consolidation (`turn2.py`)
 
-As seis entidades são consolidadas e os saldos intragrupo são eliminados:
+The six entities are consolidated and intragroup balances are eliminated:
 
-| Eliminação | 2024-12-31 | 2025-12-31 |
+| Elimination | 2024-12-31 | 2025-12-31 |
 |---|---:|---:|
-| Mútuo US01 → BR01 | 50.000.000,00 | 50.000.000,00 |
-| Juros intragrupo US01 → BR01 | — | 4.000.000,00 |
-| Vendas intragrupo US01 → DE01 | — | 66.000.000,00 |
-| Vendas intragrupo US01 → FR01 | — | 44.000.000,00 |
-| Dividendos UK01 → US01 | — | 27.400.000,00 |
-| Dividendos JP01 → US01 | — | 10.880.000,00 |
-| Investimento x capital social das controladas | 496.000.000,00 | 506.200.000,00 |
+| Intercompany loan US01 → BR01 | 50.000.000,00 | 50.000.000,00 |
+| Intragroup interest US01 → BR01 | — | 4.000.000,00 |
+| Intragroup sales US01 → DE01 | — | 66.000.000,00 |
+| Intragroup sales US01 → FR01 | — | 44.000.000,00 |
+| Dividends UK01 → US01 | — | 27.400.000,00 |
+| Dividends JP01 → US01 | — | 10.880.000,00 |
+| Investment vs. subsidiaries' share capital | 496.000.000,00 | 506.200.000,00 |
 
-Convenção adotada em `eliminations.csv`: os lançamentos usam sinais de diário
-(débito positivo, crédito negativo), de modo que **cada lançamento nomeado
-fecha em zero**. As demonstrações consolidadas usam a apresentação da etapa 1
-(ativos, passivos e PL positivos; CTA devedor negativo; receitas positivas e
-despesas negativas).
+Convention adopted in `eliminations.csv`: entries use journal signs
+(debit positive, credit negative), so that **each named entry
+nets to zero**. The consolidated statements use the presentation from stage 1
+(assets, liabilities, and equity positive; debit CTA negative; revenues positive
+and expenses negative).
 
-Resultados consolidados de 2025:
+Consolidated results for 2025:
 
-| Linha | USD |
+| Line item | USD |
 |---|---:|
-| Receita | 2.894.144.000,00 |
-| Custo dos produtos vendidos | −1.805.900.800,00 |
-| Despesas com vendas, gerais e administrativas | −592.402.000,00 |
-| Despesa de depreciação | −138.790.400,00 |
-| Despesa financeira | −34.123.000,00 |
-| Variação cambial de transações | −1.228.800,00 |
-| Imposto de renda | −76.876.980,00 |
-| **Lucro líquido** | **244.822.020,00** |
+| Revenue | 2.894.144.000,00 |
+| Cost of goods sold | −1.805.900.800,00 |
+| Selling general and administrative expenses | −592.402.000,00 |
+| Depreciation expense | −138.790.400,00 |
+| Interest expense | −34.123.000,00 |
+| Foreign exchange transaction gain (loss) | −1.228.800,00 |
+| Income tax expense | −76.876.980,00 |
+| **Net income** | **244.822.020,00** |
 
-Balanço consolidado:
+Consolidated balance sheet:
 
-| Linha | 2024-12-31 | 2025-12-31 |
+| Line item | 2024-12-31 | 2025-12-31 |
 |---|---:|---:|
-| Caixa e equivalentes | 332.720.000,00 | 385.698.837,30 |
-| Contas a receber | 332.550.000,00 | 372.705.000,00 |
-| Estoques | 281.000.000,00 | 311.358.750,00 |
-| Imobilizado líquido | 1.143.200.000,00 | 1.223.347.500,00 |
-| **Ativo total** | **2.089.470.000,00** | **2.293.110.087,30** |
-| Fornecedores | 259.980.000,00 | 281.737.500,00 |
-| Impostos a pagar | 39.770.000,00 | 44.750.000,00 |
-| Dívida de longo prazo | 721.600.000,00 | 676.700.000,00 |
-| **Passivo total** | **1.021.350.000,00** | **1.003.187.500,00** |
-| Capital social | 400.000.000,00 | 400.000.000,00 |
-| Lucros acumulados | 813.000.000,00 | 977.822.020,00 |
-| Ajustes acumulados de conversão (AOCI) | −144.880.000,00 | −87.899.432,70 |
-| **Patrimônio líquido** | **1.068.120.000,00** | **1.289.922.587,30** |
+| Cash and cash equivalents | 332.720.000,00 | 385.698.837,30 |
+| Trade receivables | 332.550.000,00 | 372.705.000,00 |
+| Inventories | 281.000.000,00 | 311.358.750,00 |
+| Property plant and equipment - net | 1.143.200.000,00 | 1.223.347.500,00 |
+| **Total assets** | **2.089.470.000,00** | **2.293.110.087,30** |
+| Trade payables | 259.980.000,00 | 281.737.500,00 |
+| Income taxes payable | 39.770.000,00 | 44.750.000,00 |
+| Long-term debt | 721.600.000,00 | 676.700.000,00 |
+| **Total liabilities** | **1.021.350.000,00** | **1.003.187.500,00** |
+| Share capital | 400.000.000,00 | 400.000.000,00 |
+| Retained earnings | 813.000.000,00 | 977.822.020,00 |
+| Accumulated other comprehensive income (AOCI) | −144.880.000,00 | −87.899.432,70 |
+| **Total equity** | **1.068.120.000,00** | **1.289.922.587,30** |
 
-O capital social consolidado permanece em USD 400.000.000 porque o capital das
-controladas é eliminado contra o investimento da US01. O aporte de 2025 na BR01
-é intragrupo e, portanto, não altera o capital consolidado; seu efeito cambial
-fica em AOCI.
+Consolidated share capital remains at USD 400.000.000 because the
+subsidiaries' share capital is eliminated against US01's investment. The 2025
+contribution to BR01 is intragroup and therefore does not change consolidated
+share capital; its FX effect remains in AOCI.
 
 ---
 
-## 5. Etapa 3 — Modelo das três demonstrações (`turn3.py`)
+## 5. Stage 3 — Three-statement model (`turn3.py`)
 
-### Demonstração dos fluxos de caixa (método indireto)
+### Statement of cash flows (indirect method)
 
-Parte do lucro líquido consolidado e ajusta itens não caixa, variações de
-capital de giro, investimentos e financiamentos. A linha "Efeito das variações
-nas taxas de câmbio sobre caixa e equivalentes" é apurada como o valor que
-reconcilia os fluxos traduzidos com a variação do caixa consolidado, conforme
-ASC 830-230.
+Starts from consolidated net income and adjusts for non-cash items, changes in
+working capital, investing, and financing activities. The line "Effect of
+exchange rate changes on cash and cash equivalents" is computed as the amount
+that reconciles the translated cash flows with the change in consolidated cash,
+per ASC 830-230.
 
-| Seção | Linha | USD |
+| Section | Line item | USD |
 |---|---|---:|
-| Operacional | Lucro líquido | 244.822.020,00 |
-| Operacional | Depreciação | 138.790.400,00 |
-| Operacional | Perda cambial não caixa | 1.228.800,00 |
-| Operacional | Variação de contas a receber | −40.155.000,00 |
-| Operacional | Variação de estoques | −30.358.750,00 |
-| Operacional | Variação de fornecedores | 21.757.500,00 |
-| Operacional | Variação de impostos a pagar | 4.980.000,00 |
-| Operacional | **Caixa líquido das operações** | **341.064.970,00** |
-| Investimento | Aquisições de imobilizado | −176.995.600,00 |
-| Investimento | **Caixa líquido de investimento** | **−176.995.600,00** |
-| Financiamento | Captações | 6.700.000,00 |
-| Financiamento | Amortizações de dívida | −61.000.000,00 |
-| Financiamento | Dividendos pagos a acionistas | −80.000.000,00 |
-| Financiamento | **Caixa líquido de financiamento** | **−134.300.000,00** |
-| Reconciliação | Efeito das variações cambiais | 23.209.467,30 |
-| Reconciliação | **Variação líquida do caixa** | **52.978.837,30** |
-| Reconciliação | Caixa no início do exercício | 332.720.000,00 |
-| Reconciliação | Caixa no fim do exercício | 385.698.837,30 |
+| Operating | Net income | 244.822.020,00 |
+| Operating | Depreciation expense | 138.790.400,00 |
+| Operating | Non-cash foreign exchange loss | 1.228.800,00 |
+| Operating | Change in trade receivables | −40.155.000,00 |
+| Operating | Change in inventories | −30.358.750,00 |
+| Operating | Change in trade payables | 21.757.500,00 |
+| Operating | Change in income taxes payable | 4.980.000,00 |
+| Operating | **Net cash from operating activities** | **341.064.970,00** |
+| Investing | Capital expenditures | −176.995.600,00 |
+| Investing | **Net cash used in investing activities** | **−176.995.600,00** |
+| Financing | Proceeds from borrowings | 6.700.000,00 |
+| Financing | Repayments of long-term debt | −61.000.000,00 |
+| Financing | Dividends paid to shareholders | −80.000.000,00 |
+| Financing | **Net cash from financing activities** | **−134.300.000,00** |
+| Reconciliation | Effect of exchange rate changes | 23.209.467,30 |
+| Reconciliation | **Net change in cash** | **52.978.837,30** |
+| Reconciliation | Cash at beginning of year | 332.720.000,00 |
+| Reconciliation | Cash at end of year | 385.698.837,30 |
 
-### Roll-forward do imobilizado em USD
+### PP&E roll-forward in USD
 
-Produzido por entidade e para o grupo, com custo bruto e depreciação
-acumulada separados, e a diferença de conversão cambial como linha própria.
+Produced by entity and for the group, with gross cost and accumulated
+depreciation separated, and the foreign currency translation difference as its
+own line.
 
-| Linha | Custo bruto | Depreciação acumulada | Valor líquido |
+| Line item | Gross cost | Accumulated depreciation | Net book value |
 |---|---:|---:|---:|
-| Saldo inicial | 1.793.800.000,00 | −650.600.000,00 | 1.143.200.000,00 |
-| Adições | 176.995.600,00 | 0,00 | 176.995.600,00 |
-| Depreciação | 0,00 | −138.790.400,00 | −138.790.400,00 |
-| Diferença de conversão | 66.091.900,00 | −24.149.600,00 | 41.942.300,00 |
-| Saldo final | 2.036.887.500,00 | −813.540.000,00 | 1.223.347.500,00 |
+| Opening balance | 1.793.800.000,00 | −650.600.000,00 | 1.143.200.000,00 |
+| Additions | 176.995.600,00 | 0,00 | 176.995.600,00 |
+| Depreciation | 0,00 | −138.790.400,00 | −138.790.400,00 |
+| Translation difference | 66.091.900,00 | −24.149.600,00 | 41.942.300,00 |
+| Closing balance | 2.036.887.500,00 | −813.540.000,00 | 1.223.347.500,00 |
 
 ---
 
-## 6. Como executar
+## 6. How to run
 
-Requisitos: Python 3.13 ou superior, `pandas` e `numpy`. Nenhuma outra
-dependência é usada (biblioteca padrão + pandas/numpy apenas).
+Requirements: Python 3.13 or higher, `pandas`, and `numpy`. No other
+dependencies are used (standard library + pandas/numpy only).
 
 ```bash
-python turn1.py     # etapa 1 -> output/turn1
-python turn2.py     # etapas 1 e 2 -> output/turn2
-python turn3.py     # etapas 1, 2 e 3 -> output/turn3
+python turn1.py     # stage 1 -> output/turn1
+python turn2.py     # stages 1 and 2 -> output/turn2
+python turn3.py     # stages 1, 2, and 3 -> output/turn3
 ```
 
-Cada script imprime todas as tabelas no terminal, com títulos, seguido da
-tabela de verificações (check, esperado, real, diferença, PASS/FAIL), e grava
-os CSVs na pasta correspondente (criada automaticamente).
+Each script prints all tables to the terminal, with titles, followed by the
+checks table (check, expected, actual, difference, PASS/FAIL), and writes
+the CSVs to the corresponding folder (created automatically).
 
 ---
 
-## 7. Arquivos gerados
+## 7. Generated files
 
 ### `output/turn1/`
 - `entity_balance_sheet_usd.csv`
@@ -231,99 +232,100 @@ os CSVs na pasta correspondente (criada automaticamente).
 - `checks.csv`
 
 ### `output/turn3/`
-- todos os arquivos das etapas 1 e 2
+- all files from stages 1 and 2
 - `consolidated_cash_flow.csv`
 - `ppe_rollforward_usd.csv`
-- `checks.csv` (agregado, com todas as verificações)
+- `checks.csv` (aggregated, with all checks)
 
-Os valores nos CSVs são números simples em USD, com ponto como separador
-decimal e seis casas decimais. Neste README, por ser um texto em português,
-usa-se a convenção brasileira (ponto para milhar e vírgula para decimal).
+Values in the CSVs are plain numbers in USD, with a period as the decimal
+separator and six decimal places. In this README, as originally written in
+Portuguese, the Brazilian convention is used (period for thousands and comma
+for decimal).
 
 ---
 
-## 8. Validações
+## 8. Validations
 
-| Etapa | Verificações | Resultado |
+| Stage | Checks | Result |
 |---|---:|---|
-| Etapa 1 — tradução | 47 | todas PASS |
-| Etapa 2 — consolidação | 95 | todas PASS |
-| Etapa 3 — três demonstrações | 176 | todas PASS |
+| Stage 1 — translation | 47 | all PASS |
+| Stage 2 — consolidation | 95 | all PASS |
+| Stage 3 — three statements | 176 | all PASS |
 
-Cobertura principal:
+Main coverage:
 
-- cada balanço de verificação fecha em zero nas duas datas;
-- cada balanço traduzido fecha (ativo = passivo + PL);
-- o CTA de 2024 concilia com o patrimônio de abertura informado;
-- o roll-forward do imobilizado concilia com o balanço de verificação;
-- cada lançamento de eliminação fecha em zero;
-- o balanço consolidado fecha nas duas datas;
-- abertura e fechamento do roll-forward de PL conciliam com o balanço consolidado;
-- ativo, passivo e capital social consolidados = soma das entidades menos eliminações;
-- caixa inicial + variação líquida = caixa final = caixa do balanço consolidado;
-- operacional + investimento + financiamento + efeito cambial = variação líquida do caixa;
-- o valor líquido do imobilizado de cada entidade e do grupo = imobilizado líquido no balanço;
-- depreciação do grupo = despesa de depreciação da DRE consolidada;
-- aquisições de imobilizado = adições do roll-forward.
+- each trial balance nets to zero at both dates;
+- each translated balance sheet balances (assets = liabilities + equity);
+- 2024 CTA reconciles with the reported opening equity;
+- the PP&E roll-forward reconciles with the trial balance;
+- each elimination entry nets to zero;
+- the consolidated balance sheet balances at both dates;
+- opening and closing balances of the equity roll-forward reconcile with the consolidated balance sheet;
+- consolidated assets, liabilities, and share capital = sum of entities minus eliminations;
+- beginning cash + net change = ending cash = consolidated balance sheet cash;
+- operating + investing + financing + FX effect = net change in cash;
+- net book value of PP&E for each entity and the group = net PP&E on the balance sheet;
+- group depreciation = depreciation expense on the consolidated income statement;
+- capital expenditures = additions in the roll-forward.
 
 ---
 
-## 9. Modelo de LLM e configuração de esforço
+## 9. LLM model and effort setting
 
-O trabalho foi realizado por um agente de codificação em um harness OpenCode,
-com o seguinte modelo e ajuste:
+The work was performed by a coding agent in an OpenCode harness,
+with the following model and configuration:
 
-| Item | Valor |
+| Item | Value |
 |---|---|
-| Modelo | DeepSeek V4.1 Flash |
-| Identificador do modelo | `deepseek/deepseek-v4.1-flash` |
-| Provedor | OpenRouter |
-| Harness / agente | OpenCode, agente `build` |
-| Variante de esforço | `high` (esforço de raciocínio alto) |
+| Model | DeepSeek V4.1 Flash |
+| Model identifier | `deepseek/deepseek-v4.1-flash` |
+| Provider | OpenRouter |
+| Harness / agent | OpenCode, `build` agent |
+| Effort variant | `high` (high reasoning effort) |
 
-A variante **`high`** é a configuração de esforço do modelo: o provedor aloca
-mais orçamento de raciocínio antes de cada resposta, o que foi usado para
-reconciliar a lógica contábil (tradução, eliminações, CTA, roll-forward) e
-para conferir os checks a cada iteração.
+The **`high`** variant is the model's effort setting: the provider allocates
+a larger reasoning budget before each response, which was used to
+reconcile the accounting logic (translation, eliminations, CTA, roll-forward) and
+to verify the checks at every iteration.
 
-Consumo de tokens registrado nesta sessão:
+Token usage recorded in this session:
 
-| Métrica | Tokens |
+| Metric | Tokens |
 |---|---:|
-| Entrada | 397.387 |
-| Saída | 60.341 |
-| Raciocínio | 173.025 |
+| Input | 397.387 |
+| Output | 60.341 |
+| Reasoning | 173.025 |
 
-O agente executou os scripts, inspecionou os CSVs gerados e corrigiu o código
-até que todas as verificações passassem, sem ajuste manual de valores.
-
----
-
-## 10. Premissas e decisões contábeis
-
-- Tradução conforme ASC 830-30, com CTA apresentado como Ajustes Acumulados de
-  Conversão (AOCI) no balanço consolidado.
-- Consolidação conforme ASC 810, com eliminação integral de mútuo, juros,
-  vendas, dividendos e investimento contra o capital social histórico das
-  controladas.
-- Demonstração dos fluxos de caixa pelo método indireto, conforme ASC 230, com
-  o efeito cambial separado conforme ASC 830-230.
-- Dividendos intragrupo são eliminados e não afetam os lucros acumulados
-  consolidados; apenas os dividendos a acionistas externos reduzem o PL.
-- O aporte de capital na controlada é intragrupo: elimina-se na consolidação e
-  seu efeito de conversão aparece em AOCI.
-- Os CSVs de eliminação usam sinais de diário; as demonstrações usam sinais de
-  apresentação.
-- Nenhum arquivo gerado por esta ou por etapas anteriores é usado como entrada:
-  todas as leituras vêm de `data/`.
+The agent ran the scripts, inspected the generated CSVs, and fixed the code
+until all checks passed, without manual adjustment of values.
 
 ---
 
-## 11. Observações
+## 10. Accounting assumptions and decisions
 
-- Os scripts foram validados em Python 3.15 no ambiente de execução e exigem
-  Python 3.13 ou superior.
-- Não é usado `DataFrame.to_markdown()`, para evitar a dependência opcional
-  `tabulate`.
-- Todas as funções têm docstring curta, não há classes nem estado global mutável,
-  e a execução ocorre em `main()` sob `if __name__ == "__main__":`.
+- Translation per ASC 830-30, with CTA presented as Accumulated Other
+  Comprehensive Income (AOCI) on the consolidated balance sheet.
+- Consolidation per ASC 810, with full elimination of the intercompany loan,
+  interest, sales, dividends, and investment against the subsidiaries' historical
+  share capital.
+- Statement of cash flows using the indirect method, per ASC 230, with
+  the foreign exchange effect separated per ASC 830-230.
+- Intragroup dividends are eliminated and do not affect consolidated retained
+  earnings; only dividends to external shareholders reduce equity.
+- The capital contribution to the subsidiary is intragroup: it is eliminated in
+  consolidation and its translation effect appears in AOCI.
+- Elimination CSVs use journal signs; the financial statements use presentation
+  signs.
+- No file generated by this or earlier stages is used as input:
+  all reads come from `data/`.
+
+---
+
+## 11. Notes
+
+- The scripts were validated on Python 3.15 in the execution environment and
+  require Python 3.13 or higher.
+- `DataFrame.to_markdown()` is not used, to avoid the optional `tabulate`
+  dependency.
+- All functions have a short docstring, there are no classes or mutable global
+  state, and execution takes place in `main()` under `if __name__ == "__main__":`.

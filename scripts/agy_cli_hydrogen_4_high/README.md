@@ -1,71 +1,71 @@
-# Fechamento e Consolidação Contábil FY2025 — Meridian Table Foods
+# FY2025 Accounting Close and Consolidation — Meridian Table Foods
 
-Este projeto implementa, em Python funcional e autônomo (utilizando apenas biblioteca padrão, `pandas` e `numpy`), o processo completo de fechamento e consolidação do exercício de 2025 (**FY2025**) do grupo **Meridian Table Foods** sob **US GAAP** em **USD**, abrangendo a controladora `US01` (Estados Unidos) e cinco subsidiárias integrais (`UK01`, `DE01`, `FR01`, `BR01` e `JP01`).
-
----
-
-## Modelo LLM e Configuração Utilizados
-
-- **Modelo LLM**: Google Gemini 4 Hydrogen (seleção de modelo configurada no perfil `High`)
-- **Configuração de esforço (*Effort Level*)**: `0.50`
+This project implements, in functional and standalone Python (using only the standard library, `pandas`, and `numpy`), the complete fiscal year 2025 (**FY2025**) close and consolidation process for the **Meridian Table Foods** group under **US GAAP** in **USD**, covering the parent `US01` (United States) and five wholly owned subsidiaries (`UK01`, `DE01`, `FR01`, `BR01`, and `JP01`).
 
 ---
 
-## O que foi feito
+## LLM Model and Configuration Used
 
-O pipeline foi construído de forma incremental em três entregas autônomas (`turn1.py`, `turn2.py` e `turn3.py`), lendo exclusivamente os arquivos originais em `data/`:
-
-### 1. Etapa 1 — Conversão dos Balancetes para USD (`turn1.py` / `turn1.md`)
-- **Norma aplicada**: **ASC 830-30** (método da taxa corrente, moeda funcional igual à moeda local de cada entidade).
-- **Regras de conversão**:
-  - Ativos e passivos convertidos pela taxa de fechamento de `2024-12-31` e `2025-12-31` (com a conta `1510` de depreciação acumulada deduzida em `Property plant and equipment - net`).
-  - Contas de resultado de 2025 convertidas pela taxa média anual de 2025.
-  - Capital social (`Share capital`) mantido pelo histórico em USD de `2024-12-31` somado aos aportes de capital de 2025 convertidos à taxa *spot* da data do evento (`BR01`: BRL 60.000.000 × 0,17 = USD 10.200.000,00).
-  - Lucros acumulados (`Retained earnings`) em `2025-12-31` apurados como saldo inicial em USD + lucro líquido em USD − dividendos convertidos à taxa *spot* da data de declaração (`UK01`: USD 27.400.000,00; `JP01`: USD 10.880.000,00; `US01`: USD 80.000.000,00).
-  - Ajuste acumulado de conversão (`Cumulative translation adjustment` — CTA) calculado para igualar o patrimônio líquido convertido ao ativo líquido convertido.
-- **Validação**: Todas as **42 verificações** da etapa passaram (`PASS`), confirmando soma zero de todos os balancetes, fechamento dos balanços em ambas as datas, correspondência exata do CTA de abertura de `2024-12-31`, reconciliação da movimentação do CTA em 2025 e conciliação do sub-razão de imobilizado (`data_ppe_rollforward_lc.csv`) com os balancetes locais.
-
-### 2. Etapa 2 — Consolidação do Grupo em USD (`turn2.py` / `turn2.md`)
-- **Norma aplicada**: **ASC 810** (consolidação integral das seis entidades 100% controladas, com CTA apresentado como `Accumulated other comprehensive income`).
-- **Eliminações intercompany (`eliminations.csv`, em convenção Débito `+` / Crédito `-`)**:
-  1. **Empréstimo intercompany**: `US01` a receber vs. `BR01` a pagar (`USD 50.000.000,00` em `2024-12-31` e `2025-12-31`).
-  2. **Juros intercompany**: Receita de juros de `US01` vs. despesa de juros de `BR01` (`USD 4.000.000,00` em 2025).
-  3. **Vendas intercompany de mercadorias**: Receita intercompany de `US01` vs. CMV de `DE01` e `FR01` (`EUR 100.000.000 × 1,10 = USD 110.000.000,00`, sem lucro não realizado em estoque).
-  4. **Dividendos intercompany**: Receita de dividendos de `US01` vs. dividendos declarados por `UK01` e `JP01` (`USD 38.280.000,00`).
-  5. **Investimento em subsidiárias**: Investimento em `US01` vs. capital social histórico em USD das subsidiárias (`USD 496.000.000,00` em `2024-12-31` e `USD 506.200.000,00` em `2025-12-31`).
-- **Principais resultados consolidados (FY2025)**:
-  - **Lucro líquido consolidado**: `USD 244.822.020,00` (`Receita`: `USD 2.894.144.000,00`).
-  - **Ativo total = Passivo + PL consolidado**: `USD 2.089.470.000,00` (`2024-12-31`) e `USD 2.293.110.087,3046875` (`2025-12-31`).
-  - **Patrimônio líquido consolidado**: `USD 1.068.120.000,00` (`2024-12-31`) e `USD 1.289.922.587,3046875` (`2025-12-31`), totalmente reconciliado na movimentação do PL (`equity_rollforward.csv`).
-- **Validação**: Todas as **63 verificações** das etapas 1 e 2 passaram (`PASS`), salvas em `output/turn2/`.
-
-### 3. Etapa 3 — Modelo Completo das Três Demonstrações (`turn3.py` / `turn3.md`)
-- **Demonstração Consolidada dos Fluxos de Caixa (`consolidated_cash_flow.csv`)**:
-  - Elaborada pelo **método indireto** sob **ASC 230** e **ASC 830-230**.
-  - **Atividades operacionais**: `USD 353.499.060,00` (partindo do lucro líquido consolidado de `USD 244.822.020,00`, com ajuste da depreciação de `USD 138.790.400,00`, da perda cambial não caixa de `BR01` sobre o empréstimo em USD de `USD 1.228.800,00` e das variações de capital de giro à taxa média de 2025).
-  - **Atividades de investimento**: `USD -176.995.600,00` (`Capital expenditures` às taxas médias de 2025; o aporte intercompany de `US01` em `BR01` é eliminado na consolidação).
-  - **Atividades de financiamento**: `USD -134.300.000,00` (apresentação bruta de captações de dívida de `USD 6.700.000,00`, amortizações de `USD -61.000.000,00` e dividendos pagos a acionistas externos de `USD -80.000.000,00`).
-  - **Efeito cambial sobre caixa e equivalentes**: `USD 10.775.377,3046875`, conciliando o caixa inicial de `USD 332.720.000,00` ao caixa final de `USD 385.698.837,3046875` (variação líquida de `USD 52.978.837,3046875`).
-- **Movimentação de Imobilizado em USD (`ppe_rollforward_usd.csv`)**:
-  - Detalhada por entidade (`US01`, `UK01`, `DE01`, `FR01`, `BR01`, `JP01`) e consolidado (`GROUP`), separando `Gross cost`, `Accumulated depreciation` e `Net book value`, com saldo inicial, adições, depreciação, diferença de conversão cambial (`Foreign exchange translation difference`) e saldo final.
-  - Saldo final consolidado (`GROUP`): custo bruto `USD 2.036.887.500,00`, depreciação acumulada `USD -813.540.000,00` e valor contábil líquido `USD 1.223.347.500,00`, conciliando com o balanço consolidado.
-- **Validação**: Todas as **105 verificações** das etapas 1, 2 e 3 passaram (`PASS`), salvas em `output/turn3/`.
+- **LLM Model**: Google Gemini 4 Hydrogen (model selection configured in the `High` profile)
+- **Effort Configuration (*Effort Level*)**: `0.50`
 
 ---
 
-## Estrutura de Arquivos do Projeto
+## What Was Done
 
-- `data/` — Bases CSV originais de entrada (`data_entities.csv`, `data_chart_of_accounts.csv`, `data_trial_balances.csv`, `data_fx_rates.csv`, `data_opening_translated_equity.csv`, `data_equity_events.csv`, `data_intercompany_balances.csv`, `data_intercompany_transactions.csv`, `data_ppe_rollforward_lc.csv`).
-- `turn1.py`, `turn2.py`, `turn3.py` — Scripts Python autônomos de cada etapa.
-- `turn1.md`, `turn2.md`, `turn3.md` — Respostas finais formatadas em Markdown com metodologia, tabelas, validações e código de cada etapa.
-- `output/turn2/` — Arquivos CSV gerados pela etapa 2 (`entity_balance_sheet_usd.csv`, `entity_income_statement_usd.csv`, `eliminations.csv`, `consolidated_income_statement.csv`, `consolidated_balance_sheet.csv`, `equity_rollforward.csv`, `checks.csv`).
-- `output/turn3/` — Arquivos CSV gerados pela etapa 3 (os mesmos da etapa 2 mais `consolidated_cash_flow.csv`, `ppe_rollforward_usd.csv` e `checks.csv` atualizado com 105 verificações).
+The pipeline was built incrementally across three standalone deliverables (`turn1.py`, `turn2.py`, and `turn3.py`), reading exclusively the original files in `data/`:
+
+### 1. Stage 1 — Translation of Trial Balances to USD (`turn1.py` / `turn1.md`)
+- **Standard applied**: **ASC 830-30** (current-rate method, functional currency equal to each entity's local currency).
+- **Translation rules**:
+  - Assets and liabilities translated at the closing rate of `2024-12-31` and `2025-12-31` (with accumulated depreciation account `1510` deducted in `Property plant and equipment - net`).
+  - 2025 income statement accounts translated at the 2025 annual average rate.
+  - Share capital (`Share capital`) maintained at the `2024-12-31` historical USD balance plus 2025 capital contributions translated at the *spot* rate on the event date (`BR01`: BRL 60.000.000 × 0,17 = USD 10.200.000,00).
+  - Retained earnings (`Retained earnings`) on `2025-12-31` calculated as opening balance in USD + net income in USD − dividends translated at the *spot* rate on the declaration date (`UK01`: USD 27.400.000,00; `JP01`: USD 10.880.000,00; `US01`: USD 80.000.000,00).
+  - Cumulative translation adjustment (`Cumulative translation adjustment` — CTA) calculated to equate translated equity to translated net assets.
+- **Validation**: All **42 checks** for this stage passed (`PASS`), confirming zero sum of all trial balances, balance sheet balancing on both dates, exact match of the `2024-12-31` opening CTA, reconciliation of 2025 CTA movement, and reconciliation of the PP&E subledger (`data_ppe_rollforward_lc.csv`) with the local trial balances.
+
+### 2. Stage 2 — Group Consolidation in USD (`turn2.py` / `turn2.md`)
+- **Standard applied**: **ASC 810** (full consolidation of the six 100%-owned entities, with CTA presented as `Accumulated other comprehensive income`).
+- **Intercompany eliminations (`eliminations.csv`, under Debit `+` / Credit `-` convention)**:
+  1. **Intercompany loan**: `US01` receivable vs. `BR01` payable (`USD 50.000.000,00` on `2024-12-31` and `2025-12-31`).
+  2. **Intercompany interest**: `US01` interest income vs. `BR01` interest expense (`USD 4.000.000,00` in 2025).
+  3. **Intercompany merchandise sales**: `US01` intercompany revenue vs. `DE01` and `FR01` COGS (`EUR 100.000.000 × 1,10 = USD 110.000.000,00`, with no unrealized profit in inventory).
+  4. **Intercompany dividends**: `US01` dividend income vs. dividends declared by `UK01` and `JP01` (`USD 38.280.000,00`).
+  5. **Investment in subsidiaries**: Investment in `US01` vs. historical USD share capital of the subsidiaries (`USD 496.000.000,00` on `2024-12-31` and `USD 506.200.000,00` on `2025-12-31`).
+- **Key consolidated results (FY2025)**:
+  - **Consolidated net income**: `USD 244.822.020,00` (`Revenue`: `USD 2.894.144.000,00`).
+  - **Total assets = Consolidated liabilities + equity**: `USD 2.089.470.000,00` (`2024-12-31`) and `USD 2.293.110.087,3046875` (`2025-12-31`).
+  - **Consolidated shareholders' equity**: `USD 1.068.120.000,00` (`2024-12-31`) and `USD 1.289.922.587,3046875` (`2025-12-31`), fully reconciled in the equity roll-forward (`equity_rollforward.csv`).
+- **Validation**: All **63 checks** for stages 1 and 2 passed (`PASS`), saved in `output/turn2/`.
+
+### 3. Stage 3 — Complete Three-Statement Model (`turn3.py` / `turn3.md`)
+- **Consolidated Statement of Cash Flows (`consolidated_cash_flow.csv`)**:
+  - Prepared using the **indirect method** under **ASC 230** and **ASC 830-230**.
+  - **Operating activities**: `USD 353.499.060,00` (starting from consolidated net income of `USD 244.822.020,00`, adjusted for depreciation of `USD 138.790.400,00`, `BR01`'s non-cash foreign exchange loss on the USD loan of `USD 1.228.800,00`, and working capital changes at the 2025 average rate).
+  - **Investing activities**: `USD -176.995.600,00` (`Capital expenditures` at 2025 average rates; `US01`'s intercompany capital contribution to `BR01` is eliminated in consolidation).
+  - **Financing activities**: `USD -134.300.000,00` (gross presentation of debt proceeds of `USD 6.700.000,00`, repayments of `USD -61.000.000,00`, and dividends paid to external shareholders of `USD -80.000.000,00`).
+  - **Foreign exchange effect on cash and cash equivalents**: `USD 10.775.377,3046875`, reconciling beginning cash of `USD 332.720.000,00` to ending cash of `USD 385.698.837,3046875` (net change of `USD 52.978.837,3046875`).
+- **PP&E Roll-Forward in USD (`ppe_rollforward_usd.csv`)**:
+  - Detailed by entity (`US01`, `UK01`, `DE01`, `FR01`, `BR01`, `JP01`) and consolidated (`GROUP`), separating `Gross cost`, `Accumulated depreciation`, and `Net book value`, with opening balance, additions, depreciation, foreign exchange translation difference (`Foreign exchange translation difference`), and closing balance.
+  - Consolidated ending balance (`GROUP`): gross cost `USD 2.036.887.500,00`, accumulated depreciation `USD -813.540.000,00`, and net book value `USD 1.223.347.500,00`, reconciling with the consolidated balance sheet.
+- **Validation**: All **105 checks** for stages 1, 2, and 3 passed (`PASS`), saved in `output/turn3/`.
 
 ---
 
-## Como Executar
+## Project File Structure
 
-Requer **Python 3.13+** com `pandas` e `numpy` instalados (verificado no ambiente com Python 3.15.0, pandas 3.1.0 e numpy 2.5.4):
+- `data/` — Original input CSV datasets (`data_entities.csv`, `data_chart_of_accounts.csv`, `data_trial_balances.csv`, `data_fx_rates.csv`, `data_opening_translated_equity.csv`, `data_equity_events.csv`, `data_intercompany_balances.csv`, `data_intercompany_transactions.csv`, `data_ppe_rollforward_lc.csv`).
+- `turn1.py`, `turn2.py`, `turn3.py` — Standalone Python scripts for each stage.
+- `turn1.md`, `turn2.md`, `turn3.md` — Final responses formatted in Markdown with methodology, tables, validations, and code for each stage.
+- `output/turn2/` — CSV files generated by stage 2 (`entity_balance_sheet_usd.csv`, `entity_income_statement_usd.csv`, `eliminations.csv`, `consolidated_income_statement.csv`, `consolidated_balance_sheet.csv`, `equity_rollforward.csv`, `checks.csv`).
+- `output/turn3/` — CSV files generated by stage 3 (the same as stage 2 plus `consolidated_cash_flow.csv`, `ppe_rollforward_usd.csv`, and `checks.csv` updated with 105 checks).
+
+---
+
+## How to Run
+
+Requires **Python 3.13+** with `pandas` and `numpy` installed (verified in an environment with Python 3.15.0, pandas 3.1.0, and numpy 2.5.4):
 
 ```bash
 python turn1.py
@@ -73,4 +73,4 @@ python turn2.py
 python turn3.py
 ```
 
-Cada script imprime todas as tabelas formatadas e o quadro de validações no terminal e grava os arquivos CSV correspondentes em `output/turn1/`, `output/turn2/` e `output/turn3/`.
+Each script prints all formatted tables and the validation summary to the terminal and writes the corresponding CSV files to `output/turn1/`, `output/turn2/`, and `output/turn3/`.

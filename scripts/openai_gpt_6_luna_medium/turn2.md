@@ -1,12 +1,12 @@
-Baixar turn2.py
+Download turn2.py
 
-**Atenção:** a execução de teste identificou divergências nos lançamentos de eliminação e no balanço consolidado. Portanto, esta versão ainda não atende integralmente aos requisitos de validação e não deve ser utilizada para fechar as demonstrações financeiras.
+**Attention:** the test run identified discrepancies in the elimination entries and the consolidated balance sheet. Therefore, this version does not yet fully meet the validation requirements and must not be used to close the financial statements.
 
-A próxima correção precisa assegurar que:
+The next fix needs to ensure that:
 
-- Cada eliminação seja contabilmente equilibrada, com os sinais corretos.
-- A eliminação do investimento corresponda ao capital histórico das subsidiárias.
-- Os saldos do empréstimo intercompany sejam eliminados dos dois lados.
-- O balanço consolidado feche sem diferenças e os controles de validação apresentem `PASS`.
+- Each elimination balances in accounting terms, with the correct signs.
+- The investment elimination matches the historical share capital of the subsidiaries.
+- The intercompany loan balances are eliminated on both sides.
+- The consolidated balance sheet balances with no differences and the validation checks show `PASS`.
 
-Não considero o arquivo entregue uma versão final validada.
+I do not consider the delivered file a validated final version.
