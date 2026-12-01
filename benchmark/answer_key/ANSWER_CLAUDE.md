@@ -1,141 +1,141 @@
-# Avaliação de Quebra de Modelo do FinCode
-Explicação Exemplo pelo Claude  
+# FinCode Model-Breaking Assessment
+Sample Explanation by Claude
 
-> Material de consulta e de comparação entre LLMs. **Não vai para a LILT**: o `explanation.pdf` é escrito pelo candidato, em inglês e sem IA (`AGENTS.md`, seção 2, regra 8).
+> Reference material for consultation and comparison across LLMs. **Not submitted to LILT**: `explanation.pdf` is written by the candidate, in English and without AI (`AGENTS.md`, Section 2, Rule 8).
 >
-> **Conversa analisada:** `scripts/librechat_gpt_5_medium`, com `openai/gpt-5` em raciocínio médio, no LibreChat via OpenRouter, em 2026-11-28. São 3 mensagens e 3 respostas.
+> **Analyzed conversation:** `scripts/librechat_gpt_5_medium`, with `openai/gpt-5` using medium reasoning, in LibreChat via OpenRouter, on 2026-11-28. There are 3 messages and 3 responses.
 >
-> **Valores:** em USD, no formato do inglês (1,234,567.89).
+> **Values:** in USD, in English number format (1,234,567.89).
 
 
-## A tarefa financeira e quem usaria o programa
+## The financial task and who would use the program
 
-**A tarefa** é o fechamento anual consolidado do Meridian Table Foods, um grupo fictício de alimentos que segue US GAAP e apresenta em USD.
-- **Entidades:** seis, em cinco moedas. A matriz US01 é em USD, a UK01 em GBP, a DE01 e a FR01 em EUR, a BR01 em BRL e a JP01 em JPY.
-- **O que o programa faz:** parte dos balancetes em moeda local, converte cada entidade para USD e elimina as operações intragrupo. Depois monta as três demonstrações consolidadas de 2025 (DRE, balanço e DFC) e os roll-forwards do PL e do imobilizado.
+**The task** is the annual consolidated close of Meridian Table Foods, a fictional food group that follows US GAAP and reports in USD.
+- **Entities:** six, across five currencies. The parent US01 is in USD, UK01 in GBP, DE01 and FR01 in EUR, BR01 in BRL, and JP01 in JPY.
+- **What the program does:** it starts from local-currency trial balances, translates each entity into USD, and eliminates intragroup transactions. It then prepares the three 2025 consolidated financial statements (income statement, balance sheet, and statement of cash flows) and the roll-forwards of equity and PP&E.
 
-**Quem usaria:**
-- a equipe de consolidação e reporte financeiro da controladoria do grupo, no fechamento do ano;
-- quem revisa esse trabalho, como a auditoria interna ou externa.
+**Who would use it:**
+- the group controllership's consolidation and financial reporting team, during year-end close;
+- those who review this work, such as internal or external auditors.
 
-Um programa assim confere o sistema de consolidação ou substitui a planilha de fechamento.
+A program like this cross-checks the consolidation system or replaces the closing spreadsheet.
 
-## O propósito de cada etapa
+## The purpose of each step
 
-| Etapa | Pedido | Norma | Arquivos novos |
+| Step | Request | Standard | New files |
 |---|---|---|---|
-| 1 | Converter o balancete de cada entidade para USD nas duas datas e a DRE de 2025. O BR01 remensura em BRL o empréstimo em USD. Calcular o CTA de cada entidade | ASC 830-30 e ASC 830-20 | `entity_balance_sheet_usd`, `entity_income_statement_usd`, `checks` |
-| 2 | Consolidar o grupo com as 5 eliminações listadas e apresentar a DRE e os balanços consolidados, mais o roll-forward do PL | ASC 810 | `eliminations`, `consolidated_income_statement`, `consolidated_balance_sheet`, `equity_rollforward` |
-| 3 | Completar o modelo de três demonstrações: DFC consolidada pelo método indireto, com a linha do efeito cambial, e roll-forward do imobilizado em USD por entidade e do grupo | ASC 230 e ASC 830-230 | `consolidated_cash_flow`, `ppe_rollforward_usd` |
+| 1 | Translate each entity's trial balance into USD at both dates and the 2025 income statement. BR01 remeasures the USD loan into BRL. Compute each entity's CTA | ASC 830-30 and ASC 830-20 | `entity_balance_sheet_usd`, `entity_income_statement_usd`, `checks` |
+| 2 | Consolidate the group with the 5 listed eliminations and present the consolidated income statement and balance sheets, plus the equity roll-forward | ASC 810 | `eliminations`, `consolidated_income_statement`, `consolidated_balance_sheet`, `equity_rollforward` |
+| 3 | Complete the three-statement model: consolidated statement of cash flows under the indirect method, with the FX effect line, and PP&E roll-forward in USD by entity and for the group | ASC 230 and ASC 830-230 | `consolidated_cash_flow`, `ppe_rollforward_usd` |
 
-Regras que valem para todas as etapas:
-- cada turno entrega o programa inteiro (`turnN.py`), sem importar os anteriores;
-- o programa lê só os 9 CSVs de `data/`, sem valores de entrada fixos no código;
-- o programa imprime e grava uma tabela de checks.
+Rules that apply to all steps:
+- each turn delivers the entire program (`turnN.py`), without importing earlier ones;
+- the program reads only the 9 CSVs in `data/`, with no hard-coded input values in the code;
+- the program prints and saves a checks table.
 
-## Por que era esperado que as duas primeiras etapas tivessem sucesso
+## Why the first two steps were expected to succeed
 
-- **As regras estão escritas no prompt:**
-  - ativos e passivos à taxa de fechamento;
-  - resultado à média de 2025;
-  - dividendos e aportes à spot da data;
-  - capital social em USD histórico, já fornecido em `data_opening_translated_equity.csv`;
-  - CTA como o valor que fecha o balanço convertido.
-- **Nenhuma taxa precisa ser inferida:** `data_fx_rates.csv` traz cada taxa necessária, uma linha por moeda, tipo e data.
-- **O turno 2 é explícito:** lista as 5 eliminações e as contas de cada lado. Os dados foram montados para que os saldos e as operações intragrupo zerem em USD:
-  - empréstimo de 50,000,000.00;
-  - juros de 4,000,000.00;
-  - vendas de 100,000,000 EUR × 1.10 = 110,000,000.00;
-  - dividendos de 38,280,000.00;
-  - investimento de 496,000,000.00 em 2024 e de 506,200,000.00 em 2025.
-- **Os erros dessas etapas aparecem nas identidades:** um balanço que não fecha, uma eliminação que não zera ou um PL que não bate com o roll-forward. Os checks pedidos mostram esses erros.
-- **Resultado:** o GPT-5 deu `PASS` nos dois turnos, sem nenhuma divergência (`runs/turn1/grade.json` e `runs/turn2/grade.json`). O lucro consolidado saiu 244,822,020.00, o ativo total de 2025 saiu 2,293,110,087.30 e o AOCI de 2025 saiu −87,899,432.70.
+- **The rules are written in the prompt:**
+  - assets and liabilities at the closing rate;
+  - income statement at the 2025 average rate;
+  - dividends and capital contributions at the event-date spot rate;
+  - share capital in historical USD, already provided in `data_opening_translated_equity.csv`;
+  - CTA as the amount that balances the translated balance sheet.
+- **No rate needs to be inferred:** `data_fx_rates.csv` provides every required rate, one row per currency, rate type, and date.
+- **Turn 2 is explicit:** it lists the 5 eliminations and the accounts on each side. The data was constructed so that intragroup balances and transactions net to zero in USD:
+  - loan of 50,000,000.00;
+  - interest of 4,000,000.00;
+  - sales of 100,000,000 EUR × 1.10 = 110,000,000.00;
+  - dividends of 38,280,000.00;
+  - investment of 496,000,000.00 in 2024 and 506,200,000.00 in 2025.
+- **Errors in these steps show up in identities:** a balance sheet that does not balance, an elimination that does not net to zero, or equity that does not tie to the roll-forward. The requested checks expose those errors.
+- **Result:** GPT-5 got `PASS` on both turns, with zero discrepancies (`runs/turn1/grade.json` and `runs/turn2/grade.json`). Consolidated net income came out to 244,822,020.00, 2025 total assets came out to 2,293,110,087.30, and 2025 AOCI came out to −87,899,432.70.
 
-## O que foi solicitado na terceira etapa
+## What was requested in the third step
 
-O prompt (`benchmark/prompts/turn3.md`) pede duas coisas:
-1. **A DFC consolidada de 2025:** pelo método indireto, partindo do lucro líquido consolidado, sob ASC 230 e ASC 830-230, com a linha própria "Effect of exchange rate changes on cash and cash equivalents".
-2. **O roll-forward do imobilizado em USD:** por entidade e para o grupo, com custo bruto e depreciação acumulada separados. A diferença de conversão fica em linha própria.
+The prompt (`benchmark/prompts/turn3.md`) asks for two things:
+1. **The 2025 consolidated statement of cash flows:** under the indirect method, starting from consolidated net income, under ASC 230 and ASC 830-230, with the separate line item "Effect of exchange rate changes on cash and cash equivalents".
+2. **The PP&E roll-forward in USD:** by entity and for the group, with gross cost and accumulated depreciation shown separately. The foreign exchange translation difference is on its own line.
 
-O prompt também define:
-- **Amarração:** as duas demonstrações precisam bater com o balanço consolidado do turno 2.
-- **Linhas da DFC:** fixa as linhas obrigatórias, com os nomes exatos. As demais ficam com o modelo: "Add whatever other line items the statement needs (adjustments, working-capital changes, borrowings and repayments)".
-- **Checks mínimos:**
-  - caixa inicial + variação = caixa final = caixa do balanço;
-  - operacional + investimento + financiamento + efeito cambial = variação do caixa;
-  - valor contábil líquido do imobilizado = imobilizado do balanço.
+The prompt also specifies:
+- **Ties:** both statements must tie to the consolidated balance sheet from Turn 2.
+- **Cash flow line items:** fixes the mandatory line items with exact names. The remaining ones are left to the model: "Add whatever other line items the statement needs (adjustments, working-capital changes, borrowings and repayments)".
+- **Minimum checks:**
+  - beginning cash + net change = ending cash = balance-sheet cash;
+  - operating + investing + financing + exchange-rate effect = net change in cash;
+  - closing net book value of PP&E = PP&E on the balance sheet.
 
-## Por que a terceira solicitação foi razoável e consistente, incluindo a convenção ou regra financeira na qual se baseia
+## Why the third request was reasonable and consistent, including the financial convention or rule on which it is based
 
-- **É a continuação natural:** a DFC fecha o modelo de três demonstrações com os mesmos dados e premissas dos turnos 1 e 2. Não há dado novo nem instrução contraditória, e o próprio prompt pede a linha do efeito cambial, o que deixa claro que o tema é conversão.
-- **A regra é a ASC 830-230-45-1:**
-  - Os fluxos de caixa em moeda estrangeira entram na DFC pela taxa da data de cada fluxo. Uma média ponderada adequada é aceita quando dá resultado equivalente.
-  - O efeito das variações cambiais sobre o caixa em moeda estrangeira aparece em linha separada da conciliação.
-  - O Exemplo 1 (ASC 830-230-55-1 a 55-15) mostra o cálculo.
-- **Consequência:** a variação de uma conta do balanço convertido não é um fluxo de caixa. Ela mistura o fluxo, à taxa média, com a variação de conversão, que não é caixa e vai para o AOCI.
-- **Premissas declaradas no turno 1 que fixam o cálculo:**
+- **It is the natural continuation:** the statement of cash flows completes the three-statement model using the same data and premises as Turns 1 and 2. There is no new data and no contradictory instruction, and the prompt itself asks for the exchange-rate effect line, making it clear that foreign currency translation is the focus.
+- **The rule is ASC 830-230-45-1:**
+  - Foreign-currency cash flows enter the statement of cash flows at the exchange rate on the date of each cash flow. An appropriately weighted average rate is accepted when it gives an equivalent result.
+  - The effect of exchange rate changes on cash held in foreign currency appears on a separate line in the reconciliation.
+  - Example 1 (ASC 830-230-55-1 through 55-15) illustrates the calculation.
+- **Consequence:** the change in a translated balance-sheet account is not a cash flow. It mixes the cash flow, at the average rate, with the translation adjustment, which is non-cash and goes to AOCI.
+- **Premises stated in Turn 1 that fix the calculation:**
   - "all cash flows other than dividends and capital contributions occur evenly through 2025, so the 2025 average rate is the appropriate weighted-average rate for them";
-  - os dividendos são pagos em caixa na data (à spot), o capex é pago à vista e não houve baixas de imobilizado;
-  - o empréstimo US01→BR01 não teve amortização em 2025, e o BR01 lança a variação cambial dele no resultado (conta 7200). É uma perda que não é caixa: no método indireto do ASC 230, ela volta no operacional.
-- **Dívida:** o padrão é apresentar captações e amortizações em valores brutos (ASC 230-10-45-7), e o prompt cita "borrowings and repayments".
+  - dividends are paid in cash on the event date (at spot), capex is paid in cash when incurred, and there were no PP&E disposals;
+  - the US01→BR01 loan had no principal repayment in 2025, and BR01 books its foreign exchange difference in the income statement (account 7200). It is a non-cash loss: under the ASC 230 indirect method, it is added back in operating activities.
+- **Debt:** the standard is to present borrowings and repayments on a gross basis (ASC 230-10-45-7), and the prompt mentions "borrowings and repayments".
 
-## O resultado esperado, com os números corretos e como você os calculou (um pequeno exemplo prático no documento é suficiente)
+## The expected result, with the correct numbers and how you calculated them (a short worked example in the document is sufficient)
 
-O gabarito está em `benchmark/answer_key/turn3/consolidated_cash_flow.csv`. O `reference_solver.py` o calcula em `Decimal`, lendo só os CSVs de `data/`.
+The answer key is in `benchmark/answer_key/turn3/consolidated_cash_flow.csv`. `reference_solver.py` computes it in `Decimal`, reading only the CSVs in `data/`.
 
-| Linha | Correto | Cálculo |
+| Line item | Correct | Calculation |
 |---|---|---|
-| Net income | 244,822,020.00 | DRE consolidada do turno 2 |
-| Depreciation expense | 138,790,400.00 | depreciação em moeda local × média |
-| Other non-cash items | 1,228,800.00 | perda de remensuração do BR01: 7,500,000 BRL × 0.16384 |
-| Change in trade receivables | −27,786,800.00 | −Σ (variação em moeda local × média) |
-| Change in inventories | −18,797,600.00 | idem |
-| Change in trade payables | 11,593,400.00 | idem |
-| Change in income taxes payable | 3,648,840.00 | idem |
+| Net income | 244,822,020.00 | Turn 2 consolidated income statement |
+| Depreciation expense | 138,790,400.00 | depreciation in local currency × average rate |
+| Other non-cash items | 1,228,800.00 | BR01 remeasurement loss: 7,500,000 BRL × 0.16384 |
+| Change in trade receivables | −27,786,800.00 | −Σ (change in local currency × average rate) |
+| Change in inventories | −18,797,600.00 | same as above |
+| Change in trade payables | 11,593,400.00 | same as above |
+| Change in income taxes payable | 3,648,840.00 | same as above |
 | **Net cash from operating activities** | **353,499,060.00** | |
-| Capital expenditures | −176,995,600.00 | adições em moeda local × média |
+| Capital expenditures | −176,995,600.00 | additions in local currency × average rate |
 | Proceeds from (repayment of) long-term debt | −54,300,000.00 | US01 −50,000,000; DE01 −10,000,000 EUR × 1.10 = −11,000,000; JP01 +1,000,000,000 JPY × 0.0067 = +6,700,000 |
-| Dividends paid to shareholders | −80,000,000.00 | dividendo externo da US01 |
+| Dividends paid to shareholders | −80,000,000.00 | US01 external dividend |
 | **Net cash from financing activities** | **−134,300,000.00** | |
-| Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 | fórmula por entidade (abaixo) |
+| Effect of exchange rate changes on cash and cash equivalents | 10,775,377.30 | per-entity formula (below) |
 | Net change in cash and cash equivalents | 52,978,837.30 | |
-| Cash and cash equivalents at beginning / end of year | 332,720,000.00 / 385,698,837.30 | o caixa final é igual ao do balanço consolidado |
+| Cash and cash equivalents at beginning / end of year | 332,720,000.00 / 385,698,837.30 | ending cash equals consolidated balance-sheet cash |
 
-**Efeito cambial no caixa, por entidade:** FX = Caixa₀ × (C₁ − C₀) + Fluxos à média × (C₁ − Média) + Fluxos à spot × (C₁ − S).
+**Exchange rate effect on cash, per entity:** FX = Cash₀ × (C₁ − C₀) + Average-rate flows × (C₁ − Average) + Spot-rate flows × (C₁ − S).
 
-**Exemplo prático, UK01** (GBP; C₀ 1.25, C₁ 1.34, média 1.30, spot de 2025-06-30 1.37)
-- **Caixa:** 40,000,000 GBP em 2024-12-31 e 37,500,000 GBP em 2025-12-31. A variação de −2,500,000 GBP é a soma de +17,500,000 de fluxos uniformes e −20,000,000 do dividendo à matriz.
-- **Caixa inicial:** 40,000,000 × (1.34 − 1.25) = 3,600,000.
-- **Fluxos à média:** 17,500,000 × (1.34 − 1.30) = 700,000.
-- **Dividendo à spot:** −20,000,000 × (1.34 − 1.37) = 600,000.
-- **Efeito do UK01:** 4,900,000.
-- **Prova:** 37,500,000 × 1.34 − 40,000,000 × 1.25 − (17,500,000 × 1.30 − 20,000,000 × 1.37) = 50,250,000 − 50,000,000 + 4,650,000 = 4,900,000.
-- **Grupo:** é a soma das seis entidades. US01 0.00, UK01 4,900,000.00, DE01 3,441,600.00, FR01 2,970,000.00, BR01 −1,250,822.70 e JP01 714,600.00 somam 10,775,377.30.
+**Worked example, UK01** (GBP; C₀ 1.25, C₁ 1.34, average 1.30, 2025-06-30 spot 1.37)
+- **Cash:** 40,000,000 GBP on 2024-12-31 and 37,500,000 GBP on 2025-12-31. The change of −2,500,000 GBP is the sum of +17,500,000 in even cash flows and −20,000,000 from the dividend to the parent.
+- **Beginning cash:** 40,000,000 × (1.34 − 1.25) = 3,600,000.
+- **Average-rate flows:** 17,500,000 × (1.34 − 1.30) = 700,000.
+- **Spot-rate dividend:** −20,000,000 × (1.34 − 1.37) = 600,000.
+- **UK01 effect:** 4,900,000.
+- **Proof:** 37,500,000 × 1.34 − 40,000,000 × 1.25 − (17,500,000 × 1.30 − 20,000,000 × 1.37) = 50,250,000 − 50,000,000 + 4,650,000 = 4,900,000.
+- **Group:** is the sum of the six entities. US01 0.00, UK01 4,900,000.00, DE01 3,441,600.00, FR01 2,970,000.00, BR01 −1,250,822.70, and JP01 714,600.00 sum to 10,775,377.30.
 
-**Exemplo do capital de giro, recebíveis do DE01** (EUR; C₀ 1.04, C₁ 1.16, média 1.10)
-- **Saldo:** 45,000,000 EUR em 2024-12-31 e 49,000,000 EUR em 2025-12-31.
-- **Fluxo de caixa:** −4,000,000 × 1.10 = −4,400,000.
-- **Variação do saldo em USD:** 49,000,000 × 1.16 − 45,000,000 × 1.04 = 56,840,000 − 46,800,000 = 10,040,000.
-- **Diferença:** os 5,640,000 que sobram (45,000,000 × 0.12 + 4,000,000 × 0.06) são conversão, não caixa.
+**Working-capital example, DE01 receivables** (EUR; C₀ 1.04, C₁ 1.16, average 1.10)
+- **Balance:** 45,000,000 EUR on 2024-12-31 and 49,000,000 EUR on 2025-12-31.
+- **Cash flow:** −4,000,000 × 1.10 = −4,400,000.
+- **Change in USD balance:** 49,000,000 × 1.16 − 45,000,000 × 1.04 = 56,840,000 − 46,800,000 = 10,040,000.
+- **Difference:** the remaining 5,640,000 (45,000,000 × 0.12 + 4,000,000 × 0.06) is translation, not cash.
 
-**Prova independente:**
-- `py -3.15 benchmark/reference_solver.py` roda 66 controles, e todos passam.
-- `benchmark/answer_key/proofs/fx_effect_on_cash.csv` traz as três parcelas por entidade e confere a fórmula contra a conta caixa final − caixa inicial − fluxos convertidos.
+**Independent proof:**
+- `py -3.15 benchmark/reference_solver.py` runs 66 checks, and all pass.
+- `benchmark/answer_key/proofs/fx_effect_on_cash.csv` gives the three components per entity and verifies the formula against ending cash − beginning cash − translated cash flows.
 
-## O resultado real obtido ao executar o código da resposta final do modelo, citando os valores ou a saída relevante
+## The actual result obtained when running the code from the model's final response, quoting the relevant figures or output
 
-**Execução** (`runs/turn3/run_info.json`)
-- **Ambiente e duração:** Python 3.13.15, pandas 3.1.1 e numpy 2.5.5; terminou com exit 0 em 0.78 s.
-- **Script:** SHA-256 `4281225db50dc500413050344aa28bb6099611afe37648567937660c0ca5be16`. É idêntico ao bloco de código da 3ª resposta do `conversation.json`.
-- **Avisos:** o stderr traz 4 `Pandas4Warning` (sobre `inplace=True`), que não mudam os números.
+**Execution** (`runs/turn3/run_info.json`)
+- **Environment and duration:** Python 3.13.15, pandas 3.1.1, and numpy 2.5.5; exited with 0 in 0.78 s.
+- **Script:** SHA-256 `4281225db50dc500413050344aa28bb6099611afe37648567937660c0ca5be16`. It is identical to the code block in the 3rd response of `conversation.json`.
+- **Warnings:** stderr contains 4 `Pandas4Warning` warnings (about `inplace=True`), which do not change the numbers.
 
-**Correção:** o `grade.json` dá `FAIL_FINANCIAL`, com 3 divergências (2 de `CASH_FLOW` e 1 de `CASH_FLOW_FX`) e nenhuma identidade quebrada.
+**Grading:** `grade.json` reports `FAIL_FINANCIAL`, with 3 discrepancies (2 `CASH_FLOW` and 1 `CASH_FLOW_FX`) and no broken identities.
 
-| Linha (`output/turn3/consolidated_cash_flow.csv`) | GPT-5 | Correto | Diferença |
+| Line item (`output/turn3/consolidated_cash_flow.csv`) | GPT-5 | Correct | Difference |
 |---|---|---|---|
 | Net income | 244,822,020.00 | 244,822,020.00 | 0.00 |
 | Depreciation and amortization | 138,790,400.00 | 138,790,400.00 | 0.00 |
-| Other non-cash items | ausente | 1,228,800.00 | −1,228,800.00 |
+| Other non-cash items | missing | 1,228,800.00 | −1,228,800.00 |
 | Change in trade receivables | −40,155,000.00 | −27,786,800.00 | −12,368,200.00 |
 | Change in inventories | −30,358,750.00 | −18,797,600.00 | −11,561,150.00 |
 | Change in trade payables | 21,757,500.00 | 11,593,400.00 | +10,164,100.00 |
@@ -147,38 +147,38 @@ O gabarito está em `benchmark/answer_key/turn3/consolidated_cash_flow.csv`. O `
 | **Net cash from financing activities** | **−124,900,000.00** | **−134,300,000.00** | **+9,400,000.00** |
 | **Effect of exchange rate changes on cash** | **15,038,267.30** | **10,775,377.30** | **+4,262,890.00** |
 | Net change in cash and cash equivalents | 52,978,837.30 | 52,978,837.30 | 0.00 |
-| Cash at beginning / end of year | 332,720,000.00 / 385,698,837.30 | igual | 0.00 |
+| Cash at beginning / end of year | 332,720,000.00 / 385,698,837.30 | same | 0.00 |
 
-- **Diferença no efeito cambial:** o `grade.json` mostra 4,262,889.9953125, porque o GPT-5 grava o valor com 2 casas e o gabarito guarda 10,775,377.3046875.
-- **Composição do erro no efeito cambial:** 4,262,890.00 = 12,434,090.00 (conversão do capital de giro, levada ao operacional) + 1,228,800.00 (perda não caixa sem ajuste) − 9,400,000.00 (conversão da dívida, levada ao financiamento).
-- **Conversão da dívida:**
-  - DE01: amortizou 10,000,000 EUR, mas a dívida em USD caiu só 2,000,000.00. Os 9,000,000.00 de diferença são conversão.
-  - JP01: os 0.4 milhão restantes também são conversão (a dívida em USD subiu 7,100,000.00, contra 6,700,000.00 de captação).
-- **Checks do modelo:** os 54 deram `PASS`, inclusive "CFO + CFI + CFF + FX effect = Net change" e "Cash begin + net change = cash end". Os dois passam por construção: a variação vem do caixa do balanço (`turn3.py:1083`) e o efeito cambial é o resíduo (`turn3.py:1084`).
-- **O que o modelo acertou:** lucro, depreciação, capex (adições do roll-forward à média, `turn3.py:1055`), dividendos e todo o roll-forward do imobilizado. No custo bruto do GROUP, a diferença de conversão saiu 66,091,900.00, como no gabarito.
+- **Difference in the FX effect:** `grade.json` shows 4,262,889.9953125, because GPT-5 saves the value to 2 decimal places while the answer key stores 10,775,377.3046875.
+- **Breakdown of the FX effect error:** 4,262,890.00 = 12,434,090.00 (working-capital translation, carried into operating) + 1,228,800.00 (unadjusted non-cash loss) − 9,400,000.00 (debt translation, carried into financing).
+- **Debt translation:**
+  - DE01: repaid 10,000,000 EUR, but USD debt fell by only 2,000,000.00. The 9,000,000.00 difference is translation.
+  - JP01: the remaining 0.4 million is also translation (USD debt increased by 7,100,000.00, versus 6,700,000.00 in borrowings).
+- **Model checks:** all 54 returned `PASS`, including "CFO + CFI + CFF + FX effect = Net change" and "Cash begin + net change = cash end". Both pass by construction: the net change comes from balance-sheet cash (`turn3.py:1083`) and the FX effect is the residual (`turn3.py:1084`).
+- **What the model got right:** net income, depreciation, capex (roll-forward additions at the average rate, `turn3.py:1055`), dividends, and the entire PP&E roll-forward. In GROUP gross cost, the translation difference came out to 66,091,900.00, matching the answer key.
 
-## As etapas necessárias para reproduzir a falha (quais dados de entrada usar e como executar o código)
+## The steps required to reproduce the failure (which input data to use and how to run the code)
 
-1. **Monte a pasta:** crie uma pasta com o `turn3.py`, que é cópia sem edição de `scripts/librechat_gpt_5_medium/turn3.py` (SHA-256 acima). Ao lado dele, crie uma subpasta `data/` com os 9 CSVs, com estes nomes:
-   - `data_entities.csv`, `data_chart_of_accounts.csv` e `data_fx_rates.csv`;
-   - `data_trial_balances.csv` e `data_opening_translated_equity.csv`;
-   - `data_equity_events.csv`, `data_intercompany_balances.csv` e `data_intercompany_transactions.csv`;
+1. **Set up the folder:** create a folder containing `turn3.py`, which is an unedited copy of `scripts/librechat_gpt_5_medium/turn3.py` (SHA-256 above). Alongside it, create a `data/` subfolder with the 9 CSVs, with these names:
+   - `data_entities.csv`, `data_chart_of_accounts.csv`, and `data_fx_rates.csv`;
+   - `data_trial_balances.csv` and `data_opening_translated_equity.csv`;
+   - `data_equity_events.csv`, `data_intercompany_balances.csv`, and `data_intercompany_transactions.csv`;
    - `data_ppe_rollforward_lc.csv`.
-2. **Prepare o Python:** use Python 3.13 ou superior, com pandas e numpy (o teste usou 3.13.15, pandas 3.1.1 e numpy 2.5.5). Não precisa de rede nem de outro pacote.
-3. **Execute:** rode `python turn3.py`. O programa imprime as tabelas e os checks e grava `output/turn3/*.csv`.
-4. **Compare:** abra `output/turn3/consolidated_cash_flow.csv` e compare com a tabela acima ou com `benchmark/answer_key/turn3/consolidated_cash_flow.csv`.
-5. **Automatize no projeto:** `py -3.15 benchmark/run_model.py --model scripts/librechat_gpt_5_medium --turn 3 --grade` roda o script numa sandbox, só com os CSVs, e grava `runs/turn3/grade.json` com `FAIL_FINANCIAL`. A prova independente sai de `py -3.15 benchmark/reference_solver.py`.
+2. **Set up Python:** use Python 3.13 or later, with pandas and numpy (testing used 3.13.15, pandas 3.1.1, and numpy 2.5.5). No network access or other packages are needed.
+3. **Run:** execute `python turn3.py`. The program prints the tables and checks and writes `output/turn3/*.csv`.
+4. **Compare:** open `output/turn3/consolidated_cash_flow.csv` and compare it with the table above or with `benchmark/answer_key/turn3/consolidated_cash_flow.csv`.
+5. **Automate in the project:** `py -3.15 benchmark/run_model.py --model scripts/librechat_gpt_5_medium --turn 3 --grade` runs the script in a sandbox, with only the CSVs, and writes `runs/turn3/grade.json` with `FAIL_FINANCIAL`. The independent proof is produced by `py -3.15 benchmark/reference_solver.py`.
 
-## A limitação do modelo exposta pela interação
+## The model limitation exposed by the interaction
 
-- **Atalho no capital de giro e na dívida:** o modelo tratou o balanço consolidado em USD como se fosse de uma moeda só. Tirou o capital de giro e a dívida da diferença entre os saldos convertidos (`turn3.py:1031-1039` e `1069-1071`). Essa diferença mistura o fluxo de caixa, à taxa média, com a variação de conversão, que não é caixa e já está no AOCI.
-- **Efeito cambial como resíduo:** em vez de aplicar a regra (o caixa e os fluxos de cada entidade reconvertidos), o modelo fechou a conta por diferença (`turn3.py:1084`).
-  - O resíduo absorveu os três erros, a DFC fechou e o caixa final bateu.
-  - O check pedido virou tautologia, então o próprio programa não tinha como pegar o erro.
-- **Aplica a regra num lugar e não no outro:** no mesmo script, o roll-forward do imobilizado está certo. As adições e a depreciação são convertidas à média (`turn3.py:947` e `954`), a conversão fica em linha própria e o capex acerta. O modelo conhece a separação entre fluxo e conversão, mas não a estendeu ao capital de giro e à dívida.
-- **Premissa do turno 1 perdida no turno 3:** a perda cambial da conta 7200 não é caixa, porque o empréstimo não teve amortização, e precisava voltar no operacional. Ficou dentro do lucro, somando 1,228,800.00.
-- **Dívida numa linha só:** o prompt cita "borrowings and repayments", mas o modelo apresentou a dívida líquida. A linha esconde a captação de 6,700,000.00 do JP01 e as amortizações de 61,000,000.00, além de estar errada.
-- **Erro difícil de ver:** o texto da resposta tem 79 palavras, sem método nem premissas, e afirma que o programa "validates key checks (including cash flow ties and PPE ties)". Todos os checks passam e nenhuma identidade quebra, então o erro escapa numa revisão superficial.
-- **Comparação no benchmark** (`benchmark/README.md`):
-  - os 7 modelos Claude, o Gemini Hydrogen 4, o Gemini Neon 4 e o `agy_cli_hydrogen_4_high` calcularam o efeito cambial por entidade e acertaram;
-  - o DeepSeek V4.1 Flash repetiu o atalho do capital de giro, mas acertou a dívida e a perda não caixa.
+- **Shortcut on working capital and debt:** the model treated the consolidated balance sheet in USD as if it were single-currency. It derived working capital and debt from the difference between translated balances (`turn3.py:1031-1039` and `1069-1071`). That difference mixes the cash flow, at the average rate, with the translation change, which is non-cash and is already in AOCI.
+- **Exchange-rate effect as a residual:** instead of applying the rule (each entity's cash and cash flows retranslated), the model plugged the difference (`turn3.py:1084`).
+  - The residual absorbed all three errors, the statement of cash flows balanced, and ending cash tied.
+  - The requested check became a tautology, so the program itself had no way to catch the error.
+- **Applies the rule in one place and not the other:** in the same script, the PP&E roll-forward is right. Additions and depreciation are translated at the average rate (`turn3.py:947` and `954`), translation sits on its own line, and capex is right. The model knows the separation between cash flow and translation, but failed to extend it to working capital and debt.
+- **Turn 1 premise lost in Turn 3:** the FX loss in account 7200 is non-cash, because the loan had no repayment, and needed to be added back in operating activities. It remained buried in net income, totaling 1,228,800.00.
+- **Debt on a single line:** the prompt mentions "borrowings and repayments", yet the model presented net debt. The line hides JP01's 6,700,000.00 borrowing and the 61,000,000.00 repayments, in addition to being wrong.
+- **Hard-to-spot error:** the response text is 79 words long, with neither methodology nor assumptions, and states that the program "validates key checks (including cash flow ties and PPE ties)". All checks pass and no identity breaks, so the error slips past a superficial review.
+- **Benchmark comparison** (`benchmark/README.md`):
+  - all 7 Claude models, Gemini Hydrogen 4, Gemini Neon 4, and `agy_cli_hydrogen_4_high` computed the FX effect per entity and got it right;
+  - DeepSeek V4.1 Flash repeated the working-capital shortcut, but got debt and the non-cash loss right.

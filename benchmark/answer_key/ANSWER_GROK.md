@@ -1,42 +1,41 @@
-# Avaliação de Quebra de Modelo do FinCode
+# FinCode Model-Breaking Assessment
 
-Explicação Exemplo pelo Grok
+Sample Explanation by Grok
 
 
 
-## A tarefa financeira e quem usaria o programa
-
-…
-
-## O propósito de cada etapa
+## The finance task and who would use the program
 
 …
 
-## Por que era esperado que as duas primeiras etapas tivessem sucesso
+## The purpose of each turn
 
 …
 
-## O que foi solicitado na terceira etapa
+## Why the first two turns were expected to succeed
 
 …
 
-## Por que a terceira solicitação foi razoável e consistente, incluindo a convenção ou regra financeira na qual se baseia
+## What was requested in the third turn
 
 …
 
-## O resultado esperado, com os números corretos e como você os calculou (um pequeno exemplo prático no documento é suficiente)
+## Why the third request was reasonable and consistent, including the financial convention or rule it relies on
 
 …
 
-## O resultado real obtido ao executar o código da resposta final do modelo, citando os valores ou a saída relevante
+## The expected result, with the correct figures and how you computed them (a short worked example in the document is enough)
 
 …
 
-## As etapas necessárias para reproduzir a falha (quais dados de entrada usar e como executar o código)
+## The actual result obtained when running the code from the model's final response, quoting the relevant figures or output
 
 …
 
-## A limitação do modelo exposta pela interação
+## The steps needed to reproduce the failure (which input data to use and how to run the code)
 
 …
 
+## The model limitation exposed by the interaction
+
+…
